@@ -1,0 +1,36 @@
+# see https://symfony.com/doc/current/reference/configuration/framework.html
+framework:
+    secret: '%env(APP_SECRET)%'
+
+    # Note that the session will be started ONLY if you read or write from it.
+    csrf_protection: true
+    session:
+        cookie_secure: auto
+        cookie_samesite: lax
+        cookie_httponly: true
+    # Cloudflare Tunnel (cloudflared) and other local proxies connect from loopback: trust their headers
+    # so the visitor's own IP (rate limits) and https (Mollie return URLs, secure cookies) come through.
+    trusted_proxies: '%env(TRUSTED_PROXIES)%'
+    trusted_headers: ['x-forwarded-for', 'x-forwarded-proto', 'x-forwarded-host', 'x-forwarded-port']
+    rate_limiter:
+        admin_login:
+            policy: fixed_window
+            limit: 10
+            interval: '15 minutes'
+        checkout:
+            policy: fixed_window
+            limit: 10
+            interval: '10 minutes'
+        tryon:
+            policy: fixed_window
+            limit: 15
+            interval: '10 minutes'
+
+    #esi: true
+    #fragments: true
+
+when@test:
+    framework:
+        test: true
+        session:
+            storage_factory_id: session.storage.factory.mock_file

@@ -1,0 +1,18 @@
+{% extends 'base.html.twig' %}
+{% import 'partials/macros.html.twig' as ui %}
+{% block title %}Verzorging, garantie &amp; echtheid — LUNET{% endblock %}
+{% block description %}Waar de monturen van LUNET vandaan komen, je garantie en hoe je je zonnebril verzorgt.{% endblock %}
+{% block body %}<article class="container prose legal">
+<h1>Verzorging, garantie &amp; echtheid.</h1>
+<p class="legal-meta">Laatst bijgewerkt: 13 december 2026</p>
+<h2>Echtheid</h2>
+<p>Elk montuur komt rechtstreeks van het modehuis of van een van zijn officiële distributeurs. Je ontvangt het nieuw en ongedragen, in de originele doos en het originele etui van het modehuis, met het doekje en de papieren of het certificaat die het huis meelevert.</p>
+<h2>Garantie</h2>
+<p>Je hebt de wettelijke garantie: een montuur moet doen wat je er redelijkerwijs van mag verwachten. Ontdek je een fabricagefout, mail dan naar {{ ui.fact(company.email, 'E-mailadres') }} met je ordernummer en een paar foto’s. Wij regelen dan herstel, vervanging of terugbetaling. Normale slijtage, krassen door gebruik en schade door een val vallen er niet onder.</p>
+<h2>Verzorging</h2>
+<ul><li>Maak de glazen schoon met het doekje uit het etui, of spoel ze af onder lauw water met een druppel milde zeep en droog ze met het doekje.</li><li>Gebruik nooit tissues, glasreiniger of alcohol: die maken krassen en tasten de coating aan.</li><li>Zet het montuur met twee handen op en af, zo blijven de poten in model.</li><li>Bewaar het in het etui als je het niet draagt, en leg het nooit met de glazen naar beneden neer.</li><li>Laat het niet liggen in een warme auto of op het dashboard in de zon: hitte kan acetaat vervormen.</li></ul>
+<h2>Pasvorm</h2>
+<p>Zit een montuur te los of drukt het achter je oren? Elke opticien stelt het in een paar minuten bij. Twijfel je? Mail ons eerst.</p>
+<h2>Vragen</h2>
+<p>Mail {{ ui.fact(company.email, 'E-mailadres') }}. We antwoorden op werkdagen binnen één dag.</p>
+</article>{% endblock %}

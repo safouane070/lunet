@@ -1,0 +1,36 @@
+{% extends 'admin/base.html.twig' %}
+{% set section = 'home' %}
+{% block title %}Homepage{% endblock %}
+{% macro chip(p, field) %}<li class="admin-chip" draggable="true" data-chip><input type="hidden" name="{{ field }}" value="{{ p.id }}"><span class="admin-thumb is-small">{% if p.images %}<img src="{{ p.images[0].small }}" alt="" width="40" height="40">{% endif %}</span><span><strong>{{ p.brand }}</strong><span>{{ p.name }}{% if p.price|default(null) is not null %} · {{ p.price|number_format(0, ',', '.') }} €{% endif %}</span></span><button type="button" class="admin-icon-button" data-remove-chip aria-label="Verwijder {{ p.brand }} {{ p.name }}"><svg aria-hidden="true" viewBox="0 0 20 20"><path d="M5 5l10 10M15 5 5 15"/></svg></button></li>{% endmacro %}
+{% block body %}
+<datalist id="all-products">{% for p in all %}<option value="{{ p.brand }} {{ p.name }} · {{ p.reference }} · {{ p.id }}" data-img="{{ p.images[0].small }}" data-brand="{{ p.brand }}" data-name="{{ p.name }}"></option>{% endfor %}</datalist>
+<form method="post" data-dirty-guard>
+  <input type="hidden" name="_token" value="{{ csrf_token('admin-home') }}">
+  <header class="admin-head"><div><p class="admin-eyebrow">Winkel</p><h1>Homepage</h1></div><p class="admin-dirty" data-dirty-note hidden>Niet-opgeslagen wijzigingen</p><a class="admin-button is-quiet" href="{{ path('home') }}" target="_blank" rel="noopener">Bekijk homepage</a><button class="admin-button" type="submit">Opslaan</button></header>
+
+  {% for block in [
+    {key: 'cartier', title: 'Cartier, made for summer.', help: 'Vier kaarten werken het mooist. Officiële Cartier-modellen openen op de foto waarop iemand precies die bril draagt.', items: cartier, max: 8},
+    {key: 'edit', title: 'The LUNET edit.', help: 'De productwand onder de merken. Alleen producten met een studiofoto worden getoond.', items: edit, max: 16}
+  ] %}
+  <section class="admin-card">
+    <header class="admin-card-head"><h2>{{ block.title }}</h2><p>{{ block.help }} Maximaal {{ block.max }}; sleep om te ordenen.</p></header>
+    <ol class="admin-chips" data-chips data-field="{{ block.key }}[]" data-max="{{ block.max }}">{% for p in block.items %}{{ _self.chip(p, block.key ~ '[]') }}{% endfor %}</ol>
+    <label class="admin-add"><span class="sr-only">Product toevoegen aan {{ block.title }}</span><svg aria-hidden="true" viewBox="0 0 20 20"><path d="M10 4v12M4 10h12"/></svg><input list="all-products" placeholder="Product toevoegen: typ een merk of model" data-add-chip></label>
+  </section>
+  {% endfor %}
+
+  <section class="admin-card">
+    <header class="admin-card-head"><h2>Vormen</h2><p>Eén product per vorm-tegel. Kies een product met een studiofoto.</p></header>
+    <div class="admin-shapes">
+      {% for s in shapes %}
+      <div class="admin-shape" data-shape>
+        <span class="admin-thumb">{% if s.product and s.product.images %}<img src="{{ s.product.images[0].small }}" alt="" width="56" height="56" data-shape-img>{% else %}<img alt="" width="56" height="56" data-shape-img hidden>{% endif %}</span>
+        <label class="admin-field is-tight"><span>{{ s.shape }}</span><input list="all-products" value="{{ s.product ? s.product.brand ~ ' ' ~ s.product.name ~ ' · ' ~ s.product.reference ~ ' · ' ~ s.product.id }}" data-shape-input placeholder="Kies een product"></label>
+        <input type="hidden" name="shapes[{{ s.shape }}]" value="{{ s.product.id|default('') }}" data-shape-id>
+      </div>
+      {% endfor %}
+    </div>
+  </section>
+</form>
+<template data-chip-template><li class="admin-chip" draggable="true" data-chip><input type="hidden" value=""><span class="admin-thumb is-small"><img alt="" width="40" height="40"></span><span><strong></strong><span></span></span><button type="button" class="admin-icon-button" data-remove-chip aria-label="Verwijder"><svg aria-hidden="true" viewBox="0 0 20 20"><path d="M5 5l10 10M15 5 5 15"/></svg></button></li></template>
+{% endblock %}

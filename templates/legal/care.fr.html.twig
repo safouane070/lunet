@@ -1,0 +1,18 @@
+{% extends 'base.html.twig' %}
+{% import 'partials/macros.html.twig' as ui %}
+{% block title %}Entretien, garantie &amp; authenticité — LUNET{% endblock %}
+{% block description %}D’où viennent les montures LUNET, votre garantie et comment entretenir vos lunettes de soleil.{% endblock %}
+{% block body %}<article class="container prose legal">
+<h1>Entretien, garantie &amp; authenticité.</h1>
+<p class="legal-meta">Dernière mise à jour : 13 décembre 2026</p>
+<h2>Authenticité</h2>
+<p>Chaque monture provient directement de la maison de mode ou de l’un de ses distributeurs officiels. Vous la recevez neuve et jamais portée, dans la boîte et l’étui d’origine de la maison, avec la chiffonnette et les documents ou le certificat que la maison fournit.</p>
+<h2>Garantie</h2>
+<p>Vous bénéficiez de la garantie légale : une monture doit répondre à ce que vous pouvez raisonnablement en attendre. Si un défaut de fabrication apparaît, écrivez à {{ ui.fact(company.email, 'Adresse e-mail') }} avec votre numéro de commande et quelques photos. Nous organisons alors la réparation, le remplacement ou le remboursement. L’usure normale, les rayures dues à l’usage et les dommages causés par une chute ne sont pas couverts.</p>
+<h2>Entretien</h2>
+<ul><li>Nettoyez les verres avec la chiffonnette de l’étui, ou rincez-les à l’eau tiède avec une goutte de savon doux et séchez-les avec la chiffonnette.</li><li>N’utilisez jamais de mouchoirs en papier, de nettoyant pour vitres ni d’alcool : ils rayent les verres et abîment le traitement.</li><li>Mettez et retirez la monture à deux mains, pour que les branches gardent leur forme.</li><li>Rangez-la dans son étui quand vous ne la portez pas, et ne la posez jamais sur les verres.</li><li>Ne la laissez pas dans une voiture chaude ni sur le tableau de bord au soleil : la chaleur peut déformer l’acétate.</li></ul>
+<h2>Ajustement</h2>
+<p>Une monture flotte ou serre derrière les oreilles ? N’importe quel opticien l’ajuste en quelques minutes. Un doute ? Écrivez-nous d’abord.</p>
+<h2>Questions</h2>
+<p>Écrivez à {{ ui.fact(company.email, 'Adresse e-mail') }}. Nous répondons sous un jour ouvré.</p>
+</article>{% endblock %}

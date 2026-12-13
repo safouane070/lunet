@@ -1,0 +1,17 @@
+{# A company detail, or a visible gap to fill in .env.local. #}
+{% macro fact(value, label) %}{% if value %}{{ value }}{% else %}<mark class="todo">[{{ label }}]</mark>{% endif %}{% endmacro %}
+{% macro icon(name, class = '') %}<svg class="icon icon-{{ name }} {{ class }}" aria-hidden="true"><use href="/icons.svg#{{ name }}"></use></svg>{% endmacro %}
+{% macro save(product, returnPath) %}
+{% import _self as ui %}
+{% set saved = product.id in app.session.get('selection', []) %}
+<form action="{{ path('selection_toggle') }}" method="post" class="save-form" data-save-form>
+  <input type="hidden" name="_token" value="{{ csrf_token('selection') }}">
+  <input type="hidden" name="id" value="{{ product.id }}">
+  <input type="hidden" name="return" value="{{ returnPath }}">
+  <button class="save-button {{ saved ? 'is-saved' }}" type="submit" aria-label="{{ 'Save or remove this frame'|trans }}" aria-pressed="{{ saved ? 'true' : 'false' }}" data-save-button>{{ ui.icon('heart') }}</button>
+</form>
+{% endmacro %}
+
+{# 1.400 € (1,400 € in English); nothing when the price is on request. #}
+{% macro euros(cents) %}€&nbsp;{{ (cents / 100)|number_format(0, '.', app.request.locale == 'en' ? ',' : '.') }}{% endmacro %}
+{% macro price(product) %}{% if product.price|default(null) is not null %}€&nbsp;{{ product.price|number_format(0, '.', app.request.locale == 'en' ? ',' : '.') }}{% endif %}{% endmacro %}

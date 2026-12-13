@@ -1,0 +1,28 @@
+{% extends 'base.html.twig' %}
+{% import 'partials/macros.html.twig' as ui %}
+{% block title %}Handelsbetingelser — LUNET{% endblock %}
+{% block description %}LUNETs handelsbetingelser for bestilling af designerbriller.{% endblock %}
+{% block body %}<article class="container prose legal">
+<h1>Handelsbetingelser.</h1>
+<p class="legal-meta">Senest opdateret: 13. december 2026</p>
+<h2>1. Hvem vi er</h2>
+<p>{{ ui.fact(company.name, 'Firmanavn') }}, {{ ui.fact(company.address, 'Adresse') }}<br>Handelskammer (KvK) {{ ui.fact(company.kvk, 'KvK-nummer') }} · Moms {{ ui.fact(company.vat, 'Momsnummer') }}<br>{{ ui.fact(company.email, 'E-mailadresse') }}{% if company.phone %} · {{ company.phone }}{% endif %}</p>
+<h2>2. Hvornår betingelserne gælder</h2>
+<p>Disse betingelser gælder for ethvert tilbud på denne hjemmeside og for enhver fjernsalgsaftale mellem LUNET og dig som forbruger. De begrænser aldrig de rettigheder, loven giver dig som forbruger.</p>
+<h2>3. Tilbud og priser</h2>
+<p>Alle priser er i euro og inklusive moms. Levering inden for EU er gratis. Produktfotos er modehusets officielle billeder; farver kan afvige en smule på din skærm. En åbenlys fejl i en pris eller beskrivelse er ikke bindende for os.</p>
+<h2>4. Din bestilling</h2>
+<p>Aftalen indgås, når du gennemfører din bestilling, og betalingen er gennemført. Du modtager straks en bekræftelse pr. e-mail. Viser et stel sig ikke at være på lager, giver vi dig besked hurtigst muligt og tilbagebetaler hele beløbet inden for 14 dage.</p>
+<h2>5. Betaling</h2>
+<p>Du betaler sikkert via vores betalingspartner Mollie med en af de metoder, der vises ved betaling. Vi ser eller gemmer aldrig bank- eller kortoplysninger. Vi sender først efter gennemført betaling.</p>
+<h2>6. Levering</h2>
+<p>Vi leverer til den adresse, du opgiver, senest inden for 30 dage, medmindre andet er aftalt. Læs mere under <a href="{{ path('legal', {page: 'shipping'}) }}">Levering &amp; returnering</a>. Risikoen for tab eller skade overgår først til dig, når du har modtaget pakken.</p>
+<h2>7. Fortrydelsesret</h2>
+<p>Du har 14 dages fortrydelsesret. Hvordan den fungerer, er forklaret under <a href="{{ path('legal', {page: 'withdrawal'}) }}">Fortrydelsesret</a>.</p>
+<h2>8. Reklamationsret</h2>
+<p>Hvert stel skal leve op til det, du med rimelighed kan forvente. Gør det ikke det, har du ret til reparation, ombytning eller tilbagebetaling efter de lovbestemte regler om mangler. En eventuel ekstra garanti fra modehuset gælder derudover.</p>
+<h2>9. Klager</h2>
+<p>Send din klage til {{ ui.fact(company.email, 'E-mailadresse') }} med dit ordrenummer og eventuelt fotos. Vi svarer inden for 14 dage. Kan vi ikke løse den sammen, kan du gå til den kompetente domstol.</p>
+<h2>10. Privatliv og lovvalg</h2>
+<p>Hvordan vi behandler dine oplysninger, står i vores <a href="{{ path('privacy') }}">privatlivspolitik</a>. Disse betingelser er underlagt hollandsk ret; de ufravigelige regler, der beskytter dig i dit eget land, gælder fortsat.</p>
+</article>{% endblock %}

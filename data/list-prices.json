@@ -1,0 +1,10 @@
+{
+  "_note": "Typical EUR retail price of a pair of sunglasses per house (official boutique price ranges, 2025-26), used only when a frame has no own price. Metal and rimless frames cost more. Set an exact price per frame in /admin; that always wins.",
+  "brands": {
+    "Balenciaga": 420, "Bottega Veneta": 450, "Burberry": 260, "Cartier": 1050, "Celine": 470, "Chanel": 520,
+    "Chrome Hearts": 1100, "Dior": 450, "Fendi": 440, "Gentle Monster": 290, "Gucci": 395, "Louis Vuitton": 650,
+    "Miu Miu": 420, "Prada": 390, "Ray-Ban": 180, "Saint Laurent": 395, "Tom Ford": 420, "Versace": 270
+  },
+  "other": 320,
+  "material": {"acetate": 0, "metal": 50, "rimless": 80}
+}

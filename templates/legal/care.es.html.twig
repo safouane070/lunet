@@ -1,0 +1,18 @@
+{% extends 'base.html.twig' %}
+{% import 'partials/macros.html.twig' as ui %}
+{% block title %}Cuidado, garantía &amp; autenticidad — LUNET{% endblock %}
+{% block description %}De dónde vienen las monturas de LUNET, tu garantía y cómo cuidar tus gafas de sol.{% endblock %}
+{% block body %}<article class="container prose legal">
+<h1>Cuidado, garantía &amp; autenticidad.</h1>
+<p class="legal-meta">Última actualización: 13 de diciembre de 2026</p>
+<h2>Autenticidad</h2>
+<p>Cada montura procede directamente de la casa de moda o de uno de sus distribuidores oficiales. La recibes nueva y sin estrenar, en la caja y el estuche originales de la casa, con la gamuza y los documentos o el certificado que incluye la casa.</p>
+<h2>Garantía</h2>
+<p>Tienes la garantía legal: una montura debe cumplir lo que razonablemente puedes esperar de ella. Si aparece un defecto de fabricación, escribe a {{ ui.fact(company.email, 'Correo electrónico') }} con tu número de pedido y algunas fotos. Nosotros nos encargamos de la reparación, la sustitución o el reembolso. El desgaste normal, los arañazos por el uso y los daños por una caída no están cubiertos.</p>
+<h2>Cuidado</h2>
+<ul><li>Limpia las lentes con la gamuza del estuche, o acláralas con agua tibia y una gota de jabón suave y sécalas con la gamuza.</li><li>No uses nunca pañuelos de papel, limpiacristales ni alcohol: rayan las lentes y dañan el tratamiento.</li><li>Ponte y quítate la montura con las dos manos, para que las varillas mantengan su forma.</li><li>Guárdala en su estuche cuando no la lleves y no la apoyes nunca sobre las lentes.</li><li>No la dejes en un coche caliente ni en el salpicadero al sol: el calor puede deformar el acetato.</li></ul>
+<h2>Ajuste</h2>
+<p>¿Una montura te queda floja o aprieta detrás de las orejas? Cualquier óptica la ajusta en pocos minutos. ¿Tienes dudas? Escríbenos antes.</p>
+<h2>Preguntas</h2>
+<p>Escribe a {{ ui.fact(company.email, 'Correo electrónico') }}. Respondemos en un día laborable.</p>
+</article>{% endblock %}

@@ -1,0 +1,3296 @@
+[
+ {
+  "sku": "rayban_aviator_or_vertFlash",
+  "family": "rayban_aviator",
+  "label": "Ray Ban RB3025  Aviator  Gold/ Green",
+  "frame": "gold",
+  "lens": "green",
+  "gradient": false,
+  "mirror": true
+ },
+ {
+  "sku": "rayban_wayfarer_havane_vert",
+  "family": "rayban_wayfarer",
+  "label": "Ray-Ban Original Wayfarer Sunglasses  Tortoise Crystal Brown Polarized Frame / Polarized 50mm",
+  "frame": "tortoise",
+  "lens": "green",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "rayban_wayfarer_denimOrange_orangeDegrade",
+  "family": "rayban_wayfarer",
+  "label": "Ray-Ban RB2140 Wayfarer Sunglasses Orange Jeans w/Orange Gradient (1165/3C) RB 2140 11653C 50mm",
+  "frame": "blue",
+  "lens": "orange",
+  "gradient": true,
+  "mirror": false
+ },
+ {
+  "sku": "rayban_round_gun_vert",
+  "family": "rayban_round",
+  "label": "A-Roval Women Polarized Bardian Large Fashion Metal Sunglasses-C1",
+  "frame": "gunmetal",
+  "lens": "green",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "rayban_aviator_gun_vert",
+  "family": "rayban_aviator",
+  "label": "Trendy Semi Rimless Sunglasses For Women Men Gradient Temple Multi-Color Ray-Ban Glasses Driving Travel Sun Glasses",
+  "frame": "gunmetal",
+  "lens": "green",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "rayban_aviator_or_vert",
+  "family": "rayban_aviator",
+  "label": "Wsunglass W925 Men Women Sunglasses 58mm RB3025 (Green L0205  58)",
+  "frame": "gold",
+  "lens": "green",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "rayban_round_cuivre_pinkBrownDegrade",
+  "family": "rayban_round",
+  "label": "Ray-Ban RB3447",
+  "frame": "gold",
+  "lens": "brown",
+  "gradient": true,
+  "mirror": false
+ },
+ {
+  "sku": "rayban_erika_marronArgent_marronVioletDegrade",
+  "family": "rayban_erika",
+  "label": "Ray-Ban Women's RB_4171_600068 Sunglasses  Brown  54-18-145",
+  "frame": "brown",
+  "lens": "brown",
+  "gradient": true,
+  "mirror": false
+ },
+ {
+  "sku": "rayban_clubround_noir_cuivre_flash",
+  "family": "rayban_clubround",
+  "label": "Ray-Ban CLUBROUND - TOP WRINKLED BLACK ON BL Frame BROWN MIRROR PINK Lenses 51mm Non-Polarized",
+  "frame": "black",
+  "lens": null,
+  "gradient": false,
+  "mirror": true
+ },
+ {
+  "sku": "rayban_cockpit_or_vert_classique",
+  "family": "rayban_cockpit",
+  "label": "Ray-Ban Cockpit Sunglasses RB3362 001-56 - Arista Frame  Crystal Green",
+  "frame": "gold",
+  "lens": "green",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "rayban_justin_noir_rougeMirroir",
+  "family": "rayban_justin",
+  "label": "RayBan RB4165 622/6Q Rubber Black/Brown Mirror Orange Size 54 mm Sunglasses",
+  "frame": "black",
+  "lens": "red",
+  "gradient": false,
+  "mirror": true
+ },
+ {
+  "sku": "rayban_clubround_noir_vertClassique_g15",
+  "family": "rayban_clubround",
+  "label": "Ray-Ban CLUBROUND - BLACK Frame GREEN Lenses 51mm Non-Polarized",
+  "frame": "black",
+  "lens": "green",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "rayban_boyfriend_noir_marron_degrade",
+  "family": "rayban_boyfriend",
+  "label": "Ray-Ban RB4147 609585 BLack Frame / Dark Brown Gradient Lens 60mm",
+  "frame": "black",
+  "lens": "brown",
+  "gradient": true,
+  "mirror": false
+ },
+ {
+  "sku": "rayban_justin_marron_vertDegrade",
+  "family": "rayban_justin",
+  "label": "Ray-Ban RB4165 854/7Z Justin Brown Rubber Frame / Green Gradient Lens",
+  "frame": "brown",
+  "lens": "green",
+  "gradient": true,
+  "mirror": false
+ },
+ {
+  "sku": "rayban_round_or_vert",
+  "family": "rayban_round",
+  "label": "Round Vintage Mirror Lenses UV Protection Unisex Sunglasses",
+  "frame": "gold",
+  "lens": "green",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "rayban_justin_noir_bleuMirroir",
+  "family": "rayban_justin",
+  "label": "Ray-Ban JUSTIN - BLACK RUBBER Frame GREEN MIRROR BLUE Lenses 55mm Non-Polarized",
+  "frame": "black",
+  "lens": "blue",
+  "gradient": false,
+  "mirror": true
+ },
+ {
+  "sku": "rayban_clubround_havaneNoir_vertClassique_g15",
+  "family": "rayban_clubround",
+  "label": "Ray Ban RB4246 1157 51 Spotted Black on Havana Round Sunglasses Bundle-2 Items",
+  "frame": "tortoise",
+  "lens": "green",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "rayban_boyfriend_havane_marron_clair_degrade",
+  "family": "rayban_boyfriend",
+  "label": "Ray-Ban RB4147 710/51 Sunglasses Tortoise / Light Brown Gradient Lens 56mm",
+  "frame": "tortoise",
+  "lens": "brown",
+  "gradient": true,
+  "mirror": false
+ },
+ {
+  "sku": "rayban_chris_gris_argent_argent_mirroir",
+  "family": "rayban_chris",
+  "label": "Ray-Ban Highstreet TOP MAT Black on RED Trasparent / Grey RB 4147 6171/87 60mm",
+  "frame": "grey",
+  "lens": null,
+  "gradient": false,
+  "mirror": true
+ },
+ {
+  "sku": "rayban_new_wayfarer_havane_marron_clair_degrade",
+  "family": "rayban_new_wayfarer",
+  "label": "Ray-Ban Men's New Wayfarer Square Sunglasses  Light Havana  58 mm",
+  "frame": "tortoise",
+  "lens": "brown",
+  "gradient": true,
+  "mirror": false
+ },
+ {
+  "sku": "rayban_predator_noir_gris_mirroir",
+  "family": "rayban_predator",
+  "label": "Ray-Ban PREDATOR 2 - BLACK/ MATTE BLACK Frame CRYSTAL GREEN Lenses 62mm Non-Polarized",
+  "frame": "black",
+  "lens": "grey",
+  "gradient": false,
+  "mirror": true
+ },
+ {
+  "sku": "rayban_chris_noir_gun_bleu_mirroir",
+  "family": "rayban_chris",
+  "label": "Geometric Large Aviator Sunglasses Metal Frame Mod Fashion Eyewear (Pixel/Clear  55)",
+  "frame": "black",
+  "lens": "blue",
+  "gradient": false,
+  "mirror": true
+ },
+ {
+  "sku": "rayban_wayfarer_denimNoir_bleuMirroir",
+  "family": "rayban_wayfarer",
+  "label": "Ray-Ban Original Wayfarer Sunglasses (RB2140) Grey/Blue Acetate - Non-Polarized - 50mm",
+  "frame": "blue",
+  "lens": "blue",
+  "gradient": false,
+  "mirror": true
+ },
+ {
+  "sku": "rayban_clubmaster_noir_bleuGris",
+  "family": "rayban_clubmaster",
+  "label": "Ray-Ban Clubmaster RB3016 - 120678 Polarized Sunglasses",
+  "frame": "black",
+  "lens": "blue",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "rayban_wayfarer_denimBleuClair_bleuDegrade",
+  "family": "rayban_wayfarer",
+  "label": "Ray-Ban Original Wayfarer Sunglasses (RB2140) Blue/Grey Cloth/Denim - Non-Polarized - 50mm",
+  "frame": "blue",
+  "lens": "blue",
+  "gradient": true,
+  "mirror": false
+ },
+ {
+  "sku": "rayban_justin_gris_argentDegrade",
+  "family": "rayban_justin",
+  "label": "Ray Ban RB4165 852/88 55M Rubber Grey/Grey Transp./Grey Silver Mirror Gradient",
+  "frame": "grey",
+  "lens": null,
+  "gradient": true,
+  "mirror": false
+ },
+ {
+  "sku": "rayban_new_wayfarer_havane_marronClassique_g15",
+  "family": "rayban_new_wayfarer",
+  "label": "Ray Ban Wayfarer RB2132 710 Havana/Crystal Brown Gradient Lens 52mm Sunglasses",
+  "frame": "tortoise",
+  "lens": "green",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "rayban_predator_noir_vert_classique",
+  "family": "rayban_predator",
+  "label": "Ray-Ban PREDATOR 2 - BLACK/ MATTE BLACK Frame CRYSTAL GREEN Lenses 62mm Non-Polarized",
+  "frame": "black",
+  "lens": "green",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "rayban_chris_havane_gun_vert_classique",
+  "family": "rayban_chris",
+  "label": "Ray-Ban 4187 710/71 Tortoise 4187 Wayfarer Sunglasses Lens Category 3",
+  "frame": "tortoise",
+  "lens": "green",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "rayban_doubleBridge_bleu_gradient_flash",
+  "family": "rayban_doubleBridge",
+  "label": "Ray-Ban 0rb3647n Non-Polarized Iridium Round Sunglasses  Gold  51 mm",
+  "frame": "blue",
+  "lens": null,
+  "gradient": true,
+  "mirror": true
+ },
+ {
+  "sku": "rayban_andy_violet_violet_mirroir",
+  "family": "rayban_andy",
+  "label": "Ray-Ban Men's RB4387 Round Sunglasses  Dark Tortoise/Brown  56 mm",
+  "frame": "purple",
+  "lens": "purple",
+  "gradient": false,
+  "mirror": true
+ },
+ {
+  "sku": "rayban_caravan_bronze_cuivre_bleu_miroir",
+  "family": "rayban_caravan",
+  "label": "Ray-Ban Mens Caravan Sunglasses (RB3136) Bronze Matte/Blue Metal - Non-Polarized - 58mm",
+  "frame": "gold",
+  "lens": "blue",
+  "gradient": false,
+  "mirror": true
+ },
+ {
+  "sku": "rayban_wayfarer_havane_marron",
+  "family": "rayban_wayfarer",
+  "label": "RayBan Sunglasses RB 2140 Sunglasses 902/57 tortoise 50mm",
+  "frame": "tortoise",
+  "lens": "brown",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "rayban_clubmaster_havane_vert",
+  "family": "rayban_clubmaster",
+  "label": "RayBan RB3016 W0366 Sunglasses Polarized",
+  "frame": "tortoise",
+  "lens": "green",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "rayban_wayfarer_noir_vert",
+  "family": "rayban_wayfarer",
+  "label": "Ray-Ban Unisex RB2140 50mm Spotted Blue Havana",
+  "frame": "black",
+  "lens": "green",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "rayban_clubmaster_noir_marronDegrade",
+  "family": "rayban_clubmaster",
+  "label": "Ray-Ban CLUBMASTER - MOCK TORTOISE/ ARISTA Frame CRYSTAL GREEN Lenses 49mm Non-Polarized",
+  "frame": "black",
+  "lens": "brown",
+  "gradient": true,
+  "mirror": false
+ },
+ {
+  "sku": "rayban_round_doubleBridge_argent_gradient_flash",
+  "family": "rayban_round_doubleBridge",
+  "label": "Ray-Ban Round Double Bridge",
+  "frame": "silver",
+  "lens": null,
+  "gradient": true,
+  "mirror": true
+ },
+ {
+  "sku": "rayban_andy_bleu_bleu_mirroir",
+  "family": "rayban_andy",
+  "label": "Ray-Ban Andy - Matte Blue Frame Blue Mirror Lenses 55mm Non-Polarized",
+  "frame": "blue",
+  "lens": "blue",
+  "gradient": false,
+  "mirror": true
+ },
+ {
+  "sku": "rayban_caravan_bronze_cuivre_lilas_mirroir",
+  "family": "rayban_caravan",
+  "label": "Ray Ban RB3136 Caravan Sunglasses Bronze Copper w/Green Mirror Purple Lens 1674K RB 3136",
+  "frame": "gold",
+  "lens": "purple",
+  "gradient": false,
+  "mirror": true
+ },
+ {
+  "sku": "rayban_round_doubleBridge_or_marron_classique_b15",
+  "family": "rayban_round_doubleBridge",
+  "label": "Ray-Ban 0rb3647n Non-Polarized Iridium Round Sunglasses  Gold  51 mm",
+  "frame": "gold",
+  "lens": "green",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "rayban_andy_noir_vert_classique",
+  "family": "rayban_andy",
+  "label": "New Ray Ban Youngster RB4202 606971 Matte Black/Dark Green 55mm Sunglasses",
+  "frame": "black",
+  "lens": "green",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "rayban_chris_noir_argent_gris_degrade",
+  "family": "rayban_chris",
+  "label": "Ray-Ban CHRIS - RUBBER BLACK Frame LIGHT GREY GRADIENT DARK GREY Lenses 54mm Non-Polarized",
+  "frame": "black",
+  "lens": "grey",
+  "gradient": true,
+  "mirror": false
+ },
+ {
+  "sku": "rayban_round_or_marronClairDegrade",
+  "family": "rayban_round",
+  "label": "Ray Ban RB3447  Round 112/51 50M Matte Gold/Clear Gradient Brown",
+  "frame": "gold",
+  "lens": "brown",
+  "gradient": true,
+  "mirror": false
+ },
+ {
+  "sku": "rayban_justin_violet_violetMirroir",
+  "family": "rayban_justin",
+  "label": "Ray-Ban 4165 60894V Pink 4165 Justin Wayfarer Sunglasses Lens Category 2 Lens M",
+  "frame": "purple",
+  "lens": "purple",
+  "gradient": false,
+  "mirror": true
+ },
+ {
+  "sku": "rayban_clubround_havaneNoir_marronClassique_b15",
+  "family": "rayban_clubround",
+  "label": "Ray Ban RB4246 1160 51 Spotted Brown on Havana Sunglasses Bundle-2 Items",
+  "frame": "tortoise",
+  "lens": "green",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "rayban_boyfriend_noir_gris_classique",
+  "family": "rayban_boyfriend",
+  "label": "Ray-Ban RB4147 - Black on Red Frame Dark Grey Lenses 60mm Non-Polarized",
+  "frame": "black",
+  "lens": "green",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "rayban_chris_bleu_argent_bleu_clair_degrade",
+  "family": "rayban_chris",
+  "label": "Ray-Ban 0RB4187-631719- SHINY BLU MIRROR BLU 54mm mens",
+  "frame": "blue",
+  "lens": "blue",
+  "gradient": true,
+  "mirror": false
+ },
+ {
+  "sku": "rayban_erika_havaneGun_marronDegrade",
+  "family": "rayban_erika",
+  "label": "Ray-Ban Erika Sunglasses",
+  "frame": "tortoise",
+  "lens": "brown",
+  "gradient": true,
+  "mirror": false
+ },
+ {
+  "sku": "rayban_clubround_bleu_argent_flash",
+  "family": "rayban_clubround",
+  "label": "Ray Ban RB4246 984/30 51 Wrinkled Blue on Black Round Sunglasses Bundle-2 Items",
+  "frame": "blue",
+  "lens": null,
+  "gradient": false,
+  "mirror": true
+ },
+ {
+  "sku": "rayban_boyfriend_havane_gris_degrade_mirroir",
+  "family": "rayban_boyfriend",
+  "label": "Ray-Ban RB4147 - 894/88 Matte Tortoise Sunglasses",
+  "frame": "tortoise",
+  "lens": "grey",
+  "gradient": true,
+  "mirror": true
+ },
+ {
+  "sku": "rayban_justin_noir_bleu",
+  "family": "rayban_justin",
+  "label": "Ray-Ban Men's 0RB4165 Justin Polarized Sunglasses  Black Rubber  55mm",
+  "frame": "black",
+  "lens": "blue",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "rayban_new_wayfarer_noir_gris_bleu_degrade",
+  "family": "rayban_new_wayfarer",
+  "label": "Ray-Ban RB2132 New Wayfarer Unisex Sunglasses (Black on Trasparent Frame/ Green Polarized Lens 605258  52)",
+  "frame": "black",
+  "lens": "blue",
+  "gradient": true,
+  "mirror": false
+ },
+ {
+  "sku": "rayban_boyfriend_havane_marron_classique",
+  "family": "rayban_boyfriend",
+  "label": "RayBan RB4147 color 710/57",
+  "frame": "tortoise",
+  "lens": "green",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "rayban_chris_noir_gun_argent_mirroir",
+  "family": "rayban_chris",
+  "label": "Ray-Ban CHRIS - BLACK Frame GREEN MIRROR SILVER Lenses 54mm Non-Polarized",
+  "frame": "black",
+  "lens": null,
+  "gradient": false,
+  "mirror": true
+ },
+ {
+  "sku": "rayban_wayfarer_biColorNoirJaune_jauneFlash",
+  "family": "rayban_wayfarer",
+  "label": "Ray-Ban WAYFARER - BLACK Frame LIGHT BROWN MIRROR GOLD Lenses 50mm Non-Polarized",
+  "frame": "black",
+  "lens": "yellow",
+  "gradient": false,
+  "mirror": true
+ },
+ {
+  "sku": "rayban_justin_havane_gris",
+  "family": "rayban_justin",
+  "label": "Ray Ban Justin Mens Sunglasses RB4165 710/13 Rubber Havana 55mm Authentic",
+  "frame": "tortoise",
+  "lens": "grey",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "rayban_new_wayfarer_havane_bleu_vert_degrade",
+  "family": "rayban_new_wayfarer",
+  "label": "Konalla Oversized Full Metal Crossbar Flash Cat Eye Lens Sunglasses for Womens C2",
+  "frame": "tortoise",
+  "lens": "green",
+  "gradient": true,
+  "mirror": false
+ },
+ {
+  "sku": "rayban_boyfriend_noir_gris_clair_degrade",
+  "family": "rayban_boyfriend",
+  "label": "Ray-Ban RB4147 Sunglasses Color: Black Lens: Light Grey Gradient  Size 60mm",
+  "frame": "black",
+  "lens": "grey",
+  "gradient": true,
+  "mirror": false
+ },
+ {
+  "sku": "rayban_chris_orange_argent_rouge_mirroir",
+  "family": "rayban_chris",
+  "label": "Ray Ban Chris RB4187 63206Q (Metalic Gold Copper - Transparent Grey with Grey green with Red mirror effect lenses)",
+  "frame": "orange",
+  "lens": "red",
+  "gradient": false,
+  "mirror": true
+ },
+ {
+  "sku": "rayban_wayfarer_biColorNoirVert_vertFlash",
+  "family": "rayban_wayfarer",
+  "label": "Ray-Ban WAYFARER - BLACK Frame GREY MIRROR GREEN Lenses 50mm Non-Polarized",
+  "frame": "black",
+  "lens": "green",
+  "gradient": false,
+  "mirror": true
+ },
+ {
+  "sku": "rayban_justin_noir_vert",
+  "family": "rayban_justin",
+  "label": "Men Sport Wrap Around Sunglasses Driving Motocycle Sport Eyewear (Black/BlueGreen  71mm)",
+  "frame": "black",
+  "lens": "green",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "rayban_clubround_havane_vertClassique_g15",
+  "family": "rayban_clubround",
+  "label": "Ray-Ban CLUBROUND - RED HAVANA Frame GREEN Lenses 51mm Non-Polarized",
+  "frame": "tortoise",
+  "lens": "green",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "rayban_clubmaster_havane_marronDegrade",
+  "family": "rayban_clubmaster",
+  "label": "Ray-Ban Clubmaster RB3016 - 1207M2 Polarized Sunglasses",
+  "frame": "tortoise",
+  "lens": "brown",
+  "gradient": true,
+  "mirror": false
+ },
+ {
+  "sku": "rayban_round_doubleBridge_cuivre_gradient_flash",
+  "family": "rayban_round_doubleBridge",
+  "label": "Ray-Ban 0rb3647n Non-Polarized Iridium Round Sunglasses  Gold  51 mm",
+  "frame": "gold",
+  "lens": null,
+  "gradient": true,
+  "mirror": true
+ },
+ {
+  "sku": "rayban_andy_havane_argent_flash",
+  "family": "rayban_andy",
+  "label": "Ray-Ban Mens Andy Sunglasses (RB4202) Tortoise/Blue Plastic Nylon - Polarized - 55mm",
+  "frame": "tortoise",
+  "lens": null,
+  "gradient": false,
+  "mirror": true
+ },
+ {
+  "sku": "rayban_caravan_bronze_cuivre_violet_mirroir",
+  "family": "rayban_caravan",
+  "label": "Ray-Ban Unisex RB3136 58mm Brushed Bronze Demi Shiny",
+  "frame": "gold",
+  "lens": "purple",
+  "gradient": false,
+  "mirror": true
+ },
+ {
+  "sku": "rayban_wayfarer_havane_marronClairDegrade",
+  "family": "rayban_wayfarer",
+  "label": "Ray Ban RB2140 902/51 50M Tortoise/Crystal Brown Gradient",
+  "frame": "tortoise",
+  "lens": "brown",
+  "gradient": true,
+  "mirror": false
+ },
+ {
+  "sku": "rayban_justin_noir_grisDegrade",
+  "family": "rayban_justin",
+  "label": "Ray-Ban JUSTIN - RUBBER BLACK Frame GREY GRADIENT Lenses 55mm Non-Polarized",
+  "frame": "black",
+  "lens": "grey",
+  "gradient": true,
+  "mirror": false
+ },
+ {
+  "sku": "rayban_new_wayfarer_havane_vertClassique_g15",
+  "family": "rayban_new_wayfarer",
+  "label": "Ray-Ban NEW WAYFARER - TORTOISE Frame CRYSTAL GREEN Lenses 52mm Non-Polarized",
+  "frame": "tortoise",
+  "lens": "green",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "rayban_andy_havane_bleu_flash",
+  "family": "rayban_andy",
+  "label": "Ray-Ban Unisex 0RB4202 Andy 55mm Havana/Flash Grey Polar Sunglasses",
+  "frame": "tortoise",
+  "lens": "blue",
+  "gradient": false,
+  "mirror": true
+ },
+ {
+  "sku": "rayban_chris_noir_gris_degrade",
+  "family": "rayban_chris",
+  "label": "Ray-Ban CHRIS - RUBBER BLACK Frame LIGHT GREY GRADIENT DARK GREY Lenses 54mm Non-Polarized",
+  "frame": "black",
+  "lens": "grey",
+  "gradient": true,
+  "mirror": false
+ },
+ {
+  "sku": "rayban_wayfarer_noir_grisClairDegrade",
+  "family": "rayban_wayfarer",
+  "label": "Ray-Ban RB_2140_901 Sunglasses  Black  50-22-150",
+  "frame": "black",
+  "lens": "grey",
+  "gradient": true,
+  "mirror": false
+ },
+ {
+  "sku": "rayban_justin_havane_marronDegrade",
+  "family": "rayban_justin",
+  "label": "Ray-Ban JUSTIN - RUBBER BROWN ON GREY Frame GREEN GRADIENT Lenses 51mm Non-Polarized",
+  "frame": "tortoise",
+  "lens": "brown",
+  "gradient": true,
+  "mirror": false
+ },
+ {
+  "sku": "rayban_new_wayfarer_noir_vertClassique_g15",
+  "family": "rayban_new_wayfarer",
+  "label": "Ray-Ban Women's New Wayfarer Square Sunglasses  Black  58 mm",
+  "frame": "black",
+  "lens": "green",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "rayban_caravan_or_vert_classique",
+  "family": "rayban_caravan",
+  "label": "Ray-Ban CARAVAN - ARISTA Frame CRYSTAL GREEN Lenses 58mm Non-Polarized",
+  "frame": "gold",
+  "lens": "green",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "rayban_aviator_or_orangeFlash",
+  "family": "rayban_aviator",
+  "label": "Ray Ban Aviator Luxottica Red Orange Mirror Gold Frame Rb3025 112/69 58mm Made in Italy",
+  "frame": "gold",
+  "lens": "orange",
+  "gradient": false,
+  "mirror": true
+ },
+ {
+  "sku": "rayban_clubmasterFleck_havaneNoir_vert",
+  "family": "rayban_clubmasterFleck",
+  "label": "Ray Ban RB3016 1157 51M Spotted Black Havana/Green",
+  "frame": "tortoise",
+  "lens": "green",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "rayban_round_doubleBridge_or_vert_classique_g15",
+  "family": "rayban_round_doubleBridge",
+  "label": "Ray-Ban 0rb3647n Non-Polarized Iridium Round Sunglasses  Gold  51 mm",
+  "frame": "gold",
+  "lens": "green",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "rayban_andy_noir_bleu_mirroir",
+  "family": "rayban_andy",
+  "label": "Ray-Ban Men's RB4387 Round Sunglasses  Dark Tortoise/Brown  56 mm",
+  "frame": "black",
+  "lens": "blue",
+  "gradient": false,
+  "mirror": true
+ },
+ {
+  "sku": "rayban_caravan_or_vert_flash",
+  "family": "rayban_caravan",
+  "label": "Ray Ban RB3136 112/19 58M Matte Gold/Grey Mirror Green+FREE Complimentary Eyewear Care Kit",
+  "frame": "gold",
+  "lens": "green",
+  "gradient": false,
+  "mirror": true
+ },
+ {
+  "sku": "rayban_aviator_gun_argentFlash",
+  "family": "rayban_aviator",
+  "label": "Ray Ban RB3025 029/30 58M Matte Gunmetal/Green Silver Mirror Aviator",
+  "frame": "gunmetal",
+  "lens": null,
+  "gradient": false,
+  "mirror": true
+ },
+ {
+  "sku": "rayban_clubmaster_havaneNoir_bleuGris",
+  "family": "rayban_clubmaster",
+  "label": "Ray Ban RB3016 1158R5 51M Spotted Blue Havana/Grey",
+  "frame": "tortoise",
+  "lens": "blue",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "rayban_round_doubleBridge_noir_vert_classique_g15",
+  "family": "rayban_round_doubleBridge",
+  "label": "Ray-Ban 0rb3647n Non-Polarized Iridium Round Sunglasses  Gold  51 mm",
+  "frame": "black",
+  "lens": "green",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "rayban_andy_marron_clair_vert_mirroir",
+  "family": "rayban_andy",
+  "label": "Revant Replacement Lenses for Ray-Ban RB4151 59mm - Compatible with and Fits Ray-Ban RB4151 59mm Sunglasses  Polarized  Elite Fire Red MirrorShield",
+  "frame": "brown",
+  "lens": "green",
+  "gradient": false,
+  "mirror": true
+ },
+ {
+  "sku": "rayban_caravan_gun_vert_classique_2",
+  "family": "rayban_caravan",
+  "label": "Ray-Ban Unisex RB3136 Caravan  5515 004 Sunglasses  Gunmetal White/Green G-15xlt  55 mm",
+  "frame": "gunmetal",
+  "lens": "green",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "rayban_aviator_cuivre_bleuMirroir",
+  "family": "rayban_aviator",
+  "label": "Ray-Ban Original RB3025 112/17 Aviator Non-Polarized Sunglasses  Matte Gold Frame/ Blue Mirror Lens  (Small 55mm)",
+  "frame": "gold",
+  "lens": "blue",
+  "gradient": false,
+  "mirror": true
+ },
+ {
+  "sku": "rayban_clubmaster_noir_grisDegrade",
+  "family": "rayban_clubmaster",
+  "label": "Ray Ban Clubmaster Classic RB3016 W0365-49-21 Sunglasses Black Frame Crystal Green Solid Lenses",
+  "frame": "black",
+  "lens": "grey",
+  "gradient": true,
+  "mirror": false
+ },
+ {
+  "sku": "rayban_round_doubleBridge_noir_bleu_gris_classique",
+  "family": "rayban_round_doubleBridge",
+  "label": "Ray-Ban 0rb3647n Non-Polarized Iridium Round Sunglasses  Gold  51 mm",
+  "frame": "black",
+  "lens": "green",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "rayban_andy_marron_marron_degrade",
+  "family": "rayban_andy",
+  "label": "New Ray Ban Andy RB4202 607313 Brown/ Brown Gradient 55mm Sunglasses",
+  "frame": "brown",
+  "lens": "brown",
+  "gradient": true,
+  "mirror": false
+ },
+ {
+  "sku": "rayban_caravan_argent_argent_flash",
+  "family": "rayban_caravan",
+  "label": "Ray-Ban RB3364 Rectangular Metal Sunglasses  Black/Polarized Green  62 mm",
+  "frame": "silver",
+  "lens": null,
+  "gradient": false,
+  "mirror": true
+ },
+ {
+  "sku": "rayban_andy_havane_orange_flash",
+  "family": "rayban_andy",
+  "label": "Ray-Ban Mens Andy Sunglasses (RB4202) Tortoise/Orange Plastic - Polarized - 55mm",
+  "frame": "tortoise",
+  "lens": "orange",
+  "gradient": false,
+  "mirror": true
+ },
+ {
+  "sku": "rayban_chris_havane_marron_degrade",
+  "family": "rayban_chris",
+  "label": "NEW Ray-Ban Sunglasses RB 4187 Havana 856/13 RB4187 54mm",
+  "frame": "tortoise",
+  "lens": "brown",
+  "gradient": true,
+  "mirror": false
+ },
+ {
+  "sku": "rayban_boyfriend_noir_vert_classique",
+  "family": "rayban_boyfriend",
+  "label": "Ray-Ban Sunglasses (RB4147) Black/Green Plastic - Polarized - 56mm",
+  "frame": "black",
+  "lens": "green",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "rayban_chris_bleu_bleu_clair_degrade",
+  "family": "rayban_chris",
+  "label": "Ray-Ban RB4184 Square Sunglasses  Black/Polarized Green  54 mm",
+  "frame": "blue",
+  "lens": "blue",
+  "gradient": true,
+  "mirror": false
+ },
+ {
+  "sku": "rayban_round_noir_bleuClairDegrade",
+  "family": "rayban_round",
+  "label": "Ray-Ban Round Metal Sunglasses RB3447 006/3F-50 - Matte Black Frame  Crystal Gradient Light Blue",
+  "frame": "black",
+  "lens": "blue",
+  "gradient": true,
+  "mirror": false
+ },
+ {
+  "sku": "rayban_erika_noir_grisDegrade",
+  "family": "rayban_erika",
+  "label": "Ray Ban Erika Women's Wayfarer Sunglasses Rubber Havana 54mm",
+  "frame": "black",
+  "lens": "grey",
+  "gradient": true,
+  "mirror": false
+ },
+ {
+  "sku": "rayban_clubround_blanc_vert_mirroir",
+  "family": "rayban_clubround",
+  "label": "Ray-Ban RB4246 Clubround Sunglasses Top Wrinkled White On White w/Green Mirror Lens 9882X RB 4246",
+  "frame": "white",
+  "lens": "green",
+  "gradient": false,
+  "mirror": true
+ },
+ {
+  "sku": "rayban_boyfriend_noir_gris_degrade",
+  "family": "rayban_boyfriend",
+  "label": "Ray-Ban RB4147 - TOP BLACK ON BROWN Frame BROWN GRADIENT DARK BROWN Lenses 60mm Non-Polarized",
+  "frame": "black",
+  "lens": "grey",
+  "gradient": true,
+  "mirror": false
+ },
+ {
+  "sku": "rayban_chris_violet_gun_gris_degrade",
+  "family": "rayban_chris",
+  "label": "Ray Ban RB4198 Sunglasses-604671 Opal Violet (Gray Gradient Lens)-55mm",
+  "frame": "purple",
+  "lens": "grey",
+  "gradient": true,
+  "mirror": false
+ },
+ {
+  "sku": "rayban_round_cuivre_vertDegrade",
+  "family": "rayban_round",
+  "label": "Ray-Ban  Round  RB3447",
+  "frame": "gold",
+  "lens": "green",
+  "gradient": true,
+  "mirror": false
+ },
+ {
+  "sku": "rayban_aviator_gun_gris",
+  "family": "rayban_aviator",
+  "label": "Ray-Ban AVIATOR LARGE METAL (RB 3025 004/78 58  Gunmetal Frame/Gray Polarized Lens )",
+  "frame": "gunmetal",
+  "lens": "grey",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "rayban_clubmaster_noir_vert",
+  "family": "rayban_clubmaster",
+  "label": "RayBan RB3016 W0365",
+  "frame": "black",
+  "lens": "green",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "rayban_erika_or_marronDegrade",
+  "family": "rayban_erika",
+  "label": "Ray-Ban Erika Metal Sunglasses (RB3539) Gold Matte/Brown Metal  - Polarized -  54mm",
+  "frame": "gold",
+  "lens": "brown",
+  "gradient": true,
+  "mirror": false
+ },
+ {
+  "sku": "rayban_ferrari_gris_noir_gris_mirror_chromance",
+  "family": "rayban_ferrari",
+  "label": "Rayban Ferrari Black Grey",
+  "frame": "grey",
+  "lens": "grey",
+  "gradient": false,
+  "mirror": true
+ },
+ {
+  "sku": "rayban_cockpit_noir_orange_gradient_flash",
+  "family": "rayban_cockpit",
+  "label": "Ray Ban RB3362 002/4W 56M Shiny Black/Orange Gradient Flash",
+  "frame": "black",
+  "lens": "orange",
+  "gradient": true,
+  "mirror": true
+ },
+ {
+  "sku": "rayban_erika_havaneGun_marronDegrade_1",
+  "family": "rayban_erika",
+  "label": "New Ray Ban RB4171 710/T5 Tortoise/Brown Gradient 54mm Polarized Sunglasses",
+  "frame": "tortoise",
+  "lens": "brown",
+  "gradient": true,
+  "mirror": false
+ },
+ {
+  "sku": "rayban_ferrari_noir_vert_classique",
+  "family": "rayban_ferrari",
+  "label": "Rayban Ferrari Black Green",
+  "frame": "black",
+  "lens": "green",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "rayban_cockpit_marron_clair_degrade",
+  "family": "rayban_cockpit",
+  "label": "Ray-Ban COCKPIT - MATTE GOLD Frame GREY MIRROR BLUE Lenses 56mm Non-Polarized",
+  "frame": "brown",
+  "lens": "clear",
+  "gradient": true,
+  "mirror": false
+ },
+ {
+  "sku": "rayban_aviator_or_marron",
+  "family": "rayban_aviator",
+  "label": "Ray Ban RB3025 001/33 62M Gold/ Brown Aviator + FREE Complimentary Eyewear Care Kit",
+  "frame": "gold",
+  "lens": "brown",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "rayban_round_cuivre_bleuMarronDegrade",
+  "family": "rayban_round",
+  "label": "Ray-Ban RB 3447",
+  "frame": "gold",
+  "lens": "brown",
+  "gradient": true,
+  "mirror": false
+ },
+ {
+  "sku": "rayban_erika_havaneGun_vert",
+  "family": "rayban_erika",
+  "label": "Ray-Ban RB4171 ERICA Unisex Aviator Sunglasses (Light Havana Frame  Green Lens 710/71)",
+  "frame": "tortoise",
+  "lens": "green",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "rayban_ferrari_noir_argent_mirror_chromance",
+  "family": "rayban_ferrari",
+  "label": "Rayban Ferrari Black Silver",
+  "frame": "black",
+  "lens": null,
+  "gradient": false,
+  "mirror": true
+ },
+ {
+  "sku": "rayban_cockpit_gun_vert_classique",
+  "family": "rayban_cockpit",
+  "label": "Ray-Ban Men's Sunglasses RB 3362 Cockpit RB3362 004/58",
+  "frame": "gunmetal",
+  "lens": "green",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "rayban_aviator_noir_vert",
+  "family": "rayban_aviator",
+  "label": "Ray-Ban RB 3025 L2823 58 Unisex Aviator Large Black Metal Green G-15 Lens Sunglass",
+  "frame": "black",
+  "lens": "green",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "rayban_round_or_vertFlash",
+  "family": "rayban_round",
+  "label": "Ray Ban RB3447 112/P9 50M Matte Gold/Green Mirror Polarized",
+  "frame": "gold",
+  "lens": "green",
+  "gradient": false,
+  "mirror": true
+ },
+ {
+  "sku": "rayban_erika_noir_violetMirroir",
+  "family": "rayban_erika",
+  "label": "Ray Ban RB4171 601/5Q 54M Black/Polarized Purple+FREE Complimentary Eyewear Care Kit",
+  "frame": "black",
+  "lens": "purple",
+  "gradient": false,
+  "mirror": true
+ },
+ {
+  "sku": "rayban_ferrari_blue_bleu_mirror_chromance",
+  "family": "rayban_ferrari",
+  "label": "Rayban Ferrari Bleu",
+  "frame": "blue",
+  "lens": "blue",
+  "gradient": false,
+  "mirror": true
+ },
+ {
+  "sku": "rayban_cockpit_noir_vert_gradient_flash",
+  "family": "rayban_cockpit",
+  "label": "Ray-Ban COCKPIT - SHINY BLACK Frame ? Lenses 56mm",
+  "frame": "black",
+  "lens": "green",
+  "gradient": true,
+  "mirror": true
+ },
+ {
+  "sku": "rayban_aviator_or_rose",
+  "family": "rayban_aviator",
+  "label": "Ray-Ban RB3025 001/3E Gold Frame / Brown-Pink Silver Flash Lens 58mm",
+  "frame": "gold",
+  "lens": "pink",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "rayban_round_or_orangeFlash",
+  "family": "rayban_round",
+  "label": "New Authentic Ray-Ban RB 3447 112/Z2 50mm Round Matte Gold / Brown Mirror Pink",
+  "frame": "gold",
+  "lens": "orange",
+  "gradient": false,
+  "mirror": true
+ },
+ {
+  "sku": "rayban_erika_noir_vert",
+  "family": "rayban_erika",
+  "label": "Ray Ban RB4171 601/2P 54M Black/Polarized Green+FREE Complimentary Eyewear Care Kit",
+  "frame": "black",
+  "lens": "green",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "rayban_ferrari_noir_or_mirror_chromance",
+  "family": "rayban_ferrari",
+  "label": "Rayban Ferrari Black Gold",
+  "frame": "black",
+  "lens": null,
+  "gradient": false,
+  "mirror": true
+ },
+ {
+  "sku": "rayban_cockpit_noir_bleu_gradient_flash",
+  "family": "rayban_cockpit",
+  "label": "Ray Ban RB3362 002/4O 59M Shiny Black/Blue Gradient Flash",
+  "frame": "black",
+  "lens": "blue",
+  "gradient": true,
+  "mirror": true
+ },
+ {
+  "sku": "rayban_round_gun_grisDegrade",
+  "family": "rayban_round",
+  "label": "Ray-Ban RB3447",
+  "frame": "gunmetal",
+  "lens": "grey",
+  "gradient": true,
+  "mirror": false
+ },
+ {
+  "sku": "carrera_118S_black",
+  "family": "carrera_118S",
+  "label": "Carrera 118/S Black/Grey GTN/P9",
+  "frame": "black",
+  "lens": null,
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "carrera_118S_black_gold_gray",
+  "family": "carrera_118S",
+  "label": "Carrera 118/S Black Gold Grey 118/S REW DX",
+  "frame": "black",
+  "lens": "grey",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "carrera_118S_havane_blue",
+  "family": "carrera_118S",
+  "label": "Carrera 118/S Havana Blue T6L/8F",
+  "frame": "tortoise",
+  "lens": "blue",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "carrera_118S_blue_gray_degrade",
+  "family": "carrera_118S",
+  "label": "Carrera 118/S Blue Grey T6M HD",
+  "frame": "blue",
+  "lens": "grey",
+  "gradient": true,
+  "mirror": false
+ },
+ {
+  "sku": "carrera_118S_havane_marron",
+  "family": "carrera_118S",
+  "label": "Carrera 118/S Havana Brown L2L/NR",
+  "frame": "tortoise",
+  "lens": "brown",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "carrera_118S_black_green",
+  "family": "carrera_118S",
+  "label": "Carrera 118/S Black Green GUY/D5",
+  "frame": "black",
+  "lens": "green",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "carrera_113S_gold_green",
+  "family": "carrera_113S",
+  "label": "Carrera 113/S Gold Green J5G UC",
+  "frame": "gold",
+  "lens": "green",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "carrera_113S_silver_silver_mirror",
+  "family": "carrera_113S",
+  "label": "Carrera 113/S Silver 010 SS",
+  "frame": "silver",
+  "lens": null,
+  "gradient": false,
+  "mirror": true
+ },
+ {
+  "sku": "carrera_113S_blue",
+  "family": "carrera_113S",
+  "label": "Carrera 113/S Blue D6K KU",
+  "frame": "blue",
+  "lens": null,
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "carrera_119S_havana_blue",
+  "family": "carrera_119S",
+  "label": "Carrera 119/S Havana Blue T6L/8F",
+  "frame": "tortoise",
+  "lens": "blue",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "carrera_114S_black_brown",
+  "family": "carrera_114S",
+  "label": "Carrera 114/S Black Brown 003 70",
+  "frame": "black",
+  "lens": "brown",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "carrera_116s_black_blue",
+  "family": "carrera_116s",
+  "label": "Carrera 116/S Black Blue RFB UY",
+  "frame": "black",
+  "lens": "blue",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "carrera_5029_black_green",
+  "family": "carrera_5029",
+  "label": "Carrera 5029NS Black Green D28 D5",
+  "frame": "black",
+  "lens": "green",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "carrera_6008_black_brown",
+  "family": "carrera_6008",
+  "label": "Carrera 6008 Black Brown ANS 70",
+  "frame": "black",
+  "lens": "brown",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "carrera_113S_gold_black_red",
+  "family": "carrera_113S",
+  "label": "Carrera 113/S Black Gold Red 1PW W6",
+  "frame": "gold",
+  "lens": "grey",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "carrera_114S_blue_gray",
+  "family": "carrera_114S",
+  "label": "Carrera 114/S Blue Grey D6K P9",
+  "frame": "blue",
+  "lens": "grey",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "carrera_119S_blue_gray_gradient",
+  "family": "carrera_119S",
+  "label": "Carrera 119/S Blue Grey T6M HD",
+  "frame": "blue",
+  "lens": "grey",
+  "gradient": true,
+  "mirror": false
+ },
+ {
+  "sku": "carrera_116s_black_brown_gradient",
+  "family": "carrera_116s",
+  "label": "Carrera 116/S Black Brown RFB FI",
+  "frame": "black",
+  "lens": "brown",
+  "gradient": true,
+  "mirror": false
+ },
+ {
+  "sku": "carrera_5029_havana_brown_gradient",
+  "family": "carrera_5029",
+  "label": "Carrera 5029NS  Havana Brown DWJ S1",
+  "frame": "tortoise",
+  "lens": "brown",
+  "gradient": true,
+  "mirror": false
+ },
+ {
+  "sku": "carrera_113S_gold_brown",
+  "family": "carrera_113S",
+  "label": "Carrera 113/SGold Brown 029Q D8",
+  "frame": "gold",
+  "lens": "brown",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "carrera_119S_black_green",
+  "family": "carrera_119S",
+  "label": "Carrera 119/S Black Green GUY/D5",
+  "frame": "black",
+  "lens": "green",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "carrera_116s_black_gray_gradient",
+  "family": "carrera_116s",
+  "label": "Carrera 116/S Black Grey 003 HD",
+  "frame": "black",
+  "lens": "grey",
+  "gradient": true,
+  "mirror": false
+ },
+ {
+  "sku": "carrera_5003_havana_brown_flash_",
+  "family": "carrera_5003",
+  "label": "Carrera 5003 Havana Brown DDM 1L",
+  "frame": "tortoise",
+  "lens": "brown",
+  "gradient": false,
+  "mirror": true
+ },
+ {
+  "sku": "carrera_5029_havana_blue_1",
+  "family": "carrera_5029",
+  "label": "Carrera 5029NS Gold Grey T4E 9O",
+  "frame": "tortoise",
+  "lens": "blue",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "carrera_113S_gold_brown_gradient",
+  "family": "carrera_113S",
+  "label": "Carrera 113/S Gold Brown 029Q D8",
+  "frame": "gold",
+  "lens": "brown",
+  "gradient": true,
+  "mirror": false
+ },
+ {
+  "sku": "carrera_119S_black_gray",
+  "family": "carrera_119S",
+  "label": "Carrera 119/S Black Grey GTN/P9",
+  "frame": "black",
+  "lens": "grey",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "carrera_116s_black_brown",
+  "family": "carrera_116s",
+  "label": "Carrera 116/S Black Brown 003 70",
+  "frame": "black",
+  "lens": "brown",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "carrera_5003_gray_gray_gradient",
+  "family": "carrera_5003",
+  "label": "Carrera 5003 Grey DDL JJ",
+  "frame": "grey",
+  "lens": "grey",
+  "gradient": true,
+  "mirror": false
+ },
+ {
+  "sku": "carrera_5029_havana_blue",
+  "family": "carrera_5029",
+  "label": "Carrera 5029NS Havana Blue RFE 9A",
+  "frame": "tortoise",
+  "lens": "blue",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "carrera_114S_black_gray_gradient",
+  "family": "carrera_114S",
+  "label": "Carrera 114/S Black Grey 003 HD",
+  "frame": "black",
+  "lens": "grey",
+  "gradient": true,
+  "mirror": false
+ },
+ {
+  "sku": "carrera_119S_havana_brown",
+  "family": "carrera_119S",
+  "label": "Carrera 119/S Havana Brown L2L/NR",
+  "frame": "tortoise",
+  "lens": "brown",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "carrera_116s_blue_gray",
+  "family": "carrera_116s",
+  "label": "Carrera 116/S Blue Grey D6K P9",
+  "frame": "blue",
+  "lens": "grey",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "carrera_5003_bleu_gris_flash",
+  "family": "carrera_5003",
+  "label": "Carrera 5003 Blue Grey DDN/9Y",
+  "frame": "blue",
+  "lens": "grey",
+  "gradient": false,
+  "mirror": true
+ },
+ {
+  "sku": "carrera_6008_havane_green",
+  "family": "carrera_6008",
+  "label": "Carrera 6008 Havana Green 100 DJ",
+  "frame": "tortoise",
+  "lens": "green",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "frogskins_black_brown",
+  "family": "frogskins",
+  "label": "Oakley Frogskins Black Brown 9013",
+  "frame": "black",
+  "lens": "brown",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "flak_black_blue",
+  "family": "flak",
+  "label": "Oakley Flak Black Blue 9188",
+  "frame": "black",
+  "lens": "blue",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "flak_white_blue",
+  "family": "flak",
+  "label": "Oakley Flak White Blue 918820",
+  "frame": "white",
+  "lens": "blue",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "latch_havana_green",
+  "family": "latch",
+  "label": "Oakley Latch Havana Green 9265",
+  "frame": "tortoise",
+  "lens": "green",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "frogskins_black_gray",
+  "family": "frogskins",
+  "label": "Oakley Frogskins Black Grey 9245-01",
+  "frame": "black",
+  "lens": "grey",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "flak_white_orange",
+  "family": "flak",
+  "label": "Oakley Flak White Orange 9188",
+  "frame": "white",
+  "lens": "orange",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "frogskins_transparent_blue",
+  "family": "frogskins",
+  "label": "Oakley Frogskins Transparent Blue 9013",
+  "frame": "crystal",
+  "lens": "blue",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "flak_black_gray",
+  "family": "flak",
+  "label": "Oakley Flak Black Grey 9188",
+  "frame": "black",
+  "lens": "grey",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "frogskins_green_brown",
+  "family": "frogskins",
+  "label": "Oakley Frogskins Green Brown 9013",
+  "frame": "green",
+  "lens": "brown",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "latch_black_gray",
+  "family": "latch",
+  "label": "Oakley Latch Black Grey 9265 01",
+  "frame": "black",
+  "lens": "grey",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "latch_black_blue",
+  "family": "latch",
+  "label": "Oakley Latch Black Blue 9265 30",
+  "frame": "black",
+  "lens": "blue",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "holbrook_black_gray",
+  "family": "holbrook",
+  "label": "Oakley Holbrook Black Grey 9102 02",
+  "frame": "black",
+  "lens": "grey",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "catalyst_black_orange",
+  "family": "catalyst",
+  "label": "Oakley Catalyst Black Orange 9272 04",
+  "frame": "black",
+  "lens": "orange",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "catalyst_black_red",
+  "family": "catalyst",
+  "label": "Oakley Catalyst Black Red 9272 07",
+  "frame": "black",
+  "lens": "red",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "catalyst_black_yellow_gray",
+  "family": "catalyst",
+  "label": "Oakley Catalyst Black Yellow Grey 9272 17",
+  "frame": "black",
+  "lens": "grey",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "holbrook_black_bright_blue",
+  "family": "holbrook",
+  "label": "Oakley Catalyst Black Blue 9272 22",
+  "frame": "black",
+  "lens": "blue",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "holbrook_black_purple",
+  "family": "holbrook",
+  "label": "Oakley Holbrook Black Purple 9102 26",
+  "frame": "black",
+  "lens": "purple",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "latch_black_orange",
+  "family": "latch",
+  "label": "Oakley Latch Black Orange 9265 29",
+  "frame": "black",
+  "lens": "orange",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "catalyst_gray_silver",
+  "family": "catalyst",
+  "label": "Oakley Catalyst Grey Silver 9272 03",
+  "frame": "grey",
+  "lens": null,
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "holbrook_black_blue",
+  "family": "holbrook",
+  "label": "Oakley Holbrook Black Blue 9102 52",
+  "frame": "black",
+  "lens": "blue",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "oakley_radar_path_black_silver",
+  "family": "oakley_radar_path",
+  "label": "Oakley Radar Path Black Silver 9208-5238",
+  "frame": "black",
+  "lens": null,
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "oakley_m2_black_gray",
+  "family": "oakley_m2",
+  "label": "Oakley M2 Black Grey 9343-09",
+  "frame": "black",
+  "lens": "grey",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "oakley_jawbreak_black_pink",
+  "family": "oakley_jawbreak",
+  "label": "Oakley Jawbreaker Black Pink 9290-08",
+  "frame": "black",
+  "lens": "pink",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "oakley_radar_path_black_orange",
+  "family": "oakley_radar_path",
+  "label": "Oakley Radar Path Black Orange 9208-19",
+  "frame": "black",
+  "lens": "orange",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "oakley_radar_path_black_blue_pink",
+  "family": "oakley_radar_path",
+  "label": "Oakley Radar Path Black Pink Blue",
+  "frame": "black",
+  "lens": "blue",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "oakley_jawbreak_black_silver",
+  "family": "oakley_jawbreak",
+  "label": "Oakley Jawbreaker Black Silver 9290-1931",
+  "frame": "black",
+  "lens": null,
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "oakley_jawbreak_black_gray",
+  "family": "oakley_jawbreak",
+  "label": "Oakley Jawbreaker Black Grey 9290-01",
+  "frame": "black",
+  "lens": "grey",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "oakley_radar_path_black_pink",
+  "family": "oakley_radar_path",
+  "label": "Oakley Radar Path Black Pink 9275-11",
+  "frame": "black",
+  "lens": "pink",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "oakley_m2_black_white_orange",
+  "family": "oakley_m2",
+  "label": "Oakley M2 Blanc White 9343-05",
+  "frame": "black",
+  "lens": "orange",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "oakley_jawbreak_white_pink",
+  "family": "oakley_jawbreak",
+  "label": "Oakley Jawbreaker White Pink 9290-2731",
+  "frame": "white",
+  "lens": "pink",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "oakley_m2_black_red_pink",
+  "family": "oakley_m2",
+  "label": "Oakley M2 Red Pink 9343-1145",
+  "frame": "black",
+  "lens": "pink",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "aliexpress_cateye01_black_red",
+  "family": "aliexpress_cateye01",
+  "label": "Cat Eye Style (Black & Red)",
+  "frame": "black",
+  "lens": "red",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "aliexpress_cateye01_gold_silver",
+  "family": "aliexpress_cateye01",
+  "label": "Cat Eye Style (Gold & Silver)",
+  "frame": "gold",
+  "lens": null,
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "aliexpress_thuglife_green",
+  "family": "aliexpress_thuglife",
+  "label": "Thug Life (Blue Green)",
+  "frame": "green",
+  "lens": null,
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "aliexpress_steampunk_gold_blue_mirror",
+  "family": "aliexpress_steampunk",
+  "label": "Steampunk (Gold & Blue)",
+  "frame": "gold",
+  "lens": "blue",
+  "gradient": false,
+  "mirror": true
+ },
+ {
+  "sku": "aliexpress_steampunk_silver_silver",
+  "family": "aliexpress_steampunk",
+  "label": "Steampunk (Silver)",
+  "frame": "silver",
+  "lens": null,
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "aliexpress_steampunk_brass_gold",
+  "family": "aliexpress_steampunk",
+  "label": "Steampunk (Brass & Gold)",
+  "frame": "gold",
+  "lens": null,
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "aliexpress_wayfarer_style_brown_brown",
+  "family": "aliexpress_wayfarer_style",
+  "label": "Wayfarer Style (Brown)",
+  "frame": "brown",
+  "lens": "brown",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "aliexpress_wayfarer_style_black_gold",
+  "family": "aliexpress_wayfarer_style",
+  "label": "Wayfarer Style (Black & Gold)",
+  "frame": "black",
+  "lens": null,
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "aliexpress_clubmaster_style_black_silver_clear",
+  "family": "aliexpress_clubmaster_style",
+  "label": "Clubmaster Style (Black & Clear)",
+  "frame": "black",
+  "lens": "clear",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "aliexpress_clubmaster_style_white_brown",
+  "family": "aliexpress_clubmaster_style",
+  "label": "Clubmaster Style (White & Brown",
+  "frame": "white",
+  "lens": "brown",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "aliexpress_cateye02_black_black",
+  "family": "aliexpress_cateye02",
+  "label": "Cat Eye Style (Balck & Grey)",
+  "frame": "black",
+  "lens": "grey",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "aliexpress_polarsnow_black_silver",
+  "family": "aliexpress_polarsnow",
+  "label": "Polarsnow (Black & Grey)",
+  "frame": "black",
+  "lens": null,
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "aliexpress_veithdia_yellow",
+  "family": "aliexpress_veithdia",
+  "label": "Veithdia (Gold & Grey)",
+  "frame": "yellow",
+  "lens": null,
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "aliexpress_cateye01_black_gray",
+  "family": "aliexpress_cateye01",
+  "label": "Cat Eye Style (Black & Grey)",
+  "frame": "black",
+  "lens": "grey",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "aliexpress_thuglife_blue",
+  "family": "aliexpress_thuglife",
+  "label": "Thug Life (Blue )",
+  "frame": "blue",
+  "lens": null,
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "aliexpress_steampunk_gold_pink",
+  "family": "aliexpress_steampunk",
+  "label": "Steampunk (Gold & Pink)",
+  "frame": "gold",
+  "lens": "pink",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "aliexpress_steampunk_silver_black",
+  "family": "aliexpress_steampunk",
+  "label": "Steampunk (Silver & Grey)",
+  "frame": "silver",
+  "lens": "grey",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "aliexpress_steampunk_black_black",
+  "family": "aliexpress_steampunk",
+  "label": "Steampunk (Black & Grey)",
+  "frame": "black",
+  "lens": "grey",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "aliexpress_wayfarer_style_black_greeb",
+  "family": "aliexpress_wayfarer_style",
+  "label": "Wayfarer Style (Black & Green)",
+  "frame": "black",
+  "lens": null,
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "aliexpress_wayfarer_style_transparent_orange",
+  "family": "aliexpress_wayfarer_style",
+  "label": "Wayfarer Style (Transparent & Orange)",
+  "frame": "crystal",
+  "lens": "orange",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "aliexpress_clubmaster_style_black_silver_blue",
+  "family": "aliexpress_clubmaster_style",
+  "label": "Clubmaster Style (Black & Blue",
+  "frame": "black",
+  "lens": "blue",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "aliexpress_clubmaster_style_havane_brown",
+  "family": "aliexpress_clubmaster_style",
+  "label": "Clubmaster Style (Havana & Marron)",
+  "frame": "tortoise",
+  "lens": "brown",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "aliexpress_clubmaster_style_havane_gold_brown",
+  "family": "aliexpress_clubmaster_style",
+  "label": "Clubmaster style (Dark Havana & Brown)",
+  "frame": "tortoise",
+  "lens": "brown",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "aliexpress_cateye02_gold_brown",
+  "family": "aliexpress_cateye02",
+  "label": "Cat Eye Style (Gold & Brown)",
+  "frame": "gold",
+  "lens": "brown",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "aliexpress_veithdia_gray",
+  "family": "aliexpress_veithdia",
+  "label": "Veithdia (Grey)",
+  "frame": "grey",
+  "lens": null,
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "aliexpress_cateye01_black_blue",
+  "family": "aliexpress_cateye01",
+  "label": "Cat Eye Style (Black & Blue)",
+  "frame": "black",
+  "lens": "blue",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "aliexpress_thuglife_yellow",
+  "family": "aliexpress_thuglife",
+  "label": "Thug Life (Yellow)",
+  "frame": "yellow",
+  "lens": null,
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "aliexpress_steampunk_gold_black",
+  "family": "aliexpress_steampunk",
+  "label": "Steampunk (Gold & Grey)",
+  "frame": "gold",
+  "lens": "grey",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "aliexpress_steampunk_gold_orange",
+  "family": "aliexpress_steampunk",
+  "label": "Steampunk (Gold & Orange)",
+  "frame": "gold",
+  "lens": "orange",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "aliexpress_steampunk_black_red",
+  "family": "aliexpress_steampunk",
+  "label": "Steampunk (Black & Red)",
+  "frame": "black",
+  "lens": "red",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "aliexpress_wayfarer_style_black_blue",
+  "family": "aliexpress_wayfarer_style",
+  "label": "Wayfarer Style (Black & Blue)",
+  "frame": "black",
+  "lens": "blue",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "aliexpress_wayfarer_style_black_silver",
+  "family": "aliexpress_wayfarer_style",
+  "label": "Wayferer Style ( Black & Silver",
+  "frame": "black",
+  "lens": null,
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "aliexpress_clubmaster_style_black_gold_gray",
+  "family": "aliexpress_clubmaster_style",
+  "label": "Clubmaster Style (Black & Grey)",
+  "frame": "black",
+  "lens": "grey",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "aliexpress_clubmaster_style_cyan_silver_gray",
+  "family": "aliexpress_clubmaster_style",
+  "label": "Clubmaster Style (Cyan & Purple)",
+  "frame": "blue",
+  "lens": "grey",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "aliexpress_clubmaster_style_black_green_blue",
+  "family": "aliexpress_clubmaster_style",
+  "label": "Clubmaster Style (Black & Green / Blue)",
+  "frame": "black",
+  "lens": "green",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "aliexpress_cateye02_gold_blue",
+  "family": "aliexpress_cateye02",
+  "label": "Cat Eye Style (Gold & Blue)",
+  "frame": "gold",
+  "lens": "blue",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "aliexpress_veithdia_gold",
+  "family": "aliexpress_veithdia",
+  "label": "Veithdia (Gold & Grey)",
+  "frame": "gold",
+  "lens": null,
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "aliexpress_cateye01_gold_gray",
+  "family": "aliexpress_cateye01",
+  "label": "Cat Eye Style (Gold & Grey)",
+  "frame": "gold",
+  "lens": "grey",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "aliexpress_cateye01_silver_silver",
+  "family": "aliexpress_cateye01",
+  "label": "Cat Eye Style (Silver)",
+  "frame": "silver",
+  "lens": null,
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "aliexpress_thuglife_silver",
+  "family": "aliexpress_thuglife",
+  "label": "Thug Life (Silver)",
+  "frame": "silver",
+  "lens": null,
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "aliexpress_steampunk_gold_green_mirror",
+  "family": "aliexpress_steampunk",
+  "label": "Steampunk (Gold & Blue / Green)",
+  "frame": "gold",
+  "lens": "green",
+  "gradient": false,
+  "mirror": true
+ },
+ {
+  "sku": "aliexpress_steampunk_silver_red",
+  "family": "aliexpress_steampunk",
+  "label": "Steampunk (Silver & Red)",
+  "frame": "silver",
+  "lens": "red",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "aliexpress_steampunk_brass_brown",
+  "family": "aliexpress_steampunk",
+  "label": "Steampunk (Brass & Brown)",
+  "frame": "gold",
+  "lens": "brown",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "aliexpress_wayfarer_style_black_orange",
+  "family": "aliexpress_wayfarer_style",
+  "label": "Wayfarer Style (Black & Orange)",
+  "frame": "black",
+  "lens": "orange",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "aliexpress_clubmaster_style_gold_black",
+  "family": "aliexpress_clubmaster_style",
+  "label": "Clubmaster Style (Black & Gris)",
+  "frame": "gold",
+  "lens": "grey",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "aliexpress_clubmaster_style_havane_gold_clear",
+  "family": "aliexpress_clubmaster_style",
+  "label": "Clubmaster Style (Havana & Clear)",
+  "frame": "tortoise",
+  "lens": "clear",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "aliexpress_clubmaster_style_black_green",
+  "family": "aliexpress_clubmaster_style",
+  "label": "Clubmaster Style (Black & Green)",
+  "frame": "black",
+  "lens": "green",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "aliexpress_cateye02_Gold_black",
+  "family": "aliexpress_cateye02",
+  "label": "Cat Eye Style (Gold & Black)",
+  "frame": "gold",
+  "lens": "grey",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "aliexpress_veithdia_black",
+  "family": "aliexpress_veithdia",
+  "label": "Veithdia (Black & Grey)",
+  "frame": "black",
+  "lens": null,
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "aliexpress_veithdia_silver",
+  "family": "aliexpress_veithdia",
+  "label": "Veithdia (Grey & Silver)",
+  "frame": "silver",
+  "lens": null,
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "aliexpress_steampunk_gold_red",
+  "family": "aliexpress_steampunk",
+  "label": "Steampunk (Gold & Red)",
+  "frame": "gold",
+  "lens": "red",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "aliexpress_steampunk_silver_blue_mirror",
+  "family": "aliexpress_steampunk",
+  "label": "Steampunk (Silver & Blue)",
+  "frame": "silver",
+  "lens": "blue",
+  "gradient": false,
+  "mirror": true
+ },
+ {
+  "sku": "aliexpress_thuglife_gray_black",
+  "family": "aliexpress_thuglife",
+  "label": "Thug Life (Gray)",
+  "frame": "grey",
+  "lens": "grey",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "aliexpress_cateye01_gold_pink",
+  "family": "aliexpress_cateye01",
+  "label": "Cat Eye Style (Gold & Pink)",
+  "frame": "gold",
+  "lens": "pink",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "aliexpress_wayfarer_style_black_black",
+  "family": "aliexpress_wayfarer_style",
+  "label": "Wayfarer Style (Black & Grey)",
+  "frame": "black",
+  "lens": "grey",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "aliexpress_clubmaster_style_silver_black",
+  "family": "aliexpress_clubmaster_style",
+  "label": "Clubmaster Style (Black & Grey)",
+  "frame": "silver",
+  "lens": "grey",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "aliexpress_wayfarer_style_mat_black_black",
+  "family": "aliexpress_wayfarer_style_mat",
+  "label": "Wayfarer Style (Matt  Black& Grey)",
+  "frame": "black",
+  "lens": "grey",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "aliexpress_steampunk_gold_clear",
+  "family": "aliexpress_steampunk",
+  "label": "Steampunk (Gold & Clear)",
+  "frame": "gold",
+  "lens": "clear",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "aliexpress_clubmaster_style_black_orange",
+  "family": "aliexpress_clubmaster_style",
+  "label": "Clubmaster Style (Black & Orange)",
+  "frame": "black",
+  "lens": "orange",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "aliexpress_clubmaster_style_havane_clear",
+  "family": "aliexpress_clubmaster_style",
+  "label": "Clubmaster Style (Havana & Clear",
+  "frame": "tortoise",
+  "lens": "clear",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "aliexpress_cateye02_gold_pink",
+  "family": "aliexpress_cateye02",
+  "label": "Cat Eye Style (Gold & Pink)",
+  "frame": "gold",
+  "lens": "pink",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "aliexpress_veithdia_blue",
+  "family": "aliexpress_veithdia",
+  "label": "Veithdia (Black & Blue)",
+  "frame": "blue",
+  "lens": null,
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "mykita_black",
+  "family": "mykita",
+  "label": "Mykita Aviator Doug N01",
+  "frame": "black",
+  "lens": null,
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "mykita_black_bronze_gradient",
+  "family": "mykita",
+  "label": "Mykita Aviator Doug N01",
+  "frame": "black",
+  "lens": null,
+  "gradient": true,
+  "mirror": false
+ },
+ {
+  "sku": "mykita_black_gold_green",
+  "family": "mykita",
+  "label": "Mykita Aviator Doug N01",
+  "frame": "black",
+  "lens": "green",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "persol_PO0649_havana_green",
+  "family": "persol_PO0649",
+  "label": "Persol Havana Green 0649",
+  "frame": "tortoise",
+  "lens": "green",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "persol_PO0649_havana_brown",
+  "family": "persol_PO0649",
+  "label": "Persol Havana Brown 0649",
+  "frame": "tortoise",
+  "lens": "brown",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "persol_PO3105S_havana_blue",
+  "family": "persol_PO3105S",
+  "label": "Persol Havana Blue 3105S",
+  "frame": "tortoise",
+  "lens": "blue",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "persol_PO0714_havana_blue",
+  "family": "persol_PO0714",
+  "label": "Persol Havana Blue 0714",
+  "frame": "tortoise",
+  "lens": "blue",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "persol_PO0649_havana_blue",
+  "family": "persol_PO0649",
+  "label": "Persol Havana Blue 0649",
+  "frame": "tortoise",
+  "lens": "blue",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "persol_PO3105S_havana_green",
+  "family": "persol_PO3105S",
+  "label": "Persol Havana Green 3105S",
+  "frame": "tortoise",
+  "lens": "green",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "persol_PO3105S_black_green",
+  "family": "persol_PO3105S",
+  "label": "Persol Black Green 3105S",
+  "frame": "black",
+  "lens": "green",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "persol_PO0714_havana_green",
+  "family": "persol_PO0714",
+  "label": "Persol Havana Green 0714",
+  "frame": "tortoise",
+  "lens": "green",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "persol_PO0714_havana_brown",
+  "family": "persol_PO0714",
+  "label": "Persol Havana Brown 0714",
+  "frame": "tortoise",
+  "lens": "brown",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "thierry_lasry_black_grey",
+  "family": "thierry_lasry",
+  "label": "Thierry Lasry Lively Black Brown",
+  "frame": "black",
+  "lens": "grey",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "smcc_SC0021S_black_hite",
+  "family": "smcc_SC0021S",
+  "label": "Stella McCartney Black White",
+  "frame": "black",
+  "lens": null,
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "dior_black_gold",
+  "family": "dior",
+  "label": "Dior Murmure Black Gold",
+  "frame": "black",
+  "lens": null,
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "prada_black_gold",
+  "family": "prada",
+  "label": "Prada Black Gold PR 01OS",
+  "frame": "black",
+  "lens": null,
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "gucci_black_havana",
+  "family": "gucci",
+  "label": "Gucci Black Havana Grey",
+  "frame": "black",
+  "lens": null,
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "burberry_brown",
+  "family": "burberry",
+  "label": "Burberry Brown Gold",
+  "frame": "brown",
+  "lens": null,
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "gucci_havana_green",
+  "family": "gucci",
+  "label": "Gucci Havana Green",
+  "frame": "tortoise",
+  "lens": "green",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "smcc_SC0025S_pink_brown",
+  "family": "smcc_SC0025S",
+  "label": "Stella McCartney Pink Brown SC0025S",
+  "frame": "pink",
+  "lens": "brown",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "polaroid_6003_blue_grey",
+  "family": "polaroid_6003",
+  "label": "Polaroid 6003 Blue Grey",
+  "frame": "blue",
+  "lens": "grey",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "polaroid_6003_black_grey",
+  "family": "polaroid_6003",
+  "label": "Polaroid 6003 Black Grey",
+  "frame": "black",
+  "lens": "grey",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "polaroid_1013_black_grey",
+  "family": "polaroid_1013",
+  "label": "Polaroid 1013 Black Grey",
+  "frame": "black",
+  "lens": "grey",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "polaroid_6009_black_gold",
+  "family": "polaroid_6009",
+  "label": "Polaroid 6009 Black Gold",
+  "frame": "black",
+  "lens": null,
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "polaroid_4005_havana_grey",
+  "family": "polaroid_4005",
+  "label": "Polaroid 4005 Havana Grey",
+  "frame": "tortoise",
+  "lens": "grey",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "polaroid_6003_havana_brown",
+  "family": "polaroid_6003",
+  "label": "Polaroid 6003 Havana Brown",
+  "frame": "tortoise",
+  "lens": "brown",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "polaroid_4023_black_green",
+  "family": "polaroid_4023",
+  "label": "Polaroid 4023 Black Green",
+  "frame": "black",
+  "lens": "green",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "polaroid_7009_black_yellow_grey",
+  "family": "polaroid_7009",
+  "label": "Polaroid 7009 Black Yellow Grey",
+  "frame": "black",
+  "lens": "grey",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "polaroid_1013_havana_green",
+  "family": "polaroid_1013",
+  "label": "Polaroid 1013 Havana Green",
+  "frame": "tortoise",
+  "lens": "green",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "polaroid_6016_red_grey",
+  "family": "polaroid_6016",
+  "label": "Polaroid 6016 Red Grey",
+  "frame": "red",
+  "lens": "grey",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "polaroid_6016_blue_grey",
+  "family": "polaroid_6016",
+  "label": "Polaroid 6016 Blue Grey",
+  "frame": "blue",
+  "lens": "grey",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "polaroid_7009_black_red_grey",
+  "family": "polaroid_7009",
+  "label": "Polaroid 7009 Black Red Grey",
+  "frame": "black",
+  "lens": "grey",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "polaroid_7009_black_grey",
+  "family": "polaroid_7009",
+  "label": "Polaroid 7009 Black Grey",
+  "frame": "black",
+  "lens": "grey",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "polaroid_6009_black_blue",
+  "family": "polaroid_6009",
+  "label": "Polaroid 6009 Black Blue",
+  "frame": "black",
+  "lens": "blue",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "polaroid_4005_black_grey",
+  "family": "polaroid_4005",
+  "label": "Polaroid 4005 Black Grey",
+  "frame": "black",
+  "lens": "grey",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "polaroid_4023_havana_brown",
+  "family": "polaroid_4023",
+  "label": "Polaroid 4023 Havana Brown",
+  "frame": "tortoise",
+  "lens": "brown",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "polaroid_4023_black_grey",
+  "family": "polaroid_4023",
+  "label": "Polaroid 4023 Black Grey",
+  "frame": "black",
+  "lens": "grey",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "polaroid_6009_havana_orange",
+  "family": "polaroid_6009",
+  "label": "Polaroid 6009 Havana Orange",
+  "frame": "tortoise",
+  "lens": "orange",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "polaroid_6016_black_grey",
+  "family": "polaroid_6016",
+  "label": "Polaroid 6016 Black Grey",
+  "frame": "black",
+  "lens": "grey",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "marshal_noir_grisdegrade",
+  "family": "marshal",
+  "label": "Ray-Ban RB3648 Marshal Gradient Metal Sunglasses Black 002/71 - 54",
+  "frame": "black",
+  "lens": "grey",
+  "gradient": true,
+  "mirror": false
+ },
+ {
+  "sku": "rayban_wayfarer_Jeeliz",
+  "family": "rayban_wayfarer",
+  "label": "Jeeliz Sunglasses",
+  "frame": null,
+  "lens": null,
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "marshal_bronzecuivre_rosedegrade",
+  "family": "marshal",
+  "label": "Rayban Marshal RB3648 9001I1 Copper  Pink Gradient",
+  "frame": "gold",
+  "lens": "pink",
+  "gradient": true,
+  "mirror": false
+ },
+ {
+  "sku": "marshal_argent_bleudegrade",
+  "family": "marshal",
+  "label": "Ray-Ban RB3648 Marshal Unisex Metal Sunglasses Gold 001 - 54mm",
+  "frame": "silver",
+  "lens": "blue",
+  "gradient": true,
+  "mirror": false
+ },
+ {
+  "sku": "marshal_noir_vertclassiqueG15",
+  "family": "marshal",
+  "label": "Ray-Ban RB3648 Marshal Unisex Metal Sunglasses Gold 001 - 54mm",
+  "frame": "black",
+  "lens": "green",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "marshal_or_bleuclairdegrade",
+  "family": "marshal",
+  "label": "Ray-Ban RB3648 Marshal Unisex Metal Sunglasses Gold 001 - 54mm",
+  "frame": "gold",
+  "lens": "blue",
+  "gradient": true,
+  "mirror": false
+ },
+ {
+  "sku": "marshal_or_vertclassiqueg15",
+  "family": "marshal",
+  "label": "Ray-Ban RB3648 Marshal Unisex Metal Sunglasses Gold 001 - 54mm",
+  "frame": "gold",
+  "lens": "green",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "marshal_gun_marrondegrademiroir",
+  "family": "marshal",
+  "label": "Ray-Ban RB3648 Marshal Unisex Metal Sunglasses Gold 001 - 54mm",
+  "frame": "gunmetal",
+  "lens": "brown",
+  "gradient": true,
+  "mirror": true
+ },
+ {
+  "sku": "blazeaviator_argent_vertmiroir",
+  "family": "blazeaviator",
+  "label": "Ray-Ban RB3584N BLAZE AVIATOR Pink Mirror Sunglasses 905130  61mm",
+  "frame": "silver",
+  "lens": "green",
+  "gradient": false,
+  "mirror": true
+ },
+ {
+  "sku": "Outdoorsman_noir_vertclassiqueG15",
+  "family": "Outdoorsman",
+  "label": "RB 0RB3422Q Gold Sunglasses",
+  "frame": "black",
+  "lens": "green",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "blazeaviator_noir_grisdegrade",
+  "family": "blazeaviator",
+  "label": "Ray-Ban RB3584N Blaze Aviator Unisex Sunglasses 153/11 - 58mm",
+  "frame": "black",
+  "lens": "grey",
+  "gradient": true,
+  "mirror": false
+ },
+ {
+  "sku": "blazeaviator_or_bleuclairdegrade",
+  "family": "blazeaviator",
+  "label": "Ray-Ban 0rb3584n153/1158blaze Aviator Sunglasses  Demi Glos Black  58 mm",
+  "frame": "gold",
+  "lens": "blue",
+  "gradient": true,
+  "mirror": false
+ },
+ {
+  "sku": "Outdoorsman_or_marronb15",
+  "family": "Outdoorsman",
+  "label": "RB 0RB3422Q Gold Sunglasses",
+  "frame": "gold",
+  "lens": "brown",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "blazeaviator_gun_marrondegrade",
+  "family": "blazeaviator",
+  "label": "Ray-Ban RB3584N BLAZE AVIATOR Gradient Sunglasses 004/13  58mm",
+  "frame": "gunmetal",
+  "lens": "brown",
+  "gradient": true,
+  "mirror": false
+ },
+ {
+  "sku": "blazeaviator_or_vertclassique",
+  "family": "blazeaviator",
+  "label": "Ray-Ban RB3584N Blaze Aviator Unisex Sunglasses 905071 - 61mm",
+  "frame": "gold",
+  "lens": "green",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "blazeaviator_bronzecuivre_violetmiroir",
+  "family": "blazeaviator",
+  "label": "Ray-Ban RB3584N BLAZE AVIATOR Mirror Sunglasses 90531U  58mm",
+  "frame": "gold",
+  "lens": "purple",
+  "gradient": false,
+  "mirror": true
+ },
+ {
+  "sku": "Outdoorsman_or_jauneambermatic",
+  "family": "Outdoorsman",
+  "label": "RB 0RB3422Q Gold Sunglasses",
+  "frame": "gold",
+  "lens": "yellow",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "blazeaviator_or_rosemiroir",
+  "family": "blazeaviator",
+  "label": "Ray-Ban RB3584N BLAZE AVIATOR Pink Mirror Sunglasses 9052E4  61mm",
+  "frame": "gold",
+  "lens": "pink",
+  "gradient": false,
+  "mirror": true
+ },
+ {
+  "sku": "blaze_wayfarer_havane_marrondegrade",
+  "family": "blaze_wayfarer",
+  "label": "RAY-BAN RB4440N - 601S71 SUNGLASSES MATTE BLACK/GREEN 41MM",
+  "frame": "tortoise",
+  "lens": "brown",
+  "gradient": true,
+  "mirror": false
+ },
+ {
+  "sku": "blaze_wayfarer_bleu_bleudegrademiroir",
+  "family": "blaze_wayfarer",
+  "label": "RAY-BAN RB4440N - 601S71 SUNGLASSES MATTE BLACK/GREEN 41MM",
+  "frame": "blue",
+  "lens": "blue",
+  "gradient": true,
+  "mirror": true
+ },
+ {
+  "sku": "blaze_wayfarer_noir_vertclassique",
+  "family": "blaze_wayfarer",
+  "label": "RAY-BAN RB4440N - 601S71 SUNGLASSES MATTE BLACK/GREEN 41MM",
+  "frame": "black",
+  "lens": "green",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "blaze_wayfarer_noir_grisdegrademiroir",
+  "family": "blaze_wayfarer",
+  "label": "RAY-BAN RB4440N - 601S71 SUNGLASSES MATTE BLACK/GREEN 41MM",
+  "frame": "black",
+  "lens": "grey",
+  "gradient": true,
+  "mirror": true
+ },
+ {
+  "sku": "blaze_db_noir_grisdegrade",
+  "family": "blaze_db",
+  "label": "Ray-Ban 0rb4292n63257162blaze Doublebridge Square Sunglasses  Trasparent  62 mm",
+  "frame": "black",
+  "lens": "grey",
+  "gradient": true,
+  "mirror": false
+ },
+ {
+  "sku": "blaze_round_or_rosemiroir",
+  "family": "blaze_round",
+  "label": "Ray-Ban RB3574N BLAZE ROUND Mirror Sunglasses 90387J  59mm",
+  "frame": "gold",
+  "lens": "pink",
+  "gradient": false,
+  "mirror": true
+ },
+ {
+  "sku": "blaze_round_gun_marrondegrade",
+  "family": "blaze_round",
+  "label": "Ray-Ban RB3574N BLAZE ROUND Mirror Sunglasses 90387J  59mm",
+  "frame": "gunmetal",
+  "lens": "brown",
+  "gradient": true,
+  "mirror": false
+ },
+ {
+  "sku": "blaze_db_marron_rosemiroir",
+  "family": "blaze_db",
+  "label": "Ray-Ban 0rb4292n63257162blaze Doublebridge Square Sunglasses  Trasparent  62 mm",
+  "frame": "brown",
+  "lens": "pink",
+  "gradient": false,
+  "mirror": true
+ },
+ {
+  "sku": "blaze_round_bronze_rougedegrademiroir",
+  "family": "blaze_round",
+  "label": "Ray-Ban RB3574N BLAZE ROUND Mirror Sunglasses 90387J  59mm",
+  "frame": "gold",
+  "lens": "red",
+  "gradient": true,
+  "mirror": true
+ },
+ {
+  "sku": "blaze_clubmaster_bronze_rougedegrademiroir",
+  "family": "blaze_clubmaster",
+  "label": "Hot sale Fashion Ultra-textured vintage Retro oculos UV400 col female Sunglasses women stylish gafas luxury Brand Designed 3576",
+  "frame": "gold",
+  "lens": "red",
+  "gradient": true,
+  "mirror": true
+ },
+ {
+  "sku": "blaze_clubmaster_bronze_violetmiroir",
+  "family": "blaze_clubmaster",
+  "label": "Hot sale Fashion Ultra-textured vintage Retro oculos UV400 col female Sunglasses women stylish gafas luxury Brand Designed 3576",
+  "frame": "gold",
+  "lens": "purple",
+  "gradient": false,
+  "mirror": true
+ },
+ {
+  "sku": "blaze_hexagonal_noir_violetbleumiroir",
+  "family": "blaze_hexagonal",
+  "label": "Ray-Ban RB3579N BLAZE HEXAGONAL Sunglasses 001/E4  58mm",
+  "frame": "black",
+  "lens": "blue",
+  "gradient": false,
+  "mirror": true
+ },
+ {
+  "sku": "blaze_clubmaster_argent_vertargentmiroir",
+  "family": "blaze_clubmaster",
+  "label": "Hot sale Fashion Ultra-textured vintage Retro oculos UV400 col female Sunglasses women stylish gafas luxury Brand Designed 3576",
+  "frame": "silver",
+  "lens": "green",
+  "gradient": false,
+  "mirror": true
+ },
+ {
+  "sku": "blaze_clubmaster_gun_marrondegrade",
+  "family": "blaze_clubmaster",
+  "label": "Hot sale Fashion Ultra-textured vintage Retro oculos UV400 col female Sunglasses women stylish gafas luxury Brand Designed 3576",
+  "frame": "gunmetal",
+  "lens": "brown",
+  "gradient": true,
+  "mirror": false
+ },
+ {
+  "sku": "blaze_hexagonal_argent_vertargentmiroir",
+  "family": "blaze_hexagonal",
+  "label": "Ray-Ban RB3579N BLAZE HEXAGONAL Sunglasses 001/E4  58mm",
+  "frame": "silver",
+  "lens": "green",
+  "gradient": false,
+  "mirror": true
+ },
+ {
+  "sku": "blaze_round_noir_violetbleumiroir",
+  "family": "blaze_round",
+  "label": "Ray-Ban RB3574N BLAZE ROUND Mirror Sunglasses 90387J  59mm",
+  "frame": "black",
+  "lens": "blue",
+  "gradient": false,
+  "mirror": true
+ },
+ {
+  "sku": "blaze_db_blanc_vertmiroir",
+  "family": "blaze_db",
+  "label": "Ray-Ban 0rb4292n63257162blaze Doublebridge Square Sunglasses  Trasparent  62 mm",
+  "frame": "white",
+  "lens": "green",
+  "gradient": false,
+  "mirror": true
+ },
+ {
+  "sku": "blaze_hexagonal_or_vertclassic",
+  "family": "blaze_hexagonal",
+  "label": "Ray-Ban RB3579N BLAZE HEXAGONAL Sunglasses 001/E4  58mm",
+  "frame": "gold",
+  "lens": "green",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "blaze_hexagonal_or_rosemiroir",
+  "family": "blaze_hexagonal",
+  "label": "Ray-Ban RB3579N BLAZE HEXAGONAL Sunglasses 001/E4  58mm",
+  "frame": "gold",
+  "lens": "pink",
+  "gradient": false,
+  "mirror": true
+ },
+ {
+  "sku": "blaze_db_transparent_vertclassic",
+  "family": "blaze_db",
+  "label": "Ray-Ban 0rb4292n63257162blaze Doublebridge Square Sunglasses  Trasparent  62 mm",
+  "frame": "crystal",
+  "lens": "green",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "blaze_round_noir_grisdegrade",
+  "family": "blaze_round",
+  "label": "Ray-Ban RB3574N BLAZE ROUND Mirror Sunglasses 90387J  59mm",
+  "frame": "black",
+  "lens": "grey",
+  "gradient": true,
+  "mirror": false
+ },
+ {
+  "sku": "blaze_round_bronze_violetmiroir",
+  "family": "blaze_round",
+  "label": "Ray-Ban RB3574N BLAZE ROUND Mirror Sunglasses 90387J  59mm",
+  "frame": "gold",
+  "lens": "purple",
+  "gradient": false,
+  "mirror": true
+ },
+ {
+  "sku": "blaze_clubmaster_bleu_orangemiroir",
+  "family": "blaze_clubmaster",
+  "label": "Hot sale Fashion Ultra-textured vintage Retro oculos UV400 col female Sunglasses women stylish gafas luxury Brand Designed 3576",
+  "frame": "blue",
+  "lens": "orange",
+  "gradient": false,
+  "mirror": true
+ },
+ {
+  "sku": "blaze_hexagonal_bleu_orangemiroir",
+  "family": "blaze_hexagonal",
+  "label": "Ray-Ban RB3579N BLAZE HEXAGONAL Sunglasses 001/E4  58mm",
+  "frame": "blue",
+  "lens": "orange",
+  "gradient": false,
+  "mirror": true
+ },
+ {
+  "sku": "blaze_clubmaster_or_vertclassic",
+  "family": "blaze_clubmaster",
+  "label": "Hot sale Fashion Ultra-textured vintage Retro oculos UV400 col female Sunglasses women stylish gafas luxury Brand Designed 3576",
+  "frame": "gold",
+  "lens": "green",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "blaze_clubmaster_or_rosemiroir",
+  "family": "blaze_clubmaster",
+  "label": "Hot sale Fashion Ultra-textured vintage Retro oculos UV400 col female Sunglasses women stylish gafas luxury Brand Designed 3576",
+  "frame": "gold",
+  "lens": "pink",
+  "gradient": false,
+  "mirror": true
+ },
+ {
+  "sku": "blaze_round_or_bleudegrademiroir",
+  "family": "blaze_round",
+  "label": "Ray-Ban RB3574N BLAZE ROUND Mirror Sunglasses 90387J  59mm",
+  "frame": "gold",
+  "lens": "blue",
+  "gradient": true,
+  "mirror": true
+ },
+ {
+  "sku": "blaze_clubmaster_or_bleudegrademiroir",
+  "family": "blaze_clubmaster",
+  "label": "Hot sale Fashion Ultra-textured vintage Retro oculos UV400 col female Sunglasses women stylish gafas luxury Brand Designed 3576",
+  "frame": "gold",
+  "lens": "blue",
+  "gradient": true,
+  "mirror": true
+ },
+ {
+  "sku": "blaze_db_gris_violetmiroir",
+  "family": "blaze_db",
+  "label": "Ray-Ban 0rb4292n63257162blaze Doublebridge Square Sunglasses  Trasparent  62 mm",
+  "frame": "grey",
+  "lens": "purple",
+  "gradient": false,
+  "mirror": true
+ },
+ {
+  "sku": "blaze_round_bleu_orangemiroir",
+  "family": "blaze_round",
+  "label": "Ray-Ban RB3574N BLAZE ROUND Mirror Sunglasses 90387J  59mm",
+  "frame": "blue",
+  "lens": "orange",
+  "gradient": false,
+  "mirror": true
+ },
+ {
+  "sku": "blaze_round_argent_vertargentmiroir",
+  "family": "blaze_round",
+  "label": "Ray-Ban RB3574N BLAZE ROUND Mirror Sunglasses 90387J  59mm",
+  "frame": "silver",
+  "lens": "green",
+  "gradient": false,
+  "mirror": true
+ },
+ {
+  "sku": "blaze_round_or_vertclassic",
+  "family": "blaze_round",
+  "label": "Ray-Ban RB3574N BLAZE ROUND Mirror Sunglasses 90387J  59mm",
+  "frame": "gold",
+  "lens": "green",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "blaze_db_havane_marrondegrade",
+  "family": "blaze_db",
+  "label": "Ray-Ban 0rb4292n63257162blaze Doublebridge Square Sunglasses  Trasparent  62 mm",
+  "frame": "tortoise",
+  "lens": "brown",
+  "gradient": true,
+  "mirror": false
+ },
+ {
+  "sku": "blaze_clubmaster_noir_grisdegrade",
+  "family": "blaze_clubmaster",
+  "label": "Hot sale Fashion Ultra-textured vintage Retro oculos UV400 col female Sunglasses women stylish gafas luxury Brand Designed 3576",
+  "frame": "black",
+  "lens": "grey",
+  "gradient": true,
+  "mirror": false
+ },
+ {
+  "sku": "blaze_clubmaster_noir_violetbleumiroir",
+  "family": "blaze_clubmaster",
+  "label": "Hot sale Fashion Ultra-textured vintage Retro oculos UV400 col female Sunglasses women stylish gafas luxury Brand Designed 3576",
+  "frame": "black",
+  "lens": "blue",
+  "gradient": false,
+  "mirror": true
+ },
+ {
+  "sku": "blaze_hexagonal_bronze_violetmiroir",
+  "family": "blaze_hexagonal",
+  "label": "Ray-Ban RB3579N BLAZE HEXAGONAL Sunglasses 001/E4  58mm",
+  "frame": "gold",
+  "lens": "purple",
+  "gradient": false,
+  "mirror": true
+ },
+ {
+  "sku": "blaze_cateye_or_rosemiroir",
+  "family": "blaze_cateye",
+  "label": "Ray-Ban RX3580N Blaze Cat Eye Women Sunglasses 043/71 - 43",
+  "frame": "gold",
+  "lens": "pink",
+  "gradient": false,
+  "mirror": true
+ },
+ {
+  "sku": "blaze_cateye_noir_violetbleumiroir",
+  "family": "blaze_cateye",
+  "label": "Ray-Ban RX3580N Blaze Cat Eye Women Sunglasses 043/71 - 43",
+  "frame": "black",
+  "lens": "blue",
+  "gradient": false,
+  "mirror": true
+ },
+ {
+  "sku": "blaze_cateye_bleu_orangemiroir",
+  "family": "blaze_cateye",
+  "label": "Ray-Ban RX3580N Blaze Cat Eye Women Sunglasses 043/71 - 43",
+  "frame": "blue",
+  "lens": "orange",
+  "gradient": false,
+  "mirror": true
+ },
+ {
+  "sku": "blaze_shooter_argent_vertargentmiroir",
+  "family": "blaze_shooter",
+  "label": "Ray-Ban RB3581-N Aviator Sunglasses. Color 001/71",
+  "frame": "silver",
+  "lens": "green",
+  "gradient": false,
+  "mirror": true
+ },
+ {
+  "sku": "blaze_genral_argent_vertdegrademiroir",
+  "family": "blaze_genral",
+  "label": "Ray-Ban RB3583N Blaze Genaral Unisex Gradient Sunglasses Black 153/11",
+  "frame": "silver",
+  "lens": "green",
+  "gradient": true,
+  "mirror": true
+ },
+ {
+  "sku": "blaze_shooter_or_vertclassic",
+  "family": "blaze_shooter",
+  "label": "Ray-Ban RB3581-N Aviator Sunglasses. Color 001/71",
+  "frame": "gold",
+  "lens": "green",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "blaze_genral_bronze_rougedegrademiroir",
+  "family": "blaze_genral",
+  "label": "Ray-Ban RB3583N Blaze Genaral Unisex Gradient Sunglasses Black 153/11",
+  "frame": "gold",
+  "lens": "red",
+  "gradient": true,
+  "mirror": true
+ },
+ {
+  "sku": "blaze_genral_noir_grisdegrade",
+  "family": "blaze_genral",
+  "label": "Ray-Ban RB3583N Blaze Genaral Unisex Gradient Sunglasses Black 153/11",
+  "frame": "black",
+  "lens": "grey",
+  "gradient": true,
+  "mirror": false
+ },
+ {
+  "sku": "blaze_genral_gun_marrondegrade",
+  "family": "blaze_genral",
+  "label": "Ray-Ban RB3583N Blaze Genaral Unisex Gradient Sunglasses Black 153/11",
+  "frame": "gunmetal",
+  "lens": "brown",
+  "gradient": true,
+  "mirror": false
+ },
+ {
+  "sku": "blaze_rb4380n_bleu_marrondegrade",
+  "family": "blaze_rb4380n",
+  "label": "Ray-Ban Kids' Steel Unisex Square Sunglasses  Brushed Gold  41.03 mm",
+  "frame": "blue",
+  "lens": "brown",
+  "gradient": true,
+  "mirror": false
+ },
+ {
+  "sku": "blaze_shooter_bleu_orangemiroir",
+  "family": "blaze_shooter",
+  "label": "Ray-Ban RB3581-N Aviator Sunglasses. Color 001/71",
+  "frame": "blue",
+  "lens": "orange",
+  "gradient": false,
+  "mirror": true
+ },
+ {
+  "sku": "blaze_shooter_bronze_violetmiroir",
+  "family": "blaze_shooter",
+  "label": "Ray-Ban RB3581-N Aviator Sunglasses. Color 001/71",
+  "frame": "gold",
+  "lens": "purple",
+  "gradient": false,
+  "mirror": true
+ },
+ {
+  "sku": "blaze_shooter_or_rosemiroir",
+  "family": "blaze_shooter",
+  "label": "Ray-Ban RB3581-N Aviator Sunglasses. Color 001/71",
+  "frame": "gold",
+  "lens": "pink",
+  "gradient": false,
+  "mirror": true
+ },
+ {
+  "sku": "blaze_genral_or_bleudegrademiroir",
+  "family": "blaze_genral",
+  "label": "Ray-Ban RB3583N Blaze Genaral Unisex Gradient Sunglasses Black 153/11",
+  "frame": "gold",
+  "lens": "blue",
+  "gradient": true,
+  "mirror": true
+ },
+ {
+  "sku": "blaze_rb4380n_noir_vertclassic",
+  "family": "blaze_rb4380n",
+  "label": "Ray-Ban Kids' Steel Unisex Square Sunglasses  Brushed Gold  41.03 mm",
+  "frame": "black",
+  "lens": "green",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "blaze_rb4380n_bleu_bleudegrademiroir",
+  "family": "blaze_rb4380n",
+  "label": "Ray-Ban Kids' Steel Unisex Square Sunglasses  Brushed Gold  41.03 mm",
+  "frame": "blue",
+  "lens": "blue",
+  "gradient": true,
+  "mirror": true
+ },
+ {
+  "sku": "blaze_genral_or_vertclassic",
+  "family": "blaze_genral",
+  "label": "Ray-Ban RB3583N Blaze Genaral Unisex Gradient Sunglasses Black 153/11",
+  "frame": "gold",
+  "lens": "green",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "blaze_rb4380n_noir_grisdegrademiroir",
+  "family": "blaze_rb4380n",
+  "label": "Ray-Ban Kids' Steel Unisex Square Sunglasses  Brushed Gold  41.03 mm",
+  "frame": "black",
+  "lens": "grey",
+  "gradient": true,
+  "mirror": true
+ },
+ {
+  "sku": "blaze_cateye_or_vertclassic",
+  "family": "blaze_cateye",
+  "label": "Ray-Ban RX3580N Blaze Cat Eye Women Sunglasses 043/71 - 43",
+  "frame": "gold",
+  "lens": "green",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "blaze_cateye_argent_vertargent",
+  "family": "blaze_cateye",
+  "label": "Ray-Ban RX3580N Blaze Cat Eye Women Sunglasses 043/71 - 43",
+  "frame": "silver",
+  "lens": "green",
+  "gradient": false,
+  "mirror": false
+ },
+ {
+  "sku": "blaze_shooter_noir_violetbleumiroir",
+  "family": "blaze_shooter",
+  "label": "Ray-Ban RB3581-N Aviator Sunglasses. Color 001/71",
+  "frame": "black",
+  "lens": "blue",
+  "gradient": false,
+  "mirror": true
+ },
+ {
+  "sku": "blaze_cateye_bronze_violetmiroir",
+  "family": "blaze_cateye",
+  "label": "Ray-Ban RX3580N Blaze Cat Eye Women Sunglasses 043/71 - 43",
+  "frame": "gold",
+  "lens": "purple",
+  "gradient": false,
+  "mirror": true
+ }
+]

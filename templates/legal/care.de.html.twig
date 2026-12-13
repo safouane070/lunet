@@ -1,0 +1,18 @@
+{% extends 'base.html.twig' %}
+{% import 'partials/macros.html.twig' as ui %}
+{% block title %}Pflege, Garantie &amp; Echtheit — LUNET{% endblock %}
+{% block description %}Woher die Brillen von LUNET stammen, Ihre Garantie und wie Sie Ihre Sonnenbrille pflegen.{% endblock %}
+{% block body %}<article class="container prose legal">
+<h1>Pflege, Garantie &amp; Echtheit.</h1>
+<p class="legal-meta">Zuletzt aktualisiert: 13. Dezember 2026</p>
+<h2>Echtheit</h2>
+<p>Jede Brille stammt direkt vom Modehaus oder von einem seiner offiziellen Distributoren. Sie erhalten sie neu und ungetragen, in der Originalverpackung und dem Originaletui des Hauses, mit Putztuch und den Unterlagen oder dem Zertifikat, die das Haus beilegt.</p>
+<h2>Garantie</h2>
+<p>Es gilt die gesetzliche Gewährleistung: Eine Brille muss leisten, was Sie vernünftigerweise von ihr erwarten dürfen. Zeigt sich ein Herstellungsfehler, schreiben Sie an {{ ui.fact(company.email, 'E-Mail-Adresse') }} mit Ihrer Bestellnummer und einigen Fotos. Wir kümmern uns dann um Reparatur, Ersatz oder Erstattung. Normale Abnutzung, Kratzer durch Gebrauch und Schäden durch einen Sturz sind nicht abgedeckt.</p>
+<h2>Pflege</h2>
+<ul><li>Reinigen Sie die Gläser mit dem Tuch aus dem Etui oder spülen Sie sie unter lauwarmem Wasser mit einem Tropfen milder Seife ab und trocknen Sie sie mit dem Tuch.</li><li>Verwenden Sie nie Papiertücher, Glasreiniger oder Alkohol: Sie zerkratzen die Gläser und greifen die Beschichtung an.</li><li>Setzen Sie die Brille mit beiden Händen auf und ab, damit die Bügel ihre Form behalten.</li><li>Bewahren Sie sie im Etui auf, wenn Sie sie nicht tragen, und legen Sie sie nie auf die Gläser.</li><li>Lassen Sie sie nicht im heißen Auto oder in der Sonne auf dem Armaturenbrett liegen: Hitze kann Acetat verformen.</li></ul>
+<h2>Passform</h2>
+<p>Sitzt eine Brille zu locker oder drückt sie hinter den Ohren? Jeder Optiker passt sie in wenigen Minuten an. Unsicher? Schreiben Sie uns zuerst.</p>
+<h2>Fragen</h2>
+<p>Schreiben Sie an {{ ui.fact(company.email, 'E-Mail-Adresse') }}. Wir antworten werktags innerhalb eines Tages.</p>
+</article>{% endblock %}

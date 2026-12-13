@@ -1,0 +1,16 @@
+{% extends 'base.html.twig' %}
+{% import 'partials/macros.html.twig' as ui %}
+{% block title %}Frakt og retur — LUNET{% endblock %}
+{% block description %}Slik sender LUNET innfatningen din, og slik returnerer du den.{% endblock %}
+{% block body %}<article class="container prose legal">
+<h1>Frakt og retur.</h1>
+<p class="legal-meta">Sist oppdatert: 13. desember 2026</p>
+<h2>Frakt</h2>
+<p>Vi sender til alle de 27 EU-landene. Hver innfatning sendes i motehusets originale emballasje, forsikret og med sporing; det kreves signatur ved levering. Frakten er alltid gratis.</p>
+<h2>Ved levering</h2>
+<p>Sjekk pakken når den kommer. Er den skadet eller noe er feil, skriv til oss så snart som mulig, helst innen 48 timer, på {{ ui.fact(company.email, 'E-postadresse') }}, med bilder av esken og innfatningen. Dine lovfestede rettigheter gjelder alltid i tillegg.</p>
+<h2>Retur</h2>
+<p>Du har 14 dagers angrerett. Gi oss beskjed på e-post og send innfatningen tilbake innen 14 dager, komplett og uskadet. Alle trinn og standardskjemaet finner du under <a href="{{ path('legal', {page: 'withdrawal'}) }}">Angrerett</a>.</p>
+<h2>Spørsmål</h2>
+<p>Skriv til {{ ui.fact(company.email, 'E-postadresse') }}{% if company.phone %} eller ring {{ company.phone }}{% endif %}. Vi svarer innen én virkedag.</p>
+</article>{% endblock %}

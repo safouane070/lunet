@@ -1,0 +1,22 @@
+{% extends 'base.html.twig' %}
+{% import 'partials/macros.html.twig' as ui %}
+{% block title %}Widerrufsrecht — LUNET{% endblock %}
+{% block description %}Widerrufsrecht von 14 Tagen bei LUNET: so widerrufen Sie Ihren Kauf, mit Muster-Widerrufsformular.{% endblock %}
+{% block body %}<article class="container prose legal">
+<h1>Widerrufsrecht.</h1>
+<p class="legal-meta">Zuletzt aktualisiert: 13. Dezember 2026</p>
+<h2>14 Tage Widerrufsrecht</h2>
+<p>Sie können Ihren Kauf binnen 14 Tagen ohne Angabe von Gründen widerrufen. Die Frist beginnt an dem Tag nach dem Tag, an dem Sie oder ein von Ihnen benannter Dritter die Brille erhalten haben.</p>
+<h2>So teilen Sie es uns mit</h2>
+<p>Teilen Sie uns innerhalb dieser 14 Tage mit, dass Sie den Kauf widerrufen, per E-Mail an {{ ui.fact(company.email, 'E-Mail-Adresse') }} oder mit dem untenstehenden Muster-Widerrufsformular. Senden Sie die Brille anschließend innerhalb von 14 Tagen an {{ ui.fact(company.address, 'Rücksendeadresse') }} zurück.</p>
+<h2>Die Brille während der Widerrufsfrist</h2>
+<p>Sie dürfen die Brille so anprobieren, wie Sie es in einem Geschäft tun würden. Senden Sie sie unbeschädigt zurück, mit Originaletui, Karton, Putztuch und allen Unterlagen des Modehauses. Wurde die Brille mehr genutzt, als zur Prüfung nötig war, dürfen wir den Wertverlust verrechnen.</p>
+<h2>Erstattung</h2>
+<p>Wir erstatten den vollen Betrag, einschließlich der Standardversandkosten, binnen 14 Tagen nach Ihrer Mitteilung über dasselbe Zahlungsmittel. Wir können die Erstattung verweigern, bis wir die Brille zurückerhalten haben oder Sie den Nachweis der Rücksendung erbracht haben. Die Kosten der Rücksendung tragen Sie; bitte versenden Sie versichert, denn die Brille reist bis zum Eingang bei uns auf Ihr Risiko.</p>
+<h2>Ausnahme</h2>
+<p>Wird eine Brille auf Ihren Wunsch angepasst, etwa mit Korrekturgläsern, gilt das Widerrufsrecht nicht für diese Sonderanfertigung. Darauf weisen wir Sie immer vor der Bestellung hin.</p>
+<h2>Muster-Widerrufsformular</h2>
+<div class="legal-form"><p>An: {{ ui.fact(company.name, 'Firmenname') }}, {{ ui.fact(company.address, 'Adresse') }}, {{ ui.fact(company.email, 'E-Mail-Adresse') }}</p>
+<p>Hiermit widerrufe ich den von mir abgeschlossenen Vertrag über den Kauf der folgenden Ware:</p>
+<p>Ware und Bestellnummer: …………………………<br>Bestellt am / erhalten am: …………………………<br>Name: …………………………<br>Anschrift: …………………………<br>IBAN: …………………………<br>Datum: ………………… Unterschrift (nur auf Papier): …………………</p></div>
+</article>{% endblock %}

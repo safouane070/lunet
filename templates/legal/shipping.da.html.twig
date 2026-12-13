@@ -1,0 +1,16 @@
+{% extends 'base.html.twig' %}
+{% import 'partials/macros.html.twig' as ui %}
+{% block title %}Levering &amp; returnering — LUNET{% endblock %}
+{% block description %}Sådan sender LUNET dit stel, og sådan returnerer du det.{% endblock %}
+{% block body %}<article class="container prose legal">
+<h1>Levering &amp; returnering.</h1>
+<p class="legal-meta">Senest opdateret: 13. december 2026</p>
+<h2>Levering</h2>
+<p>Vi sender til alle 27 EU-medlemslande. Hvert stel sendes i modehusets originale emballage, forsikret og med sporing; der kræves underskrift ved levering. Levering er altid gratis.</p>
+<h2>Ved modtagelse</h2>
+<p>Tjek pakken, når den kommer. Er den beskadiget, eller er der noget galt, så skriv til os hurtigst muligt, helst inden for 48 timer, på {{ ui.fact(company.email, 'E-mailadresse') }}, med fotos af æsken og stellet. Dine lovbestemte rettigheder gælder altid derudover.</p>
+<h2>Returnering</h2>
+<p>Du har 14 dages fortrydelsesret. Giv os besked pr. e-mail, og send stellet retur inden for 14 dage, komplet og ubeskadiget. Alle trin og standardformularen finder du under <a href="{{ path('legal', {page: 'withdrawal'}) }}">Fortrydelsesret</a>.</p>
+<h2>Spørgsmål</h2>
+<p>Skriv til {{ ui.fact(company.email, 'E-mailadresse') }}{% if company.phone %} eller ring på {{ company.phone }}{% endif %}. Vi svarer inden for én hverdag.</p>
+</article>{% endblock %}

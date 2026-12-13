@@ -1,0 +1,8 @@
+<li class="admin-way" data-way>
+  <span class="admin-way-n" data-way-n>{{ i is same as('__i__') ? '' : i + 1 }}</span>
+  <label class="admin-field is-tight"><span>Referentie</span><input name="colourways[{{ i }}][ref]" data-name="ref" value="{{ way.ref|default('') }}" maxlength="30" placeholder="optioneel"></label>
+  <label class="admin-field is-tight"><span>Montuur</span><select name="colourways[{{ i }}][frame]" data-name="frame" required>{% for v in frames %}<option value="{{ v }}" {{ v == way.frame|default('') ? 'selected' }}>{{ v }}</option>{% endfor %}</select></label>
+  <label class="admin-field is-tight"><span>Glas</span><select name="colourways[{{ i }}][lens]" data-name="lens" required>{% for v in lenses %}<option value="{{ v }}" {{ v == way.lens|default('') ? 'selected' }}>{{ v }}</option>{% endfor %}</select></label>
+  <label class="admin-mini-check"><input type="checkbox" name="colourways[{{ i }}][gradient]" value="1" data-name="gradient" {{ way.gradient|default(false) ? 'checked' }}> Verloop</label>
+  <button type="button" class="admin-icon-button" data-remove-way aria-label="Kleurversie verwijderen"><svg aria-hidden="true" viewBox="0 0 20 20"><path d="M5 5l10 10M15 5 5 15"/></svg></button>
+</li>

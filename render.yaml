@@ -1,0 +1,18 @@
+# Render Blueprint: one free web service built from the Dockerfile.
+services:
+  - type: web
+    name: lunet
+    runtime: docker
+    plan: free
+    envVars:
+      - key: APP_SECRET
+        generateValue: true
+      # Render's proxy sits in front of every request; trust it for client IP and https.
+      - key: TRUSTED_PROXIES
+        value: REMOTE_ADDR
+      # Preview: keep search engines out.
+      - key: LUNET_NOINDEX
+        value: "1"
+      # Login for /admin (user "admin"). Make it with: php -r "echo password_hash('your-password', PASSWORD_DEFAULT), PHP_EOL;"
+      - key: ADMIN_PASSWORD_HASH
+        sync: false

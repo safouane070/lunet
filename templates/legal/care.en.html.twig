@@ -1,0 +1,18 @@
+{% extends 'base.html.twig' %}
+{% import 'partials/macros.html.twig' as ui %}
+{% block title %}Care, warranty &amp; authenticity — LUNET{% endblock %}
+{% block description %}Where LUNET frames come from, your warranty and how to care for your sunglasses.{% endblock %}
+{% block body %}<article class="container prose legal">
+<h1>Care, warranty &amp; authenticity.</h1>
+<p class="legal-meta">Last updated: 13 December 2026</p>
+<h2>Authenticity</h2>
+<p>Every frame comes from the fashion house itself or one of its official distributors. It arrives new and unworn, in the house’s original box and case, with the cloth and the papers or certificate the house includes.</p>
+<h2>Warranty</h2>
+<p>You have the statutory warranty: a frame must do what you may reasonably expect of it. If a manufacturing fault appears, email {{ ui.fact(company.email, 'Email address') }} with your order number and a few photos. We then arrange repair, replacement or a refund. Normal wear, scratches from use and damage from a fall are not covered.</p>
+<h2>Care</h2>
+<ul><li>Clean the lenses with the cloth from the case, or rinse them under lukewarm water with a drop of mild soap and dry them with the cloth.</li><li>Never use paper tissues, glass cleaner or alcohol: they scratch the lenses and damage the coating.</li><li>Put the frame on and take it off with both hands, so the temples keep their shape.</li><li>Keep it in its case when you are not wearing it, and never put it down lens-first.</li><li>Do not leave it in a hot car or on the dashboard in the sun: heat can warp acetate.</li></ul>
+<h2>Fit</h2>
+<p>Does a frame sit loosely or press behind your ears? Any optician can adjust it in a few minutes. Not sure? Email us first.</p>
+<h2>Questions</h2>
+<p>Email {{ ui.fact(company.email, 'Email address') }}. We reply within one working day.</p>
+</article>{% endblock %}

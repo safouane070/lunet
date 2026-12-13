@@ -1,0 +1,28 @@
+{% extends 'base.html.twig' %}
+{% import 'partials/macros.html.twig' as ui %}
+{% block title %}Salgsbetingelser — LUNET{% endblock %}
+{% block description %}LUNETs salgsbetingelser for bestilling av designerbriller.{% endblock %}
+{% block body %}<article class="container prose legal">
+<h1>Salgsbetingelser.</h1>
+<p class="legal-meta">Sist oppdatert: 13. desember 2026</p>
+<h2>1. Hvem vi er</h2>
+<p>{{ ui.fact(company.name, 'Firmanavn') }}, {{ ui.fact(company.address, 'Adresse') }}<br>Handelskammer (KvK) {{ ui.fact(company.kvk, 'KvK-nummer') }} · MVA {{ ui.fact(company.vat, 'MVA-nummer') }}<br>{{ ui.fact(company.email, 'E-postadresse') }}{% if company.phone %} · {{ company.phone }}{% endif %}</p>
+<h2>2. Når betingelsene gjelder</h2>
+<p>Disse betingelsene gjelder for hvert tilbud på dette nettstedet og for hver fjernsalgsavtale mellom LUNET og deg som forbruker. De begrenser aldri rettighetene loven gir deg som forbruker.</p>
+<h2>3. Tilbud og priser</h2>
+<p>Alle priser er i euro og inkludert merverdiavgift. Frakt innen EU er gratis. Produktbildene er motehusets offisielle bilder; farger kan avvike litt på skjermen din. En åpenbar feil i en pris eller beskrivelse binder oss ikke.</p>
+<h2>4. Bestillingen din</h2>
+<p>Avtalen inngås når du fullfører bestillingen og betalingen er gjennomført. Du får straks en bekreftelse på e-post. Viser det seg at en innfatning ikke er tilgjengelig, gir vi beskjed så snart som mulig og betaler tilbake hele beløpet innen 14 dager.</p>
+<h2>5. Betaling</h2>
+<p>Du betaler trygt via betalingspartneren vår Mollie, med en av metodene som vises i kassen. Vi ser eller lagrer aldri bank- eller kortopplysninger. Vi sender først etter gjennomført betaling.</p>
+<h2>6. Levering</h2>
+<p>Vi leverer til adressen du oppgir, senest innen 30 dager med mindre annet er avtalt. Les mer under <a href="{{ path('legal', {page: 'shipping'}) }}">Frakt og retur</a>. Risikoen for tap eller skade går først over på deg når du har mottatt pakken.</p>
+<h2>7. Angrerett</h2>
+<p>Du har 14 dagers angrerett. Hvordan den fungerer, står under <a href="{{ path('legal', {page: 'withdrawal'}) }}">Angrerett</a>.</p>
+<h2>8. Reklamasjon</h2>
+<p>Hver innfatning skal svare til det du med rimelighet kan forvente. Gjør den ikke det, har du rett til reparasjon, omlevering eller tilbakebetaling etter lovens regler om mangler. En eventuell ekstra garanti fra motehuset gjelder i tillegg.</p>
+<h2>9. Klager</h2>
+<p>Send klagen din til {{ ui.fact(company.email, 'E-postadresse') }}, med ordrenummer og eventuelt bilder. Vi svarer innen 14 dager. Kommer vi ikke frem til en løsning sammen, kan du gå til den kompetente domstolen.</p>
+<h2>10. Personvern og lovvalg</h2>
+<p>Hvordan vi behandler opplysningene dine, står i vår <a href="{{ path('privacy') }}">personvernerklæring</a>. Disse betingelsene er underlagt nederlandsk rett; de ufravikelige reglene som beskytter deg i ditt eget land, gjelder fortsatt.</p>
+</article>{% endblock %}

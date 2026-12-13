@@ -1,0 +1,1358 @@
+{
+"_note": "Shape, material and colour read by eye from each house's own packshot, 2026-12-12. Used only where the house names none (scripts/houses-official.py).",
+"Dior:DBOWS1IXR_10A1": [
+"Rectangle",
+"acetate",
+"black"
+],
+"Dior:PTCDS1UXR_B0F1": [
+"Round",
+"metal",
+"gold"
+],
+"Dior:BOWPS1ISR_16A0": [
+"Rectangle",
+"acetate",
+"black"
+],
+"Dior:DMEDR1IXR_10A1": [
+"Rectangle",
+"acetate",
+"black"
+],
+"Dior:DMEDS1IXR_10A1": [
+"Rectangle",
+"acetate",
+"black"
+],
+"Dior:DCLVR2UXR_B0A0": [
+"Oval",
+"rimless",
+"gold"
+],
+"Dior:GLOWA1IXR_78A0": [
+"Aviator",
+"acetate",
+"colour"
+],
+"Dior:GLOWB3IXR_30A0": [
+"Oval",
+"acetate",
+"clear"
+],
+"Dior:NEWDB2IXR_10A1": [
+"Oval",
+"acetate",
+"black"
+],
+"Dior:NEWDR2IXR_10A1": [
+"Cat-eye",
+"acetate",
+"black"
+],
+"Dior:DBLQS1IXR_10A1": [
+"Rectangle",
+"acetate",
+"black"
+],
+"Dior:VERYM1UXR_40B1": [
+"Rectangle",
+"acetate",
+"colour"
+],
+"Dior:DBOWA2UXR_B0O2": [
+"Aviator",
+"metal",
+"gold"
+],
+"Dior:DSYMA1UXR_B0A1": [
+"Aviator",
+"metal",
+"gold"
+],
+"Dior:DSYMA2UXR_J2A1": [
+"Aviator",
+"metal",
+"colour"
+],
+"Dior:DBOWB1UXR_B0A2": [
+"Cat-eye",
+"metal",
+"gold"
+],
+"Dior:DBOWR2IXR_10A0": [
+"Oval",
+"acetate",
+"black"
+],
+"Dior:DRIBS2IXR_10A0": [
+"Rectangle",
+"acetate",
+"black"
+],
+"Dior:DRIBS1IXR_10A1": [
+"Rectangle",
+"acetate",
+"black"
+],
+"Dior:TWINS1IXR_16A1": [
+"Rectangle",
+"acetate",
+"black"
+],
+"Dior:TWINA1IXR_99A1": [
+"Aviator",
+"acetate",
+"clear"
+],
+"Dior:DINIS2IXR_10A1": [
+"Rectangle",
+"acetate",
+"black"
+],
+"Dior:DINIS1IXR_20F0": [
+"Rectangle",
+"acetate",
+"tortoise"
+],
+"Dior:DBLQB1IXR_10A0": [
+"Rectangle",
+"acetate",
+"black"
+],
+"Dior:DBLQB2IXR_10A1": [
+"Cat-eye",
+"acetate",
+"black"
+],
+"Dior:PTCDA1UXR_B0F1": [
+"Aviator",
+"metal",
+"gold"
+],
+"Dior:PTCDB1UXR_D0A0": [
+"Oval",
+"metal",
+"gold"
+],
+"Dior:DCANR1UXR_B0A1": [
+"Oval",
+"metal",
+"gold"
+],
+"Dior:DPFCB2IQR_17A1": [
+"Rectangle",
+"acetate",
+"black"
+],
+"Dior:DSGTB7IXR_10A1": [
+"Cat-eye",
+"acetate",
+"black"
+],
+"Dior:NSGTB1UXR_10A0": [
+"Cat-eye",
+"acetate",
+"black"
+],
+"Dior:30MTS8UXR_10A1": [
+"Rectangle",
+"acetate",
+"black"
+],
+"Dior:30MTB5UXR_10A0": [
+"Cat-eye",
+"acetate",
+"black"
+],
+"Dior:DPFCB4IQR_10A1": [
+"Oval",
+"acetate",
+"black"
+],
+"Dior:DPFCS2UQR_10A0": [
+"Cat-eye",
+"acetate",
+"black"
+],
+"Dior:DSGTB8UXR_14A0": [
+"Cat-eye",
+"acetate",
+"black"
+],
+"Dior:DPFCR1IXR_10A0": [
+"Oval",
+"acetate",
+"black"
+],
+"Celine:EP000CPLB.19TR": [
+"Rectangle",
+"acetate",
+"tortoise"
+],
+"Celine:4S350CMLB.38NO": [
+"Rectangle",
+"metal",
+"silver"
+],
+"Celine:4S345CPLB.31OV": [
+"Round",
+"acetate",
+"colour"
+],
+"Celine:EM000CPLB.38NO": [
+"Rectangle",
+"acetate",
+"black"
+],
+"Celine:EP004CPLB.38NO": [
+"Rectangle",
+"acetate",
+"black"
+],
+"Celine:EM002CMLB.GUE6": [
+"Round",
+"metal",
+"gold"
+],
+"Prada:SPRD20": [
+"Oval",
+"acetate",
+"colour"
+],
+"Prada:SPRD58": [
+"Rectangle",
+"metal",
+"silver"
+],
+"Prada:SPRE06": [
+"Aviator",
+"acetate",
+"tortoise"
+],
+"Prada:SPRE01": [
+"Round",
+"acetate",
+"black"
+],
+"Prada:SPRE02": [
+"Rectangle",
+"acetate",
+"clear"
+],
+"Prada:SPRE52": [
+"Rectangle",
+"rimless",
+"gold"
+],
+"Prada:SPRE09": [
+"Oval",
+"acetate",
+"tortoise"
+],
+"Prada:SPRE08": [
+"Oval",
+"acetate",
+"colour"
+],
+"Prada:SPRD06": [
+"Rectangle",
+"acetate",
+"colour"
+],
+"Prada:SPRB15": [
+"Oval",
+"acetate",
+"tortoise"
+],
+"Prada:SPRC05": [
+"Rectangle",
+"acetate",
+"black"
+],
+"Prada:SPRD17": [
+"Oval",
+"acetate",
+"black"
+],
+"Miu Miu:SMUC07": [
+"Rectangle",
+"acetate",
+"colour"
+],
+"Miu Miu:SMUC53": [
+"Rectangle",
+"metal",
+"silver"
+],
+"Miu Miu:SMUC08": [
+"Rectangle",
+"metal",
+"gold"
+],
+"Miu Miu:SMUC06": [
+"Rectangle",
+"acetate",
+"colour"
+],
+"Miu Miu:SMUD50": [
+"Oval",
+"metal",
+"colour"
+],
+"Miu Miu:SMUD51": [
+"Aviator",
+"metal",
+"colour"
+],
+"Miu Miu:SMUD06": [
+"Aviator",
+"acetate",
+"tortoise"
+],
+"Saint Laurent:736443Y99562336": [
+"Aviator",
+"acetate",
+"tortoise"
+],
+"Saint Laurent:A00H3ZY99698103": [
+"Aviator",
+"metal",
+"silver"
+],
+"Saint Laurent:791905Y99631017": [
+"Round",
+"metal",
+"gold"
+],
+"Saint Laurent:A00H5UY99698000": [
+"Cat-eye",
+"rimless",
+"gold"
+],
+"Saint Laurent:803743Y99698100": [
+"Rectangle",
+"metal",
+"silver"
+],
+"Saint Laurent:A00HQAY99348040": [
+"Rectangle",
+"metal",
+"gold"
+],
+"Saint Laurent:736461Y99561000": [
+"Rectangle",
+"acetate",
+"black"
+],
+"Saint Laurent:862888Y99582506": [
+"Rectangle",
+"acetate",
+"colour"
+],
+"Saint Laurent:A006CTY99581000": [
+"Rectangle",
+"acetate",
+"black"
+],
+"Saint Laurent:870335Y99581000": [
+"Rectangle",
+"acetate",
+"black"
+],
+"Saint Laurent:A006CUY99561000": [
+"Aviator",
+"acetate",
+"black"
+],
+"Saint Laurent:701422Y99031032": [
+"Aviator",
+"acetate",
+"black"
+],
+"Saint Laurent:862875Y99671033": [
+"Aviator",
+"acetate",
+"black"
+],
+"Saint Laurent:832547Y99561032": [
+"Rectangle",
+"acetate",
+"black"
+],
+"Saint Laurent:A00HB6Y99561000": [
+"Aviator",
+"acetate",
+"black"
+],
+"Saint Laurent:A008QPY99651000": [
+"Aviator",
+"metal",
+"black"
+],
+"Saint Laurent:A003D1Y99691000": [
+"Rectangle",
+"acetate",
+"black"
+],
+"Saint Laurent:A003D4Y99688035": [
+"Oval",
+"metal",
+"gold"
+],
+"Saint Laurent:A00H5SY99561000": [
+"Cat-eye",
+"acetate",
+"black"
+],
+"Saint Laurent:A00H5DY99562359": [
+"Cat-eye",
+"acetate",
+"tortoise"
+],
+"Saint Laurent:A00H50Y99561000": [
+"Oval",
+"acetate",
+"black"
+],
+"Saint Laurent:872934Y99561000": [
+"Oval",
+"acetate",
+"black"
+],
+"Saint Laurent:862897Y99561000": [
+"Rectangle",
+"acetate",
+"black"
+],
+"Saint Laurent:862876Y99561000": [
+"Rectangle",
+"acetate",
+"black"
+],
+"Saint Laurent:A00H5FY99561000": [
+"Cat-eye",
+"acetate",
+"black"
+],
+"Saint Laurent:A00H57Y99581000": [
+"Cat-eye",
+"acetate",
+"black"
+],
+"Saint Laurent:A00H5CY99561000": [
+"Rectangle",
+"acetate",
+"black"
+],
+"Saint Laurent:843065Y99561000": [
+"Rectangle",
+"acetate",
+"black"
+],
+"Saint Laurent:862864Y99561000": [
+"Rectangle",
+"acetate",
+"black"
+],
+"Saint Laurent:A00H47Y99561000": [
+"Rectangle",
+"acetate",
+"black"
+],
+"Saint Laurent:713740Y99011000": [
+"Rectangle",
+"acetate",
+"black"
+],
+"Saint Laurent:A003CXY99581000": [
+"Oval",
+"acetate",
+"black"
+],
+"Saint Laurent:A003E3Y99561000": [
+"Rectangle",
+"acetate",
+"black"
+],
+"Saint Laurent:843069Y99561000": [
+"Oval",
+"acetate",
+"black"
+],
+"Saint Laurent:862877Y99562359": [
+"Rectangle",
+"acetate",
+"tortoise"
+],
+"Saint Laurent:660374Y99011000": [
+"Rectangle",
+"acetate",
+"black"
+],
+"Saint Laurent:862905Y99561000": [
+"Cat-eye",
+"acetate",
+"black"
+],
+"Saint Laurent:660372Y99562517": [
+"Rectangle",
+"acetate",
+"colour"
+],
+"Saint Laurent:853242Y99561000": [
+"Rectangle",
+"acetate",
+"black"
+],
+"Saint Laurent:810815Y99561000": [
+"Rectangle",
+"acetate",
+"black"
+],
+"Saint Laurent:862852Y99561000": [
+"Cat-eye",
+"acetate",
+"black"
+],
+"Saint Laurent:822274Y99561000": [
+"Cat-eye",
+"acetate",
+"black"
+],
+"Saint Laurent:780255Y99561000": [
+"Oval",
+"acetate",
+"black"
+],
+"Saint Laurent:671762Y99011000": [
+"Cat-eye",
+"acetate",
+"black"
+],
+"Saint Laurent:736432Y99561033": [
+"Rectangle",
+"acetate",
+"black"
+],
+"Saint Laurent:560035Y99011000": [
+"Cat-eye",
+"acetate",
+"black"
+],
+"Saint Laurent:803730Y99561000": [
+"Cat-eye",
+"acetate",
+"black"
+],
+"Saint Laurent:652363Y99028009": [
+"Rectangle",
+"rimless",
+"gold"
+],
+"Saint Laurent:461777Y99698013": [
+"Aviator",
+"rimless",
+"gold"
+],
+"Saint Laurent:862885Y99582506": [
+"Rectangle",
+"acetate",
+"colour"
+],
+"Fendi:FOL175V1PF1U78": [
+"Cat-eye",
+"acetate",
+"black"
+],
+"Fendi:FOL164V1PF1YBF": [
+"Rectangle",
+"acetate",
+"black"
+],
+"Fendi:FOL170V1PF1YRT": [
+"Cat-eye",
+"acetate",
+"tortoise"
+],
+"Fendi:FOL161V1PF1YBF": [
+"Rectangle",
+"acetate",
+"black"
+],
+"Fendi:FOL168V1TF1YBC": [
+"Rectangle",
+"metal",
+"gold"
+],
+"Fendi:FOL167V1TF1YBE": [
+"Aviator",
+"metal",
+"gold"
+],
+"Fendi:FOL160V1TF1YBE": [
+"Rectangle",
+"metal",
+"gold"
+],
+"Fendi:FOL171V1PF1U78": [
+"Oval",
+"acetate",
+"black"
+],
+"Fendi:FOL611V1PF1YBF": [
+"Rectangle",
+"acetate",
+"black"
+],
+"Fendi:FOL043V1TF1RVJ": [
+"Oval",
+"rimless",
+"silver"
+],
+"Fendi:FOL610V1PF1YBF": [
+"Aviator",
+"acetate",
+"black"
+],
+"Fendi:FOL172V1PF1U78": [
+"Cat-eye",
+"acetate",
+"black"
+],
+"Fendi:FOL163V1PF1YBM": [
+"Rectangle",
+"acetate",
+"black"
+],
+"Fendi:FOL166V1PF1YBJ": [
+"Rectangle",
+"acetate",
+"black"
+],
+"Fendi:FOL165V1PF1YBP": [
+"Cat-eye",
+"acetate",
+"clear"
+],
+"Fendi:FOL162V1PF1YBJ": [
+"Rectangle",
+"acetate",
+"black"
+],
+"Fendi:FOL148V1TF1WWF": [
+"Oval",
+"metal",
+"gold"
+],
+"Gucci:A00EQFI33308069": [
+"Rectangle",
+"metal",
+"gold"
+],
+"Gucci:A00EQJI33308059": [
+"Oval",
+"rimless",
+"silver"
+],
+"Gucci:778262I33308012": [
+"Round",
+"metal",
+"gold"
+],
+"Gucci:A00L3SJ16995959": [
+"Rectangle",
+"rimless",
+"colour"
+],
+"Gucci:859531I33318158": [
+"Rectangle",
+"metal",
+"silver"
+],
+"Gucci:A00EVJI33301012": [
+"Rectangle",
+"rimless",
+"gold"
+],
+"Gucci:840020I33308023": [
+"Oval",
+"metal",
+"silver"
+],
+"Gucci:A000PVJ07401012": [
+"Rectangle",
+"acetate",
+"black"
+],
+"Gucci:859485J07402323": [
+"Cat-eye",
+"acetate",
+"tortoise"
+],
+"Gucci:859496J07412323": [
+"Oval",
+"acetate",
+"tortoise"
+],
+"Gucci:A000Q0J07402312": [
+"Oval",
+"acetate",
+"tortoise"
+],
+"Gucci:A002LIJ07401012": [
+"Rectangle",
+"acetate",
+"black"
+],
+"Gucci:A0072YJ07402323": [
+"Round",
+"acetate",
+"tortoise"
+],
+"Gucci:A000PPJ07401012": [
+"Round",
+"acetate",
+"black"
+],
+"Gucci:A000PTJ07402723": [
+"Cat-eye",
+"acetate",
+"tortoise"
+],
+"Gucci:A000Q4I33318013": [
+"Rectangle",
+"rimless",
+"gold"
+],
+"Gucci:819549I33308012": [
+"Rectangle",
+"rimless",
+"gold"
+],
+"Gucci:A000Q8I33308023": [
+"Rectangle",
+"metal",
+"gold"
+],
+"Gucci:A000PQJ07406160": [
+"Cat-eye",
+"acetate",
+"colour"
+],
+"Gucci:A000PXJ07411012": [
+"Cat-eye",
+"acetate",
+"black"
+],
+"Dior:DARCA1IXR_10F1": [
+"Rectangle",
+"acetate",
+"black"
+],
+"Dior:DARCS1IXR_10F0": [
+"Rectangle",
+"acetate",
+"black"
+],
+"Dior:DLINS3IXR_10A0": [
+"Rectangle",
+"acetate",
+"black"
+],
+"Dior:DLINS1IXR_10F1": [
+"Rectangle",
+"acetate",
+"black"
+],
+"Dior:DTAGSUXR_48A0": [
+"Rectangle",
+"acetate",
+"colour"
+],
+"Dior:SUTS23IXR_45C0": [
+"Rectangle",
+"acetate",
+"colour"
+],
+"Dior:SUTS20UXR_F0A0": [
+"Rectangle",
+"rimless",
+"silver"
+],
+"Dior:SUITC2UXR_13A0": [
+"Rectangle",
+"metal",
+"silver"
+],
+"Dior:PECDA1UXR_F0A1": [
+"Aviator",
+"metal",
+"silver"
+],
+"Dior:SUITA6FXR_F0A1": [
+"Aviator",
+"metal",
+"silver"
+],
+"Dior:SUTS22UXR_F0B0": [
+"Rectangle",
+"metal",
+"silver"
+],
+"Dior:DOBLS2IXR_45A0": [
+"Rectangle",
+"acetate",
+"clear"
+],
+"Dior:SUTS21UXR_C0C0": [
+"Rectangle",
+"metal",
+"gold"
+],
+"Dior:SUTS17UXR_F0A0": [
+"Rectangle",
+"metal",
+"silver"
+],
+"Dior:SUTS19UXR_F0A0": [
+"Oval",
+"rimless",
+"silver"
+],
+"Dior:DCLOR1UXR_F1F0": [
+"Round",
+"metal",
+"silver"
+],
+"Dior:DB23S1IRT_10B8": [
+"Rectangle",
+"acetate",
+"black"
+],
+"Dior:ICONS1IXR_14A0": [
+"Rectangle",
+"acetate",
+"black"
+],
+"Dior:DRBNS1IXR_24A1": [
+"Rectangle",
+"acetate",
+"colour"
+],
+"Dior:DRBNA1IXR_10A1": [
+"Aviator",
+"acetate",
+"black"
+],
+"Dior:DTLRS3IXR_30F0": [
+"Rectangle",
+"acetate",
+"colour"
+],
+"Dior:DOBLS1IXR_64F1": [
+"Rectangle",
+"acetate",
+"clear"
+],
+"Dior:DOBLR2IXR_10A0": [
+"Rectangle",
+"acetate",
+"black"
+],
+"Dior:DOBLS5IXR_10A0": [
+"Rectangle",
+"acetate",
+"black"
+],
+"Dior:SDIOS1ISR_45A1": [
+"Rectangle",
+"acetate",
+"colour"
+],
+"Dior:DB27S1IXR_10A0": [
+"Rectangle",
+"acetate",
+"black"
+],
+"Dior:DTAGSUR_10B0": [
+"Rectangle",
+"acetate",
+"black"
+],
+"Dior:SUITRIR_10A0": [
+"Round",
+"acetate",
+"black"
+],
+"Dior:SUTS16IXR_10A0": [
+"Rectangle",
+"acetate",
+"black"
+],
+"Dior:CDLKA1UXT_H4B8": [
+"Aviator",
+"metal",
+"silver"
+],
+"Dior:NEODA1UXR_I0A0": [
+"Aviator",
+"metal",
+"silver"
+],
+"Dior:XTRMMUAT_10B8": [
+"Rectangle",
+"acetate",
+"black"
+],
+"Celine:EM004CMLB.GTU7": [
+"Round",
+"metal",
+"silver"
+],
+"Celine:4S355CPLB.38NO": [
+"Rectangle",
+"acetate",
+"black"
+],
+"Celine:4S344CPMB.38NS": [
+"Rectangle",
+"acetate",
+"black"
+],
+"Celine:4S232CPLB.38NO": [
+"Rectangle",
+"acetate",
+"black"
+],
+"Celine:4S335CPLB.38BL": [
+"Rectangle",
+"acetate",
+"black"
+],
+"Celine:4S356CPLB.38NO": [
+"Rectangle",
+"acetate",
+"black"
+],
+"Celine:4S248CPLB.38NO": [
+"Rectangle",
+"acetate",
+"black"
+],
+"Prada:SPRD19": [
+"Rectangle",
+"acetate",
+"black"
+],
+"Prada:SPRD15": [
+"Round",
+"acetate",
+"black"
+],
+"Prada:SPSB50": [
+"Rectangle",
+"rimless",
+"black"
+],
+"Prada:SPSC01": [
+"Rectangle",
+"acetate",
+"black"
+],
+"Prada:SPRD60": [
+"Rectangle",
+"metal",
+"silver"
+],
+"Prada:SPRD10": [
+"Rectangle",
+"acetate",
+"black"
+],
+"Prada:SPRD21": [
+"Rectangle",
+"acetate",
+"tortoise"
+],
+"Prada:SPRD14": [
+"Aviator",
+"acetate",
+"tortoise"
+],
+"Prada:SPRD59": [
+"Rectangle",
+"metal",
+"gold"
+],
+"Prada:SPRD64": [
+"Rectangle",
+"metal",
+"silver"
+],
+"Prada:SPSC04": [
+"Rectangle",
+"acetate",
+"black"
+],
+"Prada:SPSC52": [
+"Rectangle",
+"metal",
+"silver"
+],
+"Prada:SPRD16": [
+"Rectangle",
+"acetate",
+"tortoise"
+],
+"Prada:SPRA17": [
+"Rectangle",
+"acetate",
+"black"
+],
+"Prada:SPR09Z": [
+"Rectangle",
+"acetate",
+"black"
+],
+"Prada:SPRD11": [
+"Rectangle",
+"acetate",
+"tortoise"
+],
+"Prada:SPR02Z": [
+"Rectangle",
+"acetate",
+"clear"
+],
+"Prada:SPRD53": [
+"Aviator",
+"metal",
+"silver"
+],
+"Prada:SPRD54": [
+"Rectangle",
+"metal",
+"silver"
+],
+"Prada:SPRD55": [
+"Rectangle",
+"metal",
+"silver"
+],
+"Prada:SPRD52": [
+"Rectangle",
+"metal",
+"gold"
+],
+"Prada:SPRD09": [
+"Rectangle",
+"acetate",
+"black"
+],
+"Prada:SPRA16": [
+"Round",
+"acetate",
+"clear"
+],
+"Prada:SPRC01": [
+"Round",
+"acetate",
+"black"
+],
+"Prada:SPRD12": [
+"Rectangle",
+"acetate",
+"black"
+],
+"Prada:SPRB54": [
+"Rectangle",
+"metal",
+"gold"
+],
+"Prada:SPRB17": [
+"Rectangle",
+"acetate",
+"black"
+],
+"Prada:SPRC50": [
+"Rectangle",
+"metal",
+"silver"
+],
+"Prada:SPRB19": [
+"Rectangle",
+"acetate",
+"black"
+],
+"Prada:SPRC03": [
+"Rectangle",
+"acetate",
+"black"
+],
+"Prada:SPSB02": [
+"Rectangle",
+"acetate",
+"colour"
+],
+"Prada:SPSB10": [
+"Rectangle",
+"acetate",
+"black"
+],
+"Prada:SPSB11": [
+"Aviator",
+"acetate",
+"black"
+],
+"Prada:SPSB54": [
+"Rectangle",
+"metal",
+"black"
+],
+"Prada:SPSB51": [
+"Aviator",
+"metal",
+"black"
+],
+"Prada:SPSB08": [
+"Rectangle",
+"acetate",
+"black"
+],
+"Prada:SPSA06": [
+"Aviator",
+"acetate",
+"black"
+],
+"Prada:SPSA51": [
+"Aviator",
+"metal",
+"black"
+],
+"Saint Laurent:A003DWY99731000": [
+"Rectangle",
+"metal",
+"black"
+],
+"Saint Laurent:A003DPY99171000": [
+"Round",
+"metal",
+"black"
+],
+"Saint Laurent:862815Y99691000": [
+"Rectangle",
+"metal",
+"black"
+],
+"Saint Laurent:A003DOY99561000": [
+"Rectangle",
+"acetate",
+"black"
+],
+"Saint Laurent:A003DNY99561000": [
+"Round",
+"acetate",
+"black"
+],
+"Saint Laurent:862886Y99583304": [
+"Rectangle",
+"acetate",
+"colour"
+],
+"Fendi:FOL613V1TF1NYC": [
+"Aviator",
+"metal",
+"gold"
+],
+"Fendi:FOL617V1TF1WW7": [
+"Aviator",
+"rimless",
+"gold"
+],
+"Fendi:FOL616V1TF1NYV": [
+"Aviator",
+"metal",
+"gold"
+],
+"Fendi:FOL615V1PF1YRJ": [
+"Rectangle",
+"acetate",
+"tortoise"
+],
+"Fendi:FOL614V1PF1N5W": [
+"Rectangle",
+"acetate",
+"black"
+],
+"Fendi:FOL609V1PF1YBF": [
+"Rectangle",
+"acetate",
+"black"
+],
+"Fendi:FOL612V1TF1Y8F": [
+"Aviator",
+"metal",
+"clear"
+],
+"Fendi:FOL586V1TF1XKN": [
+"Oval",
+"metal",
+"silver"
+],
+"Fendi:FOL594V1TF13AP": [
+"Rectangle",
+"metal",
+"gold"
+],
+"Fendi:FOL603V1WF1WSO": [
+"Rectangle",
+"rimless",
+"gold"
+],
+"Fendi:FOL601V1TF1NYN": [
+"Aviator",
+"metal",
+"gold"
+],
+"Fendi:FOL577V1TF1S9I": [
+"Rectangle",
+"rimless",
+"gold"
+],
+"Fendi:FOL524AGFNF1GT4": [
+"Rectangle",
+"rimless",
+"gold"
+],
+"Fendi:FOL553V1TF1NYC": [
+"Aviator",
+"rimless",
+"silver"
+],
+"Fendi:FOL531V1TF0M7X": [
+"Round",
+"metal",
+"silver"
+],
+"Fendi:FOL512AHFEF1F6M": [
+"Round",
+"metal",
+"silver"
+],
+"Gucci:706708I33308012": [
+"Rectangle",
+"rimless",
+"gold"
+],
+"Gucci:706709I33308012": [
+"Aviator",
+"metal",
+"gold"
+],
+"Gucci:733391J16961023": [
+"Aviator",
+"acetate",
+"black"
+],
+"Gucci:778319J16912330": [
+"Rectangle",
+"acetate",
+"tortoise"
+],
+"Gucci:819592J07401012": [
+"Round",
+"acetate",
+"black"
+],
+"Gucci:819695J07402330": [
+"Rectangle",
+"acetate",
+"tortoise"
+],
+"Gucci:819701J07401012": [
+"Rectangle",
+"acetate",
+"black"
+],
+"Gucci:859559J07401012": [
+"Rectangle",
+"acetate",
+"black"
+],
+"Gucci:859561J07401012": [
+"Round",
+"acetate",
+"black"
+],
+"Gucci:859575J07401012": [
+"Rectangle",
+"acetate",
+"black"
+],
+"Gucci:859609J16912330": [
+"Rectangle",
+"acetate",
+"tortoise"
+],
+"Gucci:859610J16912330": [
+"Rectangle",
+"acetate",
+"tortoise"
+],
+"Gucci:875988I33308181": [
+"Rectangle",
+"rimless",
+"colour"
+],
+"Gucci:A000OSJ16911012": [
+"Rectangle",
+"acetate",
+"black"
+],
+"Gucci:A000P5J07401712": [
+"Rectangle",
+"acetate",
+"clear"
+],
+"Gucci:A002N8J16911012": [
+"Rectangle",
+"acetate",
+"black"
+],
+"Gucci:A00733I33308181": [
+"Rectangle",
+"metal",
+"silver"
+],
+"Gucci:A000P0J07401012": [
+"Rectangle",
+"acetate",
+"black"
+],
+"Gucci:A000NVJ16911012": [
+"Rectangle",
+"acetate",
+"black"
+],
+"Gucci:A000P3J07401040": [
+"Rectangle",
+"acetate",
+"black"
+],
+"Gucci:A000P8J07402323": [
+"Aviator",
+"acetate",
+"tortoise"
+],
+"Gucci:A000PGI33308140": [
+"Rectangle",
+"rimless",
+"silver"
+],
+"Gucci:A000PCI33301012": [
+"Aviator",
+"metal",
+"silver"
+]
+}

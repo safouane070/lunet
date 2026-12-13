@@ -1,0 +1,15 @@
+{% import 'partials/macros.html.twig' as ui %}
+<article class="product-card">
+  <div class="product-image-wrap {{ product.visualType|default('photo') == 'render' ? 'is-rendered' : '' }} {{ product.packshot|default(false) ? 'is-packshot' : '' }} {{ product.official|default(false) ? 'is-official' : '' }}">
+    <a class="product-image-link" href="{{ path('product', {id: product.id}) }}" tabindex="-1" aria-hidden="true">
+      {% if product.images %}<img src="{{ product.images[product.coverIndex].small }}" width="640" height="640" loading="lazy" decoding="async" alt="" class="product-image">
+      {% if product.images|length > 1 and not product.packshot|default(false) %}<img src="{{ product.images[product.coverIndex == 0 ? 1 : 0].small }}" width="640" height="640" loading="lazy" decoding="async" alt="" class="product-image product-image-alt">{% endif %}
+      {% else %}<div class="image-placeholder">{{ ui.icon('glasses') }}</div>{% endif %}
+      <span class="view-product">{{ 'Explore frame'|trans }} {{ ui.icon('arrow') }}</span>
+    </a>
+    {{ ui.save(product, app.request.requestUri) }}
+  </div>
+  <div class="product-caption"><div><a href="{{ path('product', {id: product.id}) }}" class="product-brand notranslate" translate="no">{{ product.brand }}</a><p>{{ product.name|trans }}{% if product.material|default(null) %} <span aria-hidden="true">·</span> {{ product.material|capitalize|trans }}{% endif %}</p>{% if product.price|default(null) is not null %}<p class="product-price-line" translate="no">{{ ui.price(product) }}</p>{% endif %}</div></div>
+  {% if tryon or product.fit.referenceModel|default(false) %}<div class="card-actions">{% if product.fit.referenceModel|default(false) %}<span>{{ 'Artist-made 3D reference'|trans }}</span>{% endif %}{% if tryon %}<button class="card-tryon" data-try-on data-product-id="{{ product.id }}" data-product-brand="{{ product.brand }}" data-product-shape="{{ product.shape|default('Rectangle') }}" data-product-image="{{ product.images[0].small|default('/favicon.svg') }}">{{ ui.icon('camera') }}<span data-copy="tryOn" class="notranslate">{{ 'Virtual try-on'|trans }}</span></button>{% endif %}</div>{% endif %}
+</article>
+

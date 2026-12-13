@@ -1,0 +1,41 @@
+# Prada, prada.com/nl/en men's sunglasses (119 listed, one colourway per model; snow goggles and Linea Rossa Active left out), read 2026-12-12. Same format as prada.txt
+SPRD19_E29O_FE20Z_C_055~Prada sunglasses~320
+SPRD15_S29O_FE10W_C_D052~Prada sunglasses~320
+SPSB50_E1BO_FE06F_C_036~Prada Linea Rossa sunglasses~350
+SPRE06_E15W_FE50P_C_U056~Prada sunglasses~340
+SPSC01_E12P_FE08Z_C_055~Prada Linea Rossa sunglasses~310
+SPRD60_E1BC_F00A4_C_058~Prada sunglasses~430
+SPRD10_E16K_FE08Z_C_024~Prada sunglasses~370
+SPRD21_E15W_FE50P_C_U032~Prada sunglasses~430
+SPRD14_E28O_FE40Q_C_054~Prada Shadowplay sunglasses~390
+SPRD59_E5AK_FE70G_C_054~Prada Eyewear Collection sunglasses~370
+SPRD58_E5AK_FE81C_C_051~Prada Eyewear Collection sunglasses~490
+SPRD64_E20Q_FE50Q_C_058~Prada Runway sunglasses~530
+SPSC04_E1BO_FE08Z_C_065~Prada Linea Rossa sunglasses~300
+SPSC52_E18X_FE20D_C_057~Prada Linea Rossa sunglasses~320
+SPRD16_E15W_FE06A_C_055~Prada sunglasses~400
+SPRA17_S16K_FE60K_C_054~Prada sunglasses~390
+SPR09Z_E1AB_F05S0_C_054~Prada sunglasses~410
+SPRD11_E15W_FE20U_C_054~Prada Shadowplay sunglasses~390
+SPR02Z_EU43_F00A9_C_052~Prada sunglasses~370
+SPRD53_E23J_FE90F_C_055~Prada sunglasses~430
+SPRD54_E04K_FE30X_C_055~Prada sunglasses~430
+SPRD55_EZVN_FE60W_C_055~Prada sunglasses~390
+SPRD52_E5AK_FE70G_C_049~Prada sunglasses~370
+SPRD09_E16K_FE08Z_C_D054~Prada sunglasses~370
+SPRA16_E21J_FE70R_C_049~Prada sunglasses~390
+SPRC01_E16K_FE731_C_052~Prada sunglasses~390
+SPRD12_E16K_FE20Z_C_U055~Prada Eyewear Collection sunglasses~350
+SPRB54_E5AK_FE70B_C_054~Prada sunglasses~370
+SPRB17_E16K_FE08Z_C_054~Prada Symbole sunglasses~370
+SPRC50_E5AV_FE90S_C_053~Prada sunglasses~390
+SPRB19_E16K_FE08Z_C_052~Prada Symbole sunglasses~370
+SPRC03_E16K_FE08Z_C_054~Prada sunglasses~330
+SPSB02_E16X_F07W1_C_059~Prada Linea Rossa sunglasses~310
+SPSB10_E1BO_FE08Z_C_054~Prada Linea Rossa sunglasses~310
+SPSB11_E1BO_FE08Z_C_U057~Prada Linea Rossa sunglasses~310
+SPSB54_E1AB_FE08Z_C_059~Prada Linea Rossa sunglasses~310
+SPSB51_E1BO_FE06F_C_056~Prada Linea Rossa sunglasses~310
+SPSB08_F1BO_FE02G_C_056~Prada Linea Rossa sunglasses~310
+SPSA06_F1AB_FE02G_C_059~Prada Linea Rossa sunglasses~350
+SPSA51_E1BO_FE06F_C_057~Prada Linea Rossa sunglasses~310

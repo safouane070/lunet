@@ -1,0 +1,31 @@
+{% extends 'admin/base.html.twig' %}
+{% set section = 'dashboard' %}
+{% block title %}Overzicht{% endblock %}
+{% block body %}
+<header class="admin-head"><div><p class="admin-eyebrow">LUNET</p><h1>Overzicht</h1></div><a class="admin-button" href="{{ path('admin_products', {price: 'missing'}) }}">Prijzen invullen</a></header>
+
+<section class="admin-stats" aria-label="Cijfers">
+  <a class="admin-stat" href="{{ path('admin_products') }}"><span>Producten</span><strong>{{ total }}</strong><small>{{ visible }} zichtbaar in de winkel</small></a>
+  <a class="admin-stat" href="{{ path('admin_products', {price: 'set'}) }}"><span>Met prijs</span><strong>{{ priced }}</strong><small>{{ total - priced }} nog op aanvraag</small><progress class="admin-meter" max="{{ total }}" value="{{ priced }}">{{ priced }} / {{ total }}</progress></a>
+  <a class="admin-stat" href="{{ path('admin_products', {status: 'hidden'}) }}"><span>Verborgen</span><strong>{{ total - visible }}</strong><small>niet in de winkel</small></a>
+  <a class="admin-stat" href="{{ path('admin_products', {status: 'edited'}) }}"><span>Aangepast</span><strong>{{ edited }}</strong><small>producten met eigen wijzigingen</small></a>
+</section>
+
+<div class="admin-columns">
+  <section class="admin-card">
+    <header class="admin-card-head"><h2>Per merk</h2><p>Klik een merk om alle producten te zien en in één keer te prijzen.</p></header>
+    <table class="admin-table is-compact">
+      <thead><tr><th scope="col">Merk</th><th scope="col" class="num">Producten</th><th scope="col" class="num">Met prijs</th><th scope="col" class="num">Verborgen</th></tr></thead>
+      <tbody>{% for brand, b in brands %}
+        <tr><td><a href="{{ path('admin_products', {brand: brand}) }}">{{ brand }}</a></td><td class="num">{{ b.total }}</td><td class="num">{% if b.priced == b.total %}<span class="admin-badge is-good">alle</span>{% else %}{{ b.priced }}{% endif %}</td><td class="num">{{ b.hidden ?: '–' }}</td></tr>
+      {% endfor %}</tbody>
+    </table>
+  </section>
+  <section class="admin-card">
+    <header class="admin-card-head"><h2>Laatste bestellingen</h2><a href="{{ path('admin_orders') }}">Alle bestellingen</a></header>
+    {% for o in orders %}
+      <article class="admin-enquiry-row"><div><strong>{{ o.number }} · {{ o.customer.name }}</strong><span>{{ o.status == 'paid' ? 'Betaald' : 'Niet betaald (' ~ o.status ~ ')' }} · € {{ (o.total_cents / 100)|number_format(0, ',', '.') }}</span></div><time datetime="{{ o.created_at }}">{{ o.created_at|date('d-m-Y H:i') }}</time></article>
+    {% else %}<p class="admin-empty">Nog geen bestellingen.</p>{% endfor %}
+  </section>
+</div>
+{% endblock %}

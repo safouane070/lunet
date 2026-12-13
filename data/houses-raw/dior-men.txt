@@ -1,0 +1,35 @@
+# Dior, dior.com/nl_nl men's sunglasses listing, read 2026-12-12 in the user's Chrome. Same format as dior.txt (ski goggles, blue-light glasses and an empty tile left out)
+DARCA1IXR_10F1~Dior Archie A1I Zwarte pilotenzonnebril 450,00~E03,E01,E08
+DARCS1IXR_10F0~Dior Archie S1I Zwarte vierkante zonnebril 450,00~E03,E01-3,E08-1
+DLINS3IXR_10A0~Dior Line S3I Zwarte vierkante zonnebril 390,00~
+DLINS1IXR_10F1~Dior Line S1I Zwarte vierkante zonnebril 390,00~
+DTAGSUXR_48A0~DiorTag SU Transparant blauw-grijze vierkante zonnebril 370,00~E03
+SUTS23IXR_45C0~DiorBlackSuit S23I Transparant grijsblauwe vierkante zonnebril 420,00~E03-92
+SUTS20UXR_F0A0~DiorBlackSuit S20U Grijze vierkante zonnebril 390,00~
+SUITC2UXR_13A0~DiorBlackSuit C2U Zwarte zonnebril in clubmasterstijl 370,00~E03
+PECDA1UXR_F0A1~Petit CD A1U Pilotenzonnebril met grijs kleurverloop 490,00~
+SUITA6FXR_F0A1~DiorBlackSuit A6F Pilotenzonnebril met grijs kleurverloop 370,00~E03
+SUTS22UXR_F0B0~DiorBlackSuit S22U Lichtblauwe vierkante zonnebril 370,00~
+DOBLS2IXR_45A0~Dior Oblique S2I Transparant zwarte rechthoekige zonnebril 490,00~E03-3
+SUTS21UXR_C0C0~DiorBlackSuit S21U Kaki rechthoekige zonnebril 370,00~
+SUTS17UXR_F0A0~DiorBlackSuit S17U Grijze navigatorzonnebril 370,00~E03-1
+SUTS19UXR_F0A0~DiorBlackSuit S19U Grijze achthoekige zonnebril 390,00~E03-7
+DCLOR1UXR_F1F0~Dior Clover R1U Bruine ronde zonnebril 520,00~E03-1
+DB23S1IRT_10B8~DiorB23 S1I Zwarte rechthoekige zonnebril 400,00~E03
+ICONS1IXR_14A0~CD Icon S1I Zwarte vierkante zonnebril 420,00~E03-3
+DRBNS1IXR_24A1~DioRibbon S1I Vierkante zonnebril met bruin kleurverloop 350,00~E03-2
+DRBNA1IXR_10A1~DioRibbon A1I Zwarte pilotenzonnebril 350,00~E03-2
+SUTS14IOR_13A0~DiorBlackSuit S14I Bio-Acetate Zwarte vierkante zonnebril 370,00~E03-4
+SUITR7UOM_22C0~DiorBlackSuit R7U van bio-acetaat Pantos-zonnebril met bruine tortoiselook 400,00~E03
+DTLRS3IXR_30F0~DiorTailoring S3I Transparant blauwe rechthoekige zonnebril 520,00~
+DOBLS1IXR_64F1~Dior Oblique S1I Transparant bruine vierkante zonnebril 490,00~E03-1
+DOBLR2IXR_10A0~Dior Oblique R2I Zwarte ovale zonnebril 490,00~E03-3
+DOBLS5IXR_10A0~Dior Oblique S5I Zwarte vierkante zonnebril 450,00~E03-1
+SDIOS1ISR_45A1~So Dior S1I Pilotenzonnebril in melkachtig lichtgrijs 1.290,00~E03-5
+DB27S1IXR_10A0~DiorB27 S1I Zwarte rechthoekige zonnebril 360,00~E03-3
+DTAGSUR_10B0~DiorTag SU Zwarte rechthoekige zonnebril 370,00~E03
+SUITRIR_10A0~DiorBlackSuit RI Zwarte Pantos-zonnebril 390,00~E03-1
+SUTS16IXR_10A0~DiorBlackSuit S16I Zwarte rechthoekige zonnebril 350,00~E03-1
+CDLKA1UXT_H4B8~CD Link A1U Pilotenzonnebril met blauw Dior Oblique-motief 490,00~E03
+NEODA1UXR_I0A0~NeoDior A1U Aviator-zonnebril met grijze glazen 520,00~E03
+XTRMMUAT_10B8~Diorxtrem MU Zwarte zonnebril met verwisselbare glazen 510,00~E03

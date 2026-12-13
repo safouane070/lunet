@@ -1,0 +1,16 @@
+{% extends 'base.html.twig' %}
+{% import 'partials/macros.html.twig' as ui %}
+{% block title %}Livraison &amp; retours — LUNET{% endblock %}
+{% block description %}Comment LUNET expédie votre monture et comment la retourner.{% endblock %}
+{% block body %}<article class="container prose legal">
+<h1>Livraison &amp; retours.</h1>
+<p class="legal-meta">Dernière mise à jour : 13 décembre 2026</p>
+<h2>Livraison</h2>
+<p>Nous livrons dans les 27 États membres de l’UE. Chaque monture voyage dans l’emballage d’origine de la maison de mode, en envoi assuré et suivi ; une signature est demandée à la livraison. La livraison est toujours offerte.</p>
+<h2>À la réception</h2>
+<p>Vérifiez le colis à son arrivée. S’il est endommagé ou si quelque chose ne va pas, écrivez-nous dès que possible, idéalement sous 48 heures, à {{ ui.fact(company.email, 'Adresse e-mail') }}, avec des photos du carton et de la monture. Vos droits légaux s’appliquent toujours en plus.</p>
+<h2>Retours</h2>
+<p>Vous disposez d’un délai de rétractation de 14 jours. Prévenez-nous par e-mail et renvoyez la monture dans les 14 jours, complète et en bon état. Toutes les étapes et le formulaire type se trouvent sous <a href="{{ path('legal', {page: 'withdrawal'}) }}">Droit de rétractation</a>.</p>
+<h2>Questions</h2>
+<p>Écrivez à {{ ui.fact(company.email, 'Adresse e-mail') }}{% if company.phone %} ou appelez le {{ company.phone }}{% endif %}. Nous répondons sous un jour ouvré.</p>
+</article>{% endblock %}

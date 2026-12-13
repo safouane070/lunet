@@ -1,0 +1,13 @@
+# Prada, prada.com/nl/en women's sunglasses (139 products, one colourway per model kept), read 2026-12-12. code~name~EUR. Image: content/dam/pradabkg_products/S/<code[:3]>/<code[:6]>/<part2+part3>/<code>_SLS.jpg
+SPRD20_E26O_FE10R_C_U056~Prada sunglasses with the iconic metal plaque~320
+SPRD58_E1BC_FE30X_C_051~Prada Eyewear Collection sunglasses~370
+SPRE06_E15W_FE50P_C_U056~Sunglasses with Prada logo~340
+SPRE01_E16K_FE10I_C_U052~Prada Shadowplay sunglasses~650
+SPRE02_E17K_FE50M_C_U055~Prada Shadowplay sunglasses~650
+SPRE52_E5AK_FE10S_C_064~Prada sunglasses with the iconic metal plaque~430
+SPRE09_E17N_FE70R_C_U054~Prada sunglasses with the iconic metal plaque~390
+SPRE08_E24W_FE08T_C_054~Prada sunglasses with the iconic metal plaque~390
+SPRD06_E24W_FE08T_C_050~Prada sunglasses with the iconic metal plaque~390
+SPRB15_E17N_FE70R_C_051~Prada sunglasses with the iconic metal plaque~390
+SPRC05_E16K_FE08Z_C_057~Prada Shadowplay sunglasses~390
+SPRD17_E29O_FE20Z_C_052~Prada sunglasses with the iconic metal plaque~320

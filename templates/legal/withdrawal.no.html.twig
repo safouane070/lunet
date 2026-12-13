@@ -1,0 +1,22 @@
+{% extends 'base.html.twig' %}
+{% import 'partials/macros.html.twig' as ui %}
+{% block title %}Angrerett — LUNET{% endblock %}
+{% block description %}14 dagers angrerett hos LUNET: slik angrer du kjøpet, med standardskjema.{% endblock %}
+{% block body %}<article class="container prose legal">
+<h1>Angrerett.</h1>
+<p class="legal-meta">Sist oppdatert: 13. desember 2026</p>
+<h2>14 dagers angrerett</h2>
+<p>Du kan gå fra kjøpet innen 14 dager uten å oppgi grunn. Fristen løper fra dagen etter at du, eller en person du har utpekt, mottok innfatningen.</p>
+<h2>Slik gir du beskjed</h2>
+<p>Gi oss beskjed innen disse 14 dagene om at du angrer kjøpet, på e-post til {{ ui.fact(company.email, 'E-postadresse') }} eller med standardskjemaet nedenfor. Send deretter innfatningen tilbake innen 14 dager til {{ ui.fact(company.address, 'Returadresse') }}.</p>
+<h2>Innfatningen i angrefristen</h2>
+<p>Du kan prøve innfatningen slik du ville gjort i en butikk. Send den uskadet tilbake, med originalt etui, eske, pusseklut og alle papirer fra motehuset. Er innfatningen brukt mer enn nødvendig for å vurdere den, kan vi trekke fra verdireduksjonen.</p>
+<h2>Tilbakebetaling</h2>
+<p>Vi betaler tilbake hele beløpet, inkludert standard fraktkostnader, innen 14 dager etter beskjeden din, med samme betalingsmiddel. Vi kan holde tilbake betalingen til vi har mottatt innfatningen eller du har dokumentert at den er sendt. Returfrakten betaler du selv; send den forsikret, siden innfatningen er på din risiko til den når oss.</p>
+<h2>Unntak</h2>
+<p>Blir en innfatning tilpasset etter ønske fra deg, for eksempel med glass med styrke, gjelder ikke angreretten for dette spesialarbeidet. Det sier vi alltid fra om før du bestiller.</p>
+<h2>Standardskjema for angrerett</h2>
+<div class="legal-form"><p>Til: {{ ui.fact(company.name, 'Firmanavn') }}, {{ ui.fact(company.address, 'Adresse') }}, {{ ui.fact(company.email, 'E-postadresse') }}</p>
+<p>Jeg underretter herved om at jeg ønsker å gå fra min avtale om kjøp av følgende vare:</p>
+<p>Vare og ordrenummer: …………………………<br>Bestilt den / mottatt den: …………………………<br>Navn: …………………………<br>Adresse: …………………………<br>IBAN: …………………………<br>Dato: ………………… Signatur (kun på papir): …………………</p></div>
+</article>{% endblock %}

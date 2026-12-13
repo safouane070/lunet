@@ -1,0 +1,21 @@
+{% extends 'base.html.twig' %}
+{% import 'partials/macros.html.twig' as ui %}
+{% block title %}{{ 'Your order — LUNET'|trans }}{% endblock %}
+{% block head %}<meta name="robots" content="noindex">{% if waiting %}<meta http-equiv="refresh" content="6">{% endif %}{% endblock %}
+{% block body %}
+<section class="container confirmation order-status" data-status="{{ order.status }}">
+{% if order.status == 'paid' %}
+  <div class="confirmation-icon">{{ ui.icon('check') }}</div><h1>{{ 'Thank you.'|trans }}</h1>
+  <p>{{ 'Your order %number% is paid. A confirmation is on its way to %email%.'|trans({'%number%': order.number, '%email%': order.email}) }}</p>
+{% elseif waiting %}
+  <h1>{{ 'One moment.'|trans }}</h1>
+  <p>{{ 'We are waiting for confirmation of your payment for order %number%. This page updates by itself.'|trans({'%number%': order.number}) }}</p>
+{% else %}
+  <h1>{{ 'Payment not completed.'|trans }}</h1>
+  <p>{{ 'Nothing has been charged. Your order %number% is saved, so you can try again.'|trans({'%number%': order.number}) }}</p>
+  <form method="post" action="{{ path('order_pay', {token: order.token}) }}"><input type="hidden" name="_token" value="{{ csrf_token('bag') }}"><button class="button button-dark" type="submit">{{ 'Try paying again'|trans }} {{ ui.icon('arrow') }}</button></form>
+{% endif %}
+<ul class="summary-items">{% for line in order.lines %}<li>{% if line.image %}<img src="{{ line.image }}" alt="" width="64" height="64">{% endif %}<span><strong translate="no">{{ line.brand }}</strong> {{ line.name|trans }}</span><span translate="no">{{ ui.euros(line.price_cents) }}</span></li>{% endfor %}</ul>
+<p><strong>{{ 'Total'|trans }}</strong> <span translate="no">{{ ui.euros(order.total_cents) }}</span></p>
+<a class="text-link" href="{{ path('collection') }}">{{ 'Keep exploring'|trans }} {{ ui.icon('arrow') }}</a>
+</section>{% endblock %}

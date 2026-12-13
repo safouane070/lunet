@@ -1,0 +1,28 @@
+{% extends 'base.html.twig' %}
+{% import 'partials/macros.html.twig' as ui %}
+{% block title %}Algemene voorwaarden — LUNET{% endblock %}
+{% block description %}De algemene voorwaarden van LUNET voor bestellingen van designerbrillen.{% endblock %}
+{% block body %}<article class="container prose legal">
+<h1>Algemene voorwaarden.</h1>
+<p class="legal-meta">Laatst bijgewerkt: 13 december 2026</p>
+<h2>1. Wie wij zijn</h2>
+<p>{{ ui.fact(company.name, 'Bedrijfsnaam') }}, {{ ui.fact(company.address, 'Adres') }}<br>KvK {{ ui.fact(company.kvk, 'KvK-nummer') }} · btw {{ ui.fact(company.vat, 'Btw-nummer') }}<br>{{ ui.fact(company.email, 'E-mailadres') }}{% if company.phone %} · {{ company.phone }}{% endif %}</p>
+<h2>2. Wanneer gelden deze voorwaarden</h2>
+<p>Deze voorwaarden gelden voor elk aanbod op deze website en voor elke overeenkomst op afstand tussen LUNET en jou als consument. Ze doen niets af aan de rechten die de wet je als consument geeft.</p>
+<h2>3. Aanbod en prijzen</h2>
+<p>Alle prijzen zijn in euro en inclusief btw. Verzenden binnen de EU is gratis. Productfoto's zijn de officiële beelden van het modehuis; de kleur op je scherm kan licht afwijken. Een kennelijke vergissing in een prijs of omschrijving bindt ons niet.</p>
+<h2>4. Je bestelling</h2>
+<p>De overeenkomst komt tot stand zodra je de bestelling afrondt en de betaling geslaagd is. Je ontvangt direct een bevestiging per e-mail. Is een montuur onverwacht niet leverbaar, dan laten we je dat zo snel mogelijk weten en betalen we je het volledige bedrag binnen 14 dagen terug.</p>
+<h2>5. Betalen</h2>
+<p>Je betaalt veilig via onze betaalpartner Mollie, met een van de methodes die je bij het afrekenen ziet. Wij zien en bewaren geen bank- of kaartgegevens. We verzenden pas na een geslaagde betaling.</p>
+<h2>6. Levering</h2>
+<p>We leveren op het adres dat je opgeeft, uiterlijk binnen 30 dagen, tenzij we samen iets anders afspreken. Meer hierover lees je bij <a href="{{ path('legal', {page: 'shipping'}) }}">Verzending &amp; retour</a>. Het risico van verlies of beschadiging gaat pas op jou over als je het pakket hebt ontvangen.</p>
+<h2>7. Bedenktijd</h2>
+<p>Je hebt 14 dagen bedenktijd. Hoe dat werkt, staat bij <a href="{{ path('legal', {page: 'withdrawal'}) }}">Herroepingsrecht</a>.</p>
+<h2>8. Garantie</h2>
+<p>Elk montuur moet doen wat je er redelijkerwijs van mag verwachten. Is dat niet zo, dan heb je recht op herstel, vervanging of terugbetaling volgens de wettelijke garantie. Een eventuele extra garantie van het modehuis komt daar bovenop.</p>
+<h2>9. Klachten</h2>
+<p>Mail je klacht naar {{ ui.fact(company.email, 'E-mailadres') }}, graag met je ordernummer en zo nodig foto's. We reageren binnen 14 dagen. Komen we er samen niet uit, dan kun je naar de bevoegde rechter.</p>
+<h2>10. Privacy en toepasselijk recht</h2>
+<p>Hoe we met je gegevens omgaan, lees je in onze <a href="{{ path('privacy') }}">privacyverklaring</a>. Op deze voorwaarden is Nederlands recht van toepassing; de dwingende regels die je in je eigen land beschermen, blijven gelden.</p>
+</article>{% endblock %}

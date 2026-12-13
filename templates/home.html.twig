@@ -1,0 +1,65 @@
+{% extends 'base.html.twig' %}
+{% import 'partials/macros.html.twig' as ui %}
+{# Official campaign photography (scripts/campaign-scrape.py, picks in data/campaign-picks.json) leads; the shop below uses reviewed studio packshots. #}
+{% block head %}<link rel="preload" as="image" href="/media/campaign/summer-1-1080.webp" imagesrcset="/media/campaign/summer-1-640.webp 640w, /media/campaign/summer-1-828.webp 828w, /media/campaign/summer-1-1080.webp 1080w" imagesizes="(max-width: 760px) 100vw, 34vw" fetchpriority="high">{% endblock %}
+{% block bodyClass %}is-home{% endblock %}
+{% block body %}
+<section class="home-hero" aria-labelledby="hero-title">
+  {# Cartier summer campaign: three whole 4:5 portraits side by side, never cropped. One on mobile (summer-1; Cartier's own crop touches her hair). #}
+  {# Each portrait opens the frame it shows: data/home.json "hero" = [Clash octagon ESW00834 (summer-1, summer-3), Panthère ESP00026 (summer-2)]. #}
+  <div class="home-hero-photo is-triptych">{% for shot in [{file: 'summer-1', frame: hero[0] ?? null, alt: 'Woman wearing %frame%'}, {file: 'summer-3', frame: hero[0] ?? null, alt: 'Man wearing %frame%'}, {file: 'summer-2', frame: hero[1] ?? null, alt: 'Woman wearing %frame%'}] %}<a href="{{ shot.frame ? path('product', {id: shot.frame.id}) : path('collection', {'merk': ['Cartier']}) }}"><img src="/media/campaign/{{ shot.file }}-1080.webp" srcset="/media/campaign/{{ shot.file }}-640.webp 640w, /media/campaign/{{ shot.file }}-828.webp 828w, /media/campaign/{{ shot.file }}-1080.webp 1080w" sizes="(max-width: 760px) 100vw, 34vw" width="1080" height="1350" alt="{{ shot.frame ? shot.alt|trans({'%frame%': shot.frame.name}) : 'Cartier summer campaign'|trans }}"{% if loop.first %} fetchpriority="high"{% else %} loading="lazy"{% endif %} decoding="async"></a>{% endfor %}</div>
+  <div class="home-hero-copy">
+    <span class="hero-kicker">{{ 'Cartier · Summer'|trans }}</span>
+    <h1 id="hero-title"><span class="headline-mask"><span class="notranslate">{{ 'Find your'|trans }}</span></span><span class="headline-mask"><span class="notranslate">{{ 'signature.'|trans }}</span></span></h1>
+    <div class="hero-actions">
+      <a class="label-link hero-cta" href="{{ path('collection') }}"><span data-copy="explore" class="notranslate">{{ 'Explore the collection'|trans }}</span></a>
+      <a class="label-link" href="{{ path('collection', {gender:['women']}) }}">{{ 'Women'|trans }}</a>
+      <a class="label-link" href="{{ path('collection', {gender:['men']}) }}">{{ 'Men'|trans }}</a>
+    </div>
+    {# Frames worn in the hero (data/home.json "hero"): Clash octagon ESW00834 in summer-1/3, precious Panthère ESP00026 in summer-2. #}
+    {% if hero %}<p class="hero-pictured">{{ 'In the picture'|trans }}:{% for frame in hero %} <a class="label-link" href="{{ path('product', {id: frame.id}) }}" translate="no">{{ frame.name }}</a>{% if not loop.last %}<span class="sep" aria-hidden="true"> ·</span>{% endif %}{% endfor %}</p>{% endif %}
+  </div>
+</section>
+
+{# Endless band of the houses' own wordmarks (public/media/brands, from Wikimedia Commons; the house sites refuse scripted requests). The second pass is a copy for the loop: hidden from keyboard and screen readers, but clickable (no inert: half the visible logos belong to it). #}
+<nav class="designer-row" id="designers" aria-label="{{ 'Explore designers'|trans }}"><div class="designer-track">{% for pass in [1, 2] %}<div class="designer-set"{% if pass == 2 %} aria-hidden="true"{% endif %}>{% for brand in ['Cartier','Chanel','Dior','Saint Laurent','Prada','Gucci','Fendi','Celine'] %}{% set key = brand|lower|replace({' ': '-'}) %}<a class="house-{{ key }}" href="{{ path('collection', {'merk': [brand]}) }}"{% if pass == 2 %} tabindex="-1"{% endif %}><img src="/media/brands/{{ key }}.svg" alt="{{ brand }}" translate="no" width="160" height="24" decoding="async"></a>{% endfor %}</div>{% endfor %}</div></nav>
+
+<section class="house-section container">
+  {% if cartier %}
+  <div class="summer-section">
+    <div class="summer-copy"><div><h2>{{ 'Cartier, made for summer.'|trans }}</h2><p>{{ 'Fine gold, rimless lenses and the panther: the lightest frames of the house.'|trans }}</p></div><a class="label-link" href="{{ path('collection', {'merk': ['Cartier']}) }}">{{ 'Shop Cartier'|trans }}</a></div>
+    {% for product in cartier %}{% include 'partials/card.html.twig' %}{% endfor %}
+  </div>
+  {% endif %}
+</section>
+
+<section class="wall-section" id="edit" aria-labelledby="selection-title">
+  <div class="wall-heading container"><h2 id="selection-title">{{ 'The LUNET edit.'|trans }}</h2><p>{{ 'A considered starting point for your next frame.'|trans }}</p><a class="label-link" href="{{ path('collection') }}">{{ 'Explore the edit'|trans }}</a></div>
+  <div class="product-grid wall container" data-stagger>
+    {% for product in edit %}{% include 'partials/card.html.twig' %}{% endfor %}
+  </div>
+</section>
+
+{# One full-bleed campaign moment between the product walls: Cartier's own rimless panther shot; the copy sits below because her hands frame the whole picture. #}
+<section class="campaign-band" aria-labelledby="campaign-title">
+  {# She wears Clash de Cartier rimless ESW00745 (almond lenses, studded hinge): the picture opens that frame. #}
+  <a href="{{ path('product', {id: '6022f67d8154'}) }}">
+    <div class="campaign-band-copy container"><div><span class="hero-kicker" translate="no">Clash de Cartier</span><h2 id="campaign-title">{{ 'The world, through Cartier.'|trans }}</h2></div><span class="label-link">{{ 'Explore frame'|trans }}</span></div>
+    <img src="/media/campaign/hero-cartier-ad-1600.webp" srcset="/media/campaign/hero-cartier-ad-900.webp 900w, /media/campaign/hero-cartier-ad-1600.webp 1600w" sizes="100vw" width="1600" height="900" alt="{{ 'Cartier summer campaign'|trans }}" loading="lazy" decoding="async">
+  </a>
+</section>
+
+{% if shapes %}
+<section class="shape-section container" aria-labelledby="shape-title">
+  <div class="wall-heading"><h2 id="shape-title">{{ 'Frame shape'|trans }}</h2><a class="label-link" href="{{ path('collection') }}">{{ 'All sunglasses'|trans }}</a></div>
+  <div class="shape-row">
+    {% for shape, tile in shapes %}
+    <a class="shape-tile" href="{{ path('collection', {'vorm': shape}) }}">
+      <img src="{{ tile.product.images[0].small }}" width="640" height="480" alt="" loading="lazy" decoding="async">
+      <span class="shape-name">{{ shape|trans }}</span><small>{{ tile.count }}</small>
+    </a>
+    {% endfor %}
+  </div>
+</section>
+{% endif %}
+{% endblock %}

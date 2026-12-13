@@ -1,0 +1,28 @@
+{% extends 'base.html.twig' %}
+{% import 'partials/macros.html.twig' as ui %}
+{% block title %}Terms and conditions — LUNET{% endblock %}
+{% block description %}LUNET's terms and conditions for orders of designer eyewear.{% endblock %}
+{% block body %}<article class="container prose legal">
+<h1>Terms and conditions.</h1>
+<p class="legal-meta">Last updated: 13 December 2026</p>
+<h2>1. Who we are</h2>
+<p>{{ ui.fact(company.name, 'Company name') }}, {{ ui.fact(company.address, 'Address') }}<br>Chamber of Commerce {{ ui.fact(company.kvk, 'KvK number') }} · VAT {{ ui.fact(company.vat, 'VAT number') }}<br>{{ ui.fact(company.email, 'Email address') }}{% if company.phone %} · {{ company.phone }}{% endif %}</p>
+<h2>2. When these terms apply</h2>
+<p>These terms apply to every offer on this website and to every distance contract between LUNET and you as a consumer. They never limit the rights the law gives you as a consumer.</p>
+<h2>3. Offer and prices</h2>
+<p>All prices are in euros and include VAT. Shipping within the EU is free. Product photos are the fashion house's official images; colours on your screen may differ slightly. An obvious mistake in a price or description does not bind us.</p>
+<h2>4. Your order</h2>
+<p>The contract is formed once you complete your order and the payment succeeds. You receive a confirmation by email straight away. If a frame turns out to be unavailable, we tell you as soon as possible and refund the full amount within 14 days.</p>
+<h2>5. Payment</h2>
+<p>You pay securely through our payment partner Mollie, with one of the methods shown at checkout. We never see or store bank or card details. We ship only after a successful payment.</p>
+<h2>6. Delivery</h2>
+<p>We deliver to the address you give, within 30 days at the latest unless we agree otherwise. Read more under <a href="{{ path('legal', {page: 'shipping'}) }}">Shipping &amp; returns</a>. The risk of loss or damage passes to you only once you have received the parcel.</p>
+<h2>7. Cooling-off period</h2>
+<p>You have a 14-day cooling-off period. How it works is explained under <a href="{{ path('legal', {page: 'withdrawal'}) }}">Right of withdrawal</a>.</p>
+<h2>8. Warranty</h2>
+<p>Every frame must do what you may reasonably expect of it. If it does not, you are entitled to repair, replacement or a refund under the statutory warranty. Any additional warranty from the fashion house comes on top of that.</p>
+<h2>9. Complaints</h2>
+<p>Email your complaint to {{ ui.fact(company.email, 'Email address') }}, with your order number and photos where useful. We reply within 14 days. If we cannot resolve it together, you can go to the competent court.</p>
+<h2>10. Privacy and governing law</h2>
+<p>How we handle your data is explained in our <a href="{{ path('privacy') }}">privacy statement</a>. These terms are governed by Dutch law; the mandatory rules that protect you in your own country continue to apply.</p>
+</article>{% endblock %}

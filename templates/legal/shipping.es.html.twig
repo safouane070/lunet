@@ -1,0 +1,16 @@
+{% extends 'base.html.twig' %}
+{% import 'partials/macros.html.twig' as ui %}
+{% block title %}Envíos y devoluciones — LUNET{% endblock %}
+{% block description %}Cómo envía LUNET tu montura y cómo devolverla.{% endblock %}
+{% block body %}<article class="container prose legal">
+<h1>Envíos y devoluciones.</h1>
+<p class="legal-meta">Última actualización: 13 de diciembre de 2026</p>
+<h2>Envíos</h2>
+<p>Enviamos a los 27 Estados miembros de la UE. Cada montura viaja en el embalaje original de la casa de moda, asegurada y con seguimiento; en la entrega se pide una firma. El envío es siempre gratuito.</p>
+<h2>Al recibirlo</h2>
+<p>Revisa el paquete cuando llegue. Si está dañado o algo no está bien, escríbenos lo antes posible, a ser posible en 48 horas, a {{ ui.fact(company.email, 'Correo electrónico') }}, con fotos de la caja y de la montura. Tus derechos legales siguen aplicándose siempre.</p>
+<h2>Devoluciones</h2>
+<p>Tienes 14 días para desistir. Avísanos por correo electrónico y devuelve la montura en un plazo de 14 días, completa y sin daños. Todos los pasos y el formulario modelo están en <a href="{{ path('legal', {page: 'withdrawal'}) }}">Derecho de desistimiento</a>.</p>
+<h2>Preguntas</h2>
+<p>Escribe a {{ ui.fact(company.email, 'Correo electrónico') }}{% if company.phone %} o llama al {{ company.phone }}{% endif %}. Respondemos en un día laborable.</p>
+</article>{% endblock %}

@@ -1,0 +1,24 @@
+{
+    "09234e2635b0": {
+        "photos": [
+            {
+                "small": "/media/official/houses/celine-4s345cplb-31ov-1-640.webp",
+                "large": "/media/official/houses/celine-4s345cplb-31ov-1-1600.webp",
+                "colourway": null,
+                "hidden": false
+            },
+            {
+                "small": "/media/official/houses/celine-4s345cplb-31ov-2-640.webp",
+                "large": "/media/official/houses/celine-4s345cplb-31ov-2-1600.webp",
+                "colourway": null,
+                "hidden": false
+            },
+            {
+                "small": "/media/official/houses/celine-4s345cplb-31ov-0-640.webp",
+                "large": "/media/official/houses/celine-4s345cplb-31ov-0-1600.webp",
+                "colourway": null,
+                "hidden": true
+            }
+        ]
+    }
+}

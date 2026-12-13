@@ -1,0 +1,28 @@
+{% extends 'base.html.twig' %}
+{% import 'partials/macros.html.twig' as ui %}
+{% block title %}Allgemeine Geschäftsbedingungen — LUNET{% endblock %}
+{% block description %}Die Allgemeinen Geschäftsbedingungen von LUNET für Bestellungen von Designerbrillen.{% endblock %}
+{% block body %}<article class="container prose legal">
+<h1>Allgemeine Geschäftsbedingungen.</h1>
+<p class="legal-meta">Zuletzt aktualisiert: 13. Dezember 2026</p>
+<h2>1. Wer wir sind</h2>
+<p>{{ ui.fact(company.name, 'Firmenname') }}, {{ ui.fact(company.address, 'Adresse') }}<br>Handelskammer (KvK) {{ ui.fact(company.kvk, 'KvK-Nummer') }} · USt-IdNr. {{ ui.fact(company.vat, 'USt-IdNr.') }}<br>{{ ui.fact(company.email, 'E-Mail-Adresse') }}{% if company.phone %} · {{ company.phone }}{% endif %}</p>
+<h2>2. Geltungsbereich</h2>
+<p>Diese Bedingungen gelten für jedes Angebot auf dieser Website und für jeden Fernabsatzvertrag zwischen LUNET und Ihnen als Verbraucher. Sie schränken die Rechte, die Ihnen das Gesetz als Verbraucher gibt, nie ein.</p>
+<h2>3. Angebot und Preise</h2>
+<p>Alle Preise sind in Euro und enthalten die Mehrwertsteuer. Der Versand innerhalb der EU ist kostenlos. Die Produktfotos sind die offiziellen Bilder des Modehauses; Farben können auf Ihrem Bildschirm leicht abweichen. Ein offensichtlicher Fehler in Preis oder Beschreibung bindet uns nicht.</p>
+<h2>4. Ihre Bestellung</h2>
+<p>Der Vertrag kommt zustande, sobald Sie Ihre Bestellung abschließen und die Zahlung erfolgreich ist. Sie erhalten sofort eine Bestätigung per E-Mail. Ist eine Brille unerwartet nicht lieferbar, informieren wir Sie so schnell wie möglich und erstatten den vollen Betrag binnen 14 Tagen.</p>
+<h2>5. Zahlung</h2>
+<p>Sie bezahlen sicher über unseren Zahlungsdienstleister Mollie, mit einer der beim Bezahlen angezeigten Methoden. Wir sehen oder speichern niemals Bank- oder Kartendaten. Wir versenden erst nach erfolgreicher Zahlung.</p>
+<h2>6. Lieferung</h2>
+<p>Wir liefern an die von Ihnen angegebene Adresse, spätestens innerhalb von 30 Tagen, sofern nichts anderes vereinbart ist. Mehr dazu unter <a href="{{ path('legal', {page: 'shipping'}) }}">Versand &amp; Rückgabe</a>. Das Risiko von Verlust oder Beschädigung geht erst auf Sie über, wenn Sie das Paket erhalten haben.</p>
+<h2>7. Widerrufsrecht</h2>
+<p>Sie haben ein Widerrufsrecht von 14 Tagen. Wie es funktioniert, steht unter <a href="{{ path('legal', {page: 'withdrawal'}) }}">Widerrufsrecht</a>.</p>
+<h2>8. Gewährleistung</h2>
+<p>Jede Brille muss das leisten, was Sie vernünftigerweise erwarten dürfen. Ist das nicht der Fall, haben Sie im Rahmen der gesetzlichen Gewährleistung Anspruch auf Reparatur, Ersatz oder Erstattung. Eine zusätzliche Garantie des Modehauses gilt ergänzend.</p>
+<h2>9. Beschwerden</h2>
+<p>Senden Sie Ihre Beschwerde an {{ ui.fact(company.email, 'E-Mail-Adresse') }}, mit Ihrer Bestellnummer und gegebenenfalls Fotos. Wir antworten innerhalb von 14 Tagen. Können wir sie nicht gemeinsam lösen, können Sie sich an das zuständige Gericht wenden.</p>
+<h2>10. Datenschutz und anwendbares Recht</h2>
+<p>Wie wir mit Ihren Daten umgehen, lesen Sie in unserer <a href="{{ path('privacy') }}">Datenschutzerklärung</a>. Für diese Bedingungen gilt niederländisches Recht; die zwingenden Verbraucherschutzvorschriften Ihres eigenen Landes bleiben anwendbar.</p>
+</article>{% endblock %}

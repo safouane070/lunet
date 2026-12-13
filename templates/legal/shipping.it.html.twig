@@ -1,0 +1,16 @@
+{% extends 'base.html.twig' %}
+{% import 'partials/macros.html.twig' as ui %}
+{% block title %}Spedizione e resi — LUNET{% endblock %}
+{% block description %}Come LUNET spedisce la tua montatura e come restituirla.{% endblock %}
+{% block body %}<article class="container prose legal">
+<h1>Spedizione e resi.</h1>
+<p class="legal-meta">Ultimo aggiornamento: 13 dicembre 2026</p>
+<h2>Spedizione</h2>
+<p>Spediamo in tutti i 27 Stati membri dell’UE. Ogni montatura viaggia nella confezione originale della maison, assicurata e tracciata; alla consegna è richiesta una firma. La spedizione è sempre gratuita.</p>
+<h2>Alla consegna</h2>
+<p>Controlla il pacco quando arriva. Se è danneggiato o qualcosa non va, scrivici il prima possibile, preferibilmente entro 48 ore, a {{ ui.fact(company.email, 'Indirizzo e-mail') }}, con foto della scatola e della montatura. I tuoi diritti di legge restano sempre validi.</p>
+<h2>Resi</h2>
+<p>Hai 14 giorni per ripensarci. Comunicacelo via e-mail e rispedisci la montatura entro 14 giorni, completa e integra. Tutti i passaggi e il modulo tipo si trovano in <a href="{{ path('legal', {page: 'withdrawal'}) }}">Diritto di recesso</a>.</p>
+<h2>Domande</h2>
+<p>Scrivi a {{ ui.fact(company.email, 'Indirizzo e-mail') }}{% if company.phone %} oppure chiama il {{ company.phone }}{% endif %}. Rispondiamo entro un giorno lavorativo.</p>
+</article>{% endblock %}

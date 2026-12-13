@@ -1,0 +1,22 @@
+{% extends 'base.html.twig' %}
+{% import 'partials/macros.html.twig' as ui %}
+{% block title %}Fortrydelsesret — LUNET{% endblock %}
+{% block description %}14 dages fortrydelsesret hos LUNET: sådan fortryder du dit køb, med standardformular.{% endblock %}
+{% block body %}<article class="container prose legal">
+<h1>Fortrydelsesret.</h1>
+<p class="legal-meta">Senest opdateret: 13. december 2026</p>
+<h2>14 dages fortrydelsesret</h2>
+<p>Du kan fortryde dit køb inden for 14 dage uden at angive en grund. Fristen løber fra dagen efter, at du eller en person, du har udpeget, har modtaget stellet.</p>
+<h2>Sådan giver du besked</h2>
+<p>Giv os inden for de 14 dage besked om, at du fortryder købet, pr. e-mail til {{ ui.fact(company.email, 'E-mailadresse') }} eller med standardformularen nedenfor. Send derefter stellet retur inden for 14 dage til {{ ui.fact(company.address, 'Returadresse') }}.</p>
+<h2>Stellet i fortrydelsesperioden</h2>
+<p>Du må prøve stellet, som du ville gøre i en butik. Send det ubeskadiget retur med originalt etui, æske, pudseklud og alle papirer fra modehuset. Er stellet brugt mere end nødvendigt for at vurdere det, kan vi modregne værdiforringelsen.</p>
+<h2>Tilbagebetaling</h2>
+<p>Vi tilbagebetaler hele beløbet, inklusive standardleveringsomkostninger, inden for 14 dage efter din meddelelse, med samme betalingsmiddel. Vi kan tilbageholde betalingen, indtil vi har modtaget stellet, eller du har dokumenteret, at du har sendt det retur. Du betaler selv for returforsendelsen; send den forsikret, da stellet er på din risiko, indtil det når frem til os.</p>
+<h2>Undtagelse</h2>
+<p>Hvis et stel tilpasses efter dit ønske, for eksempel med glas med styrke, gælder fortrydelsesretten ikke for dette specialarbejde. Det fortæller vi dig altid, før du bestiller.</p>
+<h2>Standardformular til fortrydelse</h2>
+<div class="legal-form"><p>Til: {{ ui.fact(company.name, 'Firmanavn') }}, {{ ui.fact(company.address, 'Adresse') }}, {{ ui.fact(company.email, 'E-mailadresse') }}</p>
+<p>Jeg meddeler herved, at jeg ønsker at gøre fortrydelsesretten gældende i forbindelse med min aftale om køb af følgende vare:</p>
+<p>Vare og ordrenummer: …………………………<br>Bestilt den / modtaget den: …………………………<br>Navn: …………………………<br>Adresse: …………………………<br>IBAN: …………………………<br>Dato: ………………… Underskrift (kun på papir): …………………</p></div>
+</article>{% endblock %}

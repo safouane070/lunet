@@ -1,0 +1,23 @@
+
+###> symfony/framework-bundle ###
+/.env.local
+/.env.local.php
+/.env.*.local
+/config/secrets/prod/prod.decrypt.private.php
+/public/bundles/
+/var/
+/vendor/
+###< symfony/framework-bundle ###
+
+# Local only: not needed to run the shop
+/node_modules/
+/assets/products/
+/tryon-export/
+**/__pycache__/
+/.claude/settings.local.json
+/public/site.css
+/.impeccable/
+/BRIEF.md
+/PRODUCT.md
+/GATES.md
+/docs/

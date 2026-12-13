@@ -1,0 +1,22 @@
+{% extends 'base.html.twig' %}
+{% import 'partials/macros.html.twig' as ui %}
+{% block title %}Herroepingsrecht — LUNET{% endblock %}
+{% block description %}14 dagen bedenktijd bij LUNET: zo herroep je je aankoop, met het modelformulier.{% endblock %}
+{% block body %}<article class="container prose legal">
+<h1>Herroepingsrecht.</h1>
+<p class="legal-meta">Laatst bijgewerkt: 13 december 2026</p>
+<h2>14 dagen bedenktijd</h2>
+<p>Je mag je aankoop binnen 14 dagen zonder opgave van reden ontbinden. Die termijn begint op de dag nadat jij, of iemand die jij aanwijst, het montuur heeft ontvangen.</p>
+<h2>Zo meld je het</h2>
+<p>Laat ons binnen die 14 dagen weten dat je de aankoop herroept, per e-mail aan {{ ui.fact(company.email, 'E-mailadres') }} of met het modelformulier hieronder. Stuur het montuur daarna binnen 14 dagen terug naar {{ ui.fact(company.address, 'Retouradres') }}.</p>
+<h2>Het montuur tijdens de bedenktijd</h2>
+<p>Je mag het montuur passen zoals je dat in een winkel zou doen. Stuur het onbeschadigd terug, met het originele etui, de doos, het doekje en alle papieren van het modehuis. Is het montuur meer gebruikt dan nodig was om het te beoordelen, dan mogen we de waardevermindering verrekenen.</p>
+<h2>Terugbetaling</h2>
+<p>We betalen het volledige bedrag, inclusief de standaard verzendkosten, binnen 14 dagen na je melding terug, met hetzelfde betaalmiddel. We mogen wachten met terugbetalen tot we het montuur hebben ontvangen of je aantoont dat je het hebt teruggestuurd. De kosten van het terugsturen zijn voor jou; verzend verzekerd, want het montuur blijft tot ontvangst voor jouw risico.</p>
+<h2>Uitzondering</h2>
+<p>Laat je een montuur op jouw verzoek aanpassen, bijvoorbeeld met glazen op sterkte, dan geldt het herroepingsrecht niet voor dat maatwerk. Dat zeggen we je altijd vóór je bestelt.</p>
+<h2>Modelformulier voor herroeping</h2>
+<div class="legal-form"><p>Aan: {{ ui.fact(company.name, 'Bedrijfsnaam') }}, {{ ui.fact(company.address, 'Adres') }}, {{ ui.fact(company.email, 'E-mailadres') }}</p>
+<p>Ik deel u hierbij mee dat ik onze overeenkomst betreffende de verkoop van het volgende product herroep:</p>
+<p>Product en ordernummer: …………………………<br>Besteld op / ontvangen op: …………………………<br>Naam: …………………………<br>Adres: …………………………<br>IBAN: …………………………<br>Datum: ………………… Handtekening (alleen op papier): …………………</p></div>
+</article>{% endblock %}

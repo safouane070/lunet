@@ -1,0 +1,16 @@
+twig:
+    file_name_pattern: '*.twig'
+    globals:
+        tryon: '%env(bool:LUNET_TRYON)%'
+        languages: !php/const App\EventSubscriber\LocaleSubscriber::LANGUAGES
+        company:
+            name: '%env(LUNET_COMPANY)%'
+            address: '%env(LUNET_ADDRESS)%'
+            kvk: '%env(LUNET_KVK)%'
+            vat: '%env(LUNET_VAT)%'
+            email: '%env(LUNET_EMAIL)%'
+            phone: '%env(LUNET_PHONE)%'
+
+when@test:
+    twig:
+        strict_variables: true

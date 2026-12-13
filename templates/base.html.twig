@@ -1,0 +1,94 @@
+{% import 'partials/macros.html.twig' as ui %}
+<!DOCTYPE html>
+<html lang="{{ app.request.locale }}" dir="{{ app.request.locale == 'ar' ? 'rtl' : 'ltr' }}">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script src="/boot.js?v=1"></script>
+  <title>{% block title %}{{ 'LUNET — Find your signature'|trans }}{% endblock %}</title>
+  <meta name="description" content="{% block description %}{{ 'Discover sunglasses from Cartier, Chanel, Dior, Saint Laurent, Prada, Gucci, Fendi and more. Find a frame that feels like you.'|trans }}{% endblock %}">
+  {# One address per page and language for search engines; ?lang= picks the language. Error pages and admin get none. #}
+  {% set route = app.request.attributes.get('_route') %}{% set params = app.request.attributes.get('_route_params', {}) %}
+  {% if route and not (route starts with 'admin') and not (route starts with 'selection') and route not in ['bag', 'checkout', 'order'] %}
+  <link rel="canonical" href="{{ url(route, params|merge({lang: app.request.locale})) }}">
+  {% for code in languages %}<link rel="alternate" hreflang="{{ code }}" href="{{ url(route, params|merge({lang: code})) }}">{% endfor %}
+  <link rel="alternate" hreflang="x-default" href="{{ url(route, params) }}">
+  {% endif %}
+  <meta property="og:site_name" content="LUNET">
+  <meta property="og:type" content="{% block og_type %}website{% endblock %}">
+  <meta property="og:title" content="{{ block('title')|striptags|trim|raw }}">
+  <meta property="og:description" content="{{ block('description')|striptags|trim|raw }}">
+  <meta property="og:image" content="{{ absolute_url(block('og_image') is defined ? block('og_image')|trim : '/media/campaign/summer-1-1080.webp') }}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#F3EFE6">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/bodoni-moda.woff2" as="font" type="font/woff2" crossorigin>
+  {# Bump a file's number after editing it. In prod the Dockerfile joins these five, in this order, into site.css: one request instead of five. #}
+  {% set stylesheets = {styles: 3, atelier: 4, finish: 8, studio: 5, gallery: 93} %}
+  {% if app.environment == 'prod' %}<link rel="stylesheet" href="/site.css?v={{ stylesheets|join('.') }}">
+  {% else %}{% for file, v in stylesheets %}<link rel="stylesheet" href="/{{ file }}.css?v={{ v }}">
+  {% endfor %}{% endif %}
+  <link rel="expect" href="#main" blocking="render">
+  <script src="/app.js?v=19" type="module"></script>
+  {% block head %}{% endblock %}
+  {# Product and collection pages load while the pointer rests on a link, so the click feels instant. #}
+  <script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/selection*"}},{"not":{"href_matches":"/bag*"}},{"not":{"href_matches":"/checkout*"}},{"not":{"href_matches":"/order*"}},{"not":{"selector_matches":"form *"}}]},"eagerness":"moderate"}]}</script>
+</head>
+<body class="{% block bodyClass %}{% endblock %}" data-messages="{{ client_messages()|json_encode|e('html_attr') }}">
+<a class="skip-link" href="#main">{{ 'Skip to content'|trans }}</a>
+<div class="announcement"><p>{{ 'Free insured delivery across the EU'|trans }}<span class="announcement-extra"> · {{ '14 days to change your mind'|trans }}</span></p></div>
+<header class="header">
+  <a class="wordmark notranslate" translate="no" href="{{ path('home') }}" aria-label="{{ 'LUNET homepage'|trans }}">LUNET<span class="wordmark-dot"></span></a>
+  <nav class="desktop-nav" aria-label="{{ 'Main navigation'|trans }}">
+    <div class="nav-shop">
+      <a href="{{ path('collection') }}" {{ app.current_route == 'collection' ? 'aria-current="page"' : '' }}><span class="notranslate" data-copy="sunglasses">{{ 'Sunglasses'|trans }}</span></a>
+      <div class="mega" aria-label="{{ 'Shop frames'|trans }}">
+        <div><h3>{{ 'Shop for'|trans }}</h3><a href="{{ path('collection') }}">{{ 'All sunglasses'|trans }}</a>{% for value,label in {'women':'Women','men':'Men','unisex':'Unisex'} %}<a href="{{ path('collection', {'gender':[value]}) }}">{{ label|trans }}</a>{% endfor %}</div>
+        <div><h3>{{ 'Frame shape'|trans }}</h3>{% for value in ['Rectangle','Round','Oval','Cat-eye','Aviator','Geometric'] %}<a href="{{ path('collection', {'vorm':value}) }}">{{ value|trans }}</a>{% endfor %}</div>
+        <div class="mega-designers"><h3>{{ 'Designer'|trans }}</h3>{% for designer in ['Cartier','Chanel','Dior','Saint Laurent','Prada','Gucci','Fendi','Celine','Miu Miu'] %}<a translate="no" href="{{ path('collection', {'merk':[designer]}) }}">{{ designer }}</a>{% endfor %}</div>
+        <a class="mega-campaign" href="{{ path('collection', {'merk':['Cartier']}) }}" tabindex="-1"><img src="/media/campaign/house-cartier-800.webp" alt="" width="800" height="1000" loading="lazy"><span translate="no">Cartier</span></a>
+      </div>
+    </div>
+    <a href="{{ path('home') }}#designers"><span class="notranslate" data-copy="designers">{{ 'Designers'|trans }}</span></a>
+    <a href="{{ path('about') }}" {{ app.current_route == 'about' ? 'aria-current="page"' : '' }}><span class="notranslate" data-copy="about">{{ 'About LUNET'|trans }}</span></a>
+  </nav>
+  <div class="header-actions">
+    {% include 'partials/language.html.twig' %}
+    <a class="icon-button search-link" href="{{ path('collection') }}#zoeken" aria-label="{{ 'Search eyewear'|trans }}">{{ ui.icon('search') }}</a>
+    <a class="selection-link favourites-link" href="{{ path('selection') }}" aria-label="{{ 'My selection'|trans }}">{{ ui.icon('heart') }}{% set saved = app.session.get('selection', [])|length %}<span class="selection-count" data-selection-count{% if not saved %} hidden{% endif %}>{{ saved }}</span></a>
+    <a class="selection-link" href="{{ path('bag') }}" aria-label="{{ 'Shopping bag'|trans }}">{{ ui.icon('bag') }}<span class="selection-label">{{ 'Bag'|trans }}</span>{% set inBag = app.session.get('bag', [])|length %}<span class="selection-count"{% if not inBag %} hidden{% endif %}>{{ inBag }}</span></a>
+    <button class="icon-button menu-button" data-open-menu aria-label="{{ 'Open menu'|trans }}" aria-controls="mobile-menu" aria-expanded="false">{{ ui.icon('menu') }}</button>
+  </div>
+</header>
+<dialog class="mobile-menu" id="mobile-menu" aria-label="{{ 'Navigation menu'|trans }}">
+  <div class="dialog-top"><span class="wordmark notranslate" translate="no">LUNET</span><button class="icon-button" data-close-dialog aria-label="{{ 'Close menu'|trans }}">{{ ui.icon('close') }}</button></div>
+  <nav aria-label="{{ 'Mobile navigation'|trans }}"><a href="{{ path('collection') }}">{{ 'Sunglasses'|trans }} {{ ui.icon('arrow') }}</a><div class="menu-shapes">{% for value in ['Rectangle','Round','Oval','Cat-eye','Aviator','Geometric'] %}<a href="{{ path('collection', {'vorm':value}) }}">{{ value|trans }}</a>{% endfor %}</div><a href="{{ path('collection') }}">{{ 'Designers'|trans }} {{ ui.icon('arrow') }}</a><div class="menu-shapes" translate="no">{% for brand in ['Cartier','Chanel','Dior','Saint Laurent','Prada','Gucci','Fendi','Celine','Miu Miu'] %}<a href="{{ path('collection', {'merk':[brand]}) }}">{{ brand }}</a>{% endfor %}</div><a href="{{ path('bag') }}">{{ 'Bag'|trans }}{% if inBag %} <span class="menu-count">{{ inBag }}</span>{% endif %} {{ ui.icon('arrow') }}</a><a href="{{ path('selection') }}">{{ 'My selection'|trans }} {{ ui.icon('arrow') }}</a><a href="{{ path('about') }}">{{ 'About LUNET'|trans }} {{ ui.icon('arrow') }}</a></nav>
+</dialog>
+{% for notice in app.flashes('notice') %}<div class="notice container" role="status">{{ notice|trans }}</div>{% endfor %}
+<main id="main">{% block body %}{% endblock %}</main>
+<footer class="site-footer" id="footer">
+  <div class="site-footer-inner">
+    <div class="site-footer-lead">
+      <h2>{{ 'Delivered with care.'|trans }}</h2>
+      <p>{{ 'Free insured delivery across the EU. 14 days to change your mind.'|trans }}</p>
+      <a class="site-footer-cta" href="{{ path('collection') }}">{{ 'All sunglasses'|trans }} {{ ui.icon('arrow') }}</a>
+    </div>
+    <nav class="site-footer-nav" aria-label="{{ 'Explore'|trans }}">
+      <div><h3>{{ 'Explore'|trans }}</h3><a href="{{ path('collection') }}">{{ 'All sunglasses'|trans }}</a>{% for value,label in {'women':'Women','men':'Men','unisex':'Unisex'} %}<a href="{{ path('collection', {'gender':[value]}) }}">{{ label|trans }}</a>{% endfor %}</div>
+      <div class="site-footer-designers"><h3>{{ 'Selected designers'|trans }}</h3>{% for designer in ['Cartier','Chanel','Dior','Saint Laurent','Prada','Gucci','Fendi','Celine','Miu Miu'] %}<a translate="no" href="{{ path('collection', {'merk':[designer]}) }}">{{ designer }}</a>{% endfor %}</div>
+      <div><h3>{{ 'Help & information'|trans }}</h3><a href="{{ path('about') }}">{{ 'About LUNET'|trans }}</a><a href="{{ path('about') }}#questions">{{ 'Frequently asked questions'|trans }}</a><a href="{{ path('legal', {page: 'shipping'}) }}">{{ 'Shipping & returns'|trans }}</a><a href="{{ path('legal', {page: 'care'}) }}">{{ 'Care & warranty'|trans }}</a><a href="{{ path('legal', {page: 'withdrawal'}) }}">{{ 'Right of withdrawal'|trans }}</a><a href="{{ path('legal', {page: 'terms'}) }}">{{ 'Terms and conditions'|trans }}</a><a href="{{ path('privacy') }}">{{ 'Privacy'|trans }}</a>{% if company.email %}<a href="mailto:{{ company.email }}">{{ 'Contact'|trans }}</a>{% endif %}</div>
+    </nav>
+  </div>
+  <div class="site-footer-bar">
+    <a class="site-footer-mark notranslate" translate="no" href="{{ path('home') }}" aria-label="{{ 'LUNET homepage'|trans }}">LUNET</a>
+    <span>{{ 'Secure payment via Mollie'|trans }}</span>
+    <span>© {{ 'now'|date('Y') }} {{ company.name ?: 'LUNET' }}{% if company.kvk %} · KvK {{ company.kvk }}{% endif %}{% if company.vat %} · {{ 'VAT'|trans }} {{ company.vat }}{% endif %}</span>
+    <a href="#main">{{ 'Back to top'|trans }} {{ ui.icon('arrow-up') }}</a>
+  </div>
+</footer>
+<div class="toast" role="status" aria-live="polite" data-toast></div>
+{% if tryon %}{% include 'partials/tryon.html.twig' %}{% endif %}
+</body>
+</html>
+

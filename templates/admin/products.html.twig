@@ -1,0 +1,69 @@
+{% extends 'admin/base.html.twig' %}
+{% set section = 'products' %}
+{% block title %}Producten{% endblock %}
+{% block body %}
+{% set token = csrf_token('admin-bulk') %}
+{% set here = app.request.requestUri %}
+<header class="admin-head"><div><p class="admin-eyebrow">Catalogus</p><h1>Producten</h1></div><p class="admin-count">{{ count }} {{ count == 1 ? 'product' : 'producten' }}</p></header>
+
+<form class="admin-filters" method="get" role="search">
+  <label class="admin-search"><span class="sr-only">Zoeken</span><svg aria-hidden="true" viewBox="0 0 20 20"><circle cx="9" cy="9" r="5.5"/><path d="m13 13 4 4"/></svg><input type="search" name="q" value="{{ filters.q }}" placeholder="Zoek op merk, model, referentie of id"></label>
+  <label><span class="sr-only">Merk</span><select name="brand" data-autosubmit><option value="">Alle merken</option>{% for b in brands|sort %}<option {{ b == filters.brand ? 'selected' }}>{{ b }}</option>{% endfor %}</select></label>
+  <label><span class="sr-only">Status</span><select name="status" data-autosubmit>{% for v, l in {'': 'Elke status', visible: 'Zichtbaar', hidden: 'Verborgen', edited: 'Aangepast', official: 'Officieel (Cartier)'} %}<option value="{{ v }}" {{ v == filters.status ? 'selected' }}>{{ l }}</option>{% endfor %}</select></label>
+  <label><span class="sr-only">Prijs</span><select name="price" data-autosubmit>{% for v, l in {'': 'Elke prijs', set: 'Met prijs', missing: 'Zonder prijs'} %}<option value="{{ v }}" {{ v == filters.price ? 'selected' }}>{{ l }}</option>{% endfor %}</select></label>
+  <button class="admin-button is-quiet" type="submit">Filter</button>
+  {% if filters|filter(v => v)|length %}<a class="admin-link" href="{{ path('admin_products') }}">Wis filters</a>{% endif %}
+</form>
+
+<form id="bulk" method="post" action="{{ path('admin_bulk') }}" data-bulk>
+  <input type="hidden" name="_token" value="{{ token }}">
+  {% for k, v in filters %}<input type="hidden" name="filters[{{ k }}]" value="{{ v }}">{% endfor %}
+</form>
+{# One tiny form per row so a price can be typed in the table and saved with Enter. #}
+{% for p in products %}<form id="price-{{ p.id }}" method="post" action="{{ path('admin_bulk') }}" hidden><input type="hidden" name="_token" value="{{ token }}"><input type="hidden" name="action" value="price"><input type="hidden" name="ids[]" value="{{ p.id }}">{% for k, v in filters %}<input type="hidden" name="filters[{{ k }}]" value="{{ v }}">{% endfor %}</form>{% endfor %}
+
+<div class="admin-card is-flush">
+  <table class="admin-table is-products">
+    <thead><tr>
+      <th scope="col" class="check"><input type="checkbox" form="bulk" data-check-all aria-label="Selecteer alle producten op deze pagina"></th>
+      <th scope="col">Product</th><th scope="col">Referentie</th><th scope="col">Vorm · materiaal</th><th scope="col" class="num">Prijs (€)</th><th scope="col">Status</th><th scope="col"><span class="sr-only">Bewerken</span></th>
+    </tr></thead>
+    <tbody>
+    {% for p in products %}
+      <tr class="{{ p.hidden|default(false) ? 'is-hidden' }}">
+        <td class="check"><input type="checkbox" form="bulk" name="ids[]" value="{{ p.id }}" data-row-check aria-label="Selecteer {{ p.brand }} {{ p.name }}"></td>
+        <td><a class="admin-product-cell" href="{{ path('admin_product', {id: p.id, back: here}) }}">
+          <span class="admin-thumb">{% if p.images %}<img src="{{ p.images[0].small }}" alt="" loading="lazy" width="56" height="56">{% endif %}</span>
+          <span><strong>{{ p.brand }}</strong><span>{{ p.name }}{% if p.model and p.model != p.name %} · {{ p.model }}{% endif %}</span></span></a></td>
+        <td class="mono">{{ p.reference }}</td>
+        <td>{{ p.shape ?: '–' }}{% if p.material|default(null) %} · {{ p.material }}{% endif %}</td>
+        <td class="num"><input class="admin-price-input" form="price-{{ p.id }}" name="price" inputmode="numeric" value="{{ p.price|default(null) is not null ? p.price : '' }}" placeholder="op aanvraag" aria-label="Prijs van {{ p.brand }} {{ p.name }} in euro"></td>
+        <td class="badges">{% if p.hidden|default(false) %}<span class="admin-badge is-muted">Verborgen</span>{% else %}<span class="admin-badge is-good">Zichtbaar</span>{% endif %}{% if p.official|default(false) %}<span class="admin-badge">Officieel</span>{% endif %}{% if p.edited|default(false) %}<span class="admin-badge is-accent">Aangepast</span>{% endif %}</td>
+        <td class="end"><a class="admin-icon-link" href="{{ path('admin_product', {id: p.id, back: here}) }}" aria-label="Bewerk {{ p.brand }} {{ p.name }}"><svg aria-hidden="true" viewBox="0 0 20 20"><path d="m4 13.5 9-9 2.5 2.5-9 9H4z"/></svg></a></td>
+      </tr>
+    {% else %}
+      <tr><td colspan="7" class="admin-empty">Geen producten gevonden met deze filters.</td></tr>
+    {% endfor %}
+    </tbody>
+  </table>
+</div>
+
+{% if pages > 1 %}
+<nav class="admin-pager" aria-label="Pagina's">
+  {% set query = app.request.query.all|merge({page: null}) %}
+  {% if page > 1 %}<a href="{{ path('admin_products', query|merge({page: page - 1})) }}">Vorige</a>{% endif %}
+  <span>Pagina {{ page }} van {{ pages }}</span>
+  {% if page < pages %}<a href="{{ path('admin_products', query|merge({page: page + 1})) }}">Volgende</a>{% endif %}
+</nav>
+{% endif %}
+
+<div class="admin-bulkbar" data-bulkbar hidden>
+  <p><strong data-selected-count>0</strong> geselecteerd{% if count > products|length %} · <label><input type="checkbox" form="bulk" name="scope" value="all" data-scope-all> alle {{ count }} met dit filter</label>{% endif %}</p>
+  <div class="admin-bulk-actions">
+    <label class="admin-inline-field"><span>Prijs €</span><input form="bulk" name="price" inputmode="numeric" placeholder="leeg = op aanvraag"></label>
+    <button class="admin-button" form="bulk" name="action" value="price">Prijs zetten</button>
+    <button class="admin-button is-quiet" form="bulk" name="action" value="show">Tonen</button>
+    <button class="admin-button is-quiet" form="bulk" name="action" value="hide">Verbergen</button>
+  </div>
+</div>
+{% endblock %}

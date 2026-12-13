@@ -1,0 +1,83 @@
+{% extends 'admin/base.html.twig' %}
+{% set section = 'products' %}
+{% block title %}{{ product.brand }} {{ product.name }}{% endblock %}
+{% block body %}
+{% set token = csrf_token('admin-product-' ~ product.id) %}
+{% set ways = product.colourways|default([]) %}
+<form method="post" class="admin-editor" data-editor data-dirty-guard>
+  <input type="hidden" name="_token" value="{{ token }}">
+  <header class="admin-editbar">
+    <a class="admin-back" href="{{ back }}"><svg aria-hidden="true" viewBox="0 0 20 20"><path d="M12 4 6 10l6 6"/></svg>Producten</a>
+    <div class="admin-editbar-title"><span class="admin-thumb is-small">{% if product.images %}<img src="{{ product.images[0].small }}" alt="" width="40" height="40">{% endif %}</span><div><h1>{{ product.brand }} <span>{{ product.name }}</span></h1><p class="mono">{{ product.reference }} · {{ product.id }}</p></div></div>
+    <p class="admin-dirty" data-dirty-note hidden>Niet-opgeslagen wijzigingen</p>
+    {% if not product.hidden|default(false) %}<a class="admin-button is-quiet" href="{{ path('product', {id: product.id}) }}" target="_blank" rel="noopener">Bekijk in winkel</a>{% endif %}
+    <button class="admin-button" type="submit">Opslaan</button>
+  </header>
+
+  <div class="admin-editor-grid">
+    <div class="admin-editor-main">
+      <section class="admin-card">
+        <header class="admin-card-head"><h2>Product</h2></header>
+        <div class="admin-fields">
+          <label class="admin-field"><span>Merk</span><input name="brand" value="{{ product.brand }}" required maxlength="60" list="brand-list"></label>
+          <datalist id="brand-list">{% for b in brands|sort %}<option value="{{ b }}">{% endfor %}</datalist>
+          <label class="admin-field"><span>Naam</span><input name="name" value="{{ product.name }}" required maxlength="80"></label>
+          <label class="admin-field"><span>Model / referentie</span><input name="model" value="{{ product.model|default('') }}" maxlength="30" placeholder="bijv. CT0163S"></label>
+        </div>
+      </section>
+
+      <section class="admin-card">
+        <header class="admin-card-head"><h2>Prijs en zichtbaarheid</h2></header>
+        <div class="admin-fields is-two">
+          <label class="admin-field"><span>Prijs</span><span class="admin-affix"><b aria-hidden="true">€</b><input name="price" inputmode="numeric" value="{{ product.price|default(null) is not null ? product.price : '' }}" placeholder="Op aanvraag" aria-describedby="price-help"></span><small id="price-help">Hele euro's. Leeg laten = "Price on request" in de winkel.</small></label>
+          <div class="admin-field"><span>Winkel</span><label class="admin-switch"><input type="checkbox" name="visible" value="1" {{ product.hidden|default(false) ? '' : 'checked' }}><i aria-hidden="true"></i><span>Zichtbaar in de winkel</span></label><small>Verborgen producten verdwijnen uit collectie, zoeken en homepage.</small></div>
+        </div>
+      </section>
+
+      <section class="admin-card">
+        <header class="admin-card-head"><h2>Eigenschappen</h2><p>Deze waarden sturen de filters in de collectie.</p></header>
+        <div class="admin-fields is-two">
+          <label class="admin-field"><span>Vorm</span><select name="shape"><option value="">Onbekend</option>{% for v in shapes %}<option {{ v == product.shape ? 'selected' }}>{{ v }}</option>{% endfor %}</select></label>
+          <label class="admin-field"><span>Materiaal</span><select name="material"><option value="">Onbekend</option>{% for v in materials %}<option value="{{ v }}" {{ v == product.material|default('') ? 'selected' }}>{{ v|capitalize }}</option>{% endfor %}</select></label>
+          <label class="admin-field"><span>Montuurkleur</span><select name="colour"><option value="">Onbekend</option>{% for v in colours %}<option value="{{ v }}" {{ v == product.colour|default('') ? 'selected' }}>{{ v|capitalize }}</option>{% endfor %}</select></label>
+          <label class="admin-field"><span>Voor</span><select name="audience"><option value="">Niet opgegeven</option>{% for v, l in {men: 'Heren', women: 'Dames', unisex: 'Unisex'} %}<option value="{{ v }}" {{ v == product.audience|default('') ? 'selected' }}>{{ l }}</option>{% endfor %}</select></label>
+        </div>
+      </section>
+
+      <section class="admin-card">
+        <header class="admin-card-head"><h2>Kleurversies</h2><p>Bij twee of meer versies krijgt de productpagina een kleurkeuze. Koppel hiernaast de foto's aan een versie.</p></header>
+        <ol class="admin-ways" data-ways>
+          {% for way in ways %}{% include 'admin/_way.html.twig' with {i: loop.index0, way: way} %}{% endfor %}
+        </ol>
+        <template data-way-template>{% include 'admin/_way.html.twig' with {i: '__i__', way: {}} %}</template>
+        <button type="button" class="admin-button is-quiet" data-add-way><svg aria-hidden="true" viewBox="0 0 20 20"><path d="M10 4v12M4 10h12"/></svg>Kleurversie toevoegen</button>
+      </section>
+    </div>
+
+    <section class="admin-card admin-photos-card">
+      <header class="admin-card-head"><h2>Foto's</h2><p>Sleep om de volgorde te wijzigen; de eerste foto is de hoofdfoto.</p></header>
+      <ol class="admin-photos" data-photos>
+        {% for photo in photos %}
+        <li class="admin-photo{{ photo.hidden|default(false) ? ' is-off' }}" draggable="true" data-photo>
+          <input type="hidden" name="photos[{{ loop.index0 }}][small]" value="{{ photo.small }}" data-name="small">
+          <div class="admin-photo-img"><img src="{{ photo.small }}" alt="Foto {{ loop.index }}" loading="lazy" width="200" height="200"><span class="admin-photo-n" data-photo-n>{{ loop.index }}</span><span class="admin-photo-cover">Hoofdfoto</span></div>
+          <div class="admin-photo-tools">
+            <label class="admin-mini-check"><input type="checkbox" name="photos[{{ loop.index0 }}][hidden]" value="1" data-name="hidden" data-photo-hide {{ photo.hidden|default(false) ? 'checked' }}> Verberg</label>
+            <label class="admin-mini-select"><span class="sr-only">Kleurversie</span><select name="photos[{{ loop.index0 }}][colourway]" data-name="colourway" data-way-select data-value="{{ photo.colourway ?? '' }}"><option value="">Alle versies</option>{% for way in ways %}<option value="{{ loop.index0 }}" {{ photo.colourway is not null and photo.colourway == loop.index0 ? 'selected' }}>{{ loop.index }} · {{ way.frame }}/{{ way.lens }}</option>{% endfor %}</select></label>
+            <span class="admin-photo-move"><button type="button" data-move="-1" aria-label="Foto naar voren">←</button><button type="button" data-move="1" aria-label="Foto naar achteren">→</button></span>
+          </div>
+        </li>
+        {% endfor %}
+      </ol>
+    </section>
+  </div>
+</form>
+
+{% if edited %}
+<form method="post" action="{{ path('admin_product_reset', {id: product.id}) }}" class="admin-danger" data-confirm="Alle wijzigingen aan dit product terugzetten naar de brongegevens?">
+  <input type="hidden" name="_token" value="{{ token }}">
+  <div><h2>Terug naar de bron</h2><p>Verwijdert al je wijzigingen aan dit product (prijs, teksten, foto's, kleurversies).</p></div>
+  <button class="admin-button is-danger" type="submit">Wijzigingen terugzetten</button>
+</form>
+{% endif %}
+{% endblock %}

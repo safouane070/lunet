@@ -1,0 +1,73 @@
+{% import 'partials/macros.html.twig' as ui %}
+<dialog class="studio" id="virtual-tryon" aria-labelledby="studio-title"
+  data-loading="{{ 'Preparing the fitting room…'|trans }}"
+  data-camera-starting="{{ 'Starting your camera…'|trans }}"
+  data-no-face="{{ 'Look straight into the camera so we can place the frame.'|trans }}"
+  data-no-face-photo="{{ 'We could not find a face in this photo. Try a well-lit, front-facing photo.'|trans }}"
+  data-camera-denied="{{ 'Camera access was blocked. Allow it in your browser settings, or upload a photo instead.'|trans }}"
+  data-no-camera="{{ 'No camera is available. Upload a photo instead.'|trans }}"
+  data-error="{{ 'The fitting room could not start. Please try again.'|trans }}"
+  data-adjusting="{{ 'Drag the frame to move it. Tap “Adjust position” again to finish.'|trans }}"
+  data-frame-note="{{ 'Shown on %frame%, the closest studio-scanned frame to this product. Shape and colour are a close match; details can differ.'|trans }}"
+  data-saved="{{ 'Photo saved.'|trans }}"
+  data-selection="{{ app.session.get('selection', [])|json_encode|e('html_attr') }}"
+  data-save-label="{{ 'Save to my selection'|trans }}" data-saved-label="{{ 'Saved to your selection'|trans }}"
+  data-labels="{{ {'black':'Black','tortoise':'Tortoise','gold':'Gold','silver':'Silver','gunmetal':'Gunmetal','crystal':'Crystal','brown':'Brown','blue':'Blue','red':'Red','pink':'Pink','purple':'Purple','grey':'Grey','white':'White','green':'Green','orange':'Orange','yellow':'Yellow','lens-grey':'Grey lenses','lens-brown':'Brown lenses','lens-green':'Green lenses','lens-blue':'Blue lenses','lens-pink':'Pink lenses','lens-purple':'Purple lenses','lens-yellow':'Yellow lenses','lens-orange':'Orange lenses','lens-clear':'Clear lenses','lens-red':'Red lenses','gradient':'Gradient','mirror':'Mirror'}|map(v => v|trans)|json_encode|e('html_attr') }}">
+  <div class="studio-shell">
+    <header class="studio-top">
+      <div class="studio-brand"><span class="wordmark" translate="no">LUNET<span class="wordmark-dot"></span></span><span>{{ 'Virtual try-on'|trans }}</span></div>
+      <button type="button" class="studio-close" data-studio-close aria-label="{{ 'Close virtual try-on'|trans }}">{{ ui.icon('close') }}</button>
+    </header>
+
+    <div class="studio-stage" data-stage>
+      <div class="studio-mirror" id="JeelizVTOWidget" data-mirror hidden><canvas id="JeelizVTOWidgetCanvas" aria-label="{{ 'Live preview of the frame on your face'|trans }}"></canvas></div>
+      <div class="studio-start" data-start-panel>
+        <div class="studio-start-frame"><img data-start-image alt="" width="320" height="320" hidden></div>
+        <h2 id="studio-title" data-start-name>{{ 'Virtual try-on'|trans }}</h2>
+        <p class="studio-product-line" data-start-brand></p>
+        <p class="studio-start-copy">{{ 'Your frame. Your perspective.'|trans }}</p>
+        <div class="studio-start-actions">
+          <button type="button" class="button button-dark" data-use-camera>{{ ui.icon('camera') }}<span>{{ 'Use my camera'|trans }}</span></button>
+          <label class="button button-outline studio-upload">{{ ui.icon('spark') }}<span>{{ 'Upload a photo'|trans }}</span><input type="file" accept="image/*" data-upload class="sr-only"></label>
+        </div>
+        <a class="studio-photo-link" data-current-link href="#">{{ 'View this frame'|trans }} {{ ui.icon('arrow') }}</a>
+        <p class="studio-privacy">{{ ui.icon('shield') }}<span>{{ 'Your camera image and photos stay on your device; only the 3D frame is downloaded.'|trans }}</span></p>
+      </div>
+      <div class="studio-loader" data-loader hidden><span></span></div>
+      <p class="studio-status" role="status" aria-live="polite" data-status></p>
+      <div class="studio-stage-bar" data-stage-bar hidden>
+        <button type="button" class="studio-chip" data-source>{{ ui.icon('camera') }}<span data-source-label data-camera-label="{{ 'Use camera'|trans }}" data-photo-label="{{ 'New photo'|trans }}">{{ 'New photo'|trans }}</span></button>
+        <button type="button" class="studio-shutter" data-snapshot aria-label="{{ 'Take a picture'|trans }}"><span></span></button>
+        <button type="button" class="studio-chip" data-adjust aria-pressed="false">{{ ui.icon('glasses') }}<span>{{ 'Adjust position'|trans }}</span></button>
+      </div>
+    </div>
+
+    <aside class="studio-panel">
+      <div class="studio-current">
+        <div><h3 data-current-name></h3><p class="studio-product-line"><span data-current-brand></span> · <span data-current-ref></span></p></div>
+        <a class="round-link" data-current-link href="#" aria-label="{{ 'View this frame'|trans }}">{{ ui.icon('arrow-up') }}</a>
+      </div>
+      <p class="studio-help studio-model-note" data-frame-note></p>
+      <section class="studio-group" aria-labelledby="studio-frames-title">
+        <div class="studio-group-head"><h4 id="studio-frames-title">{{ 'Frames'|trans }}</h4><span data-frame-count></span></div>
+        <div class="studio-frames" data-frames></div>
+      </section>
+      <section class="studio-group" aria-labelledby="studio-colour-title">
+        <div class="studio-group-head"><h4 id="studio-colour-title">{{ 'Frame colour'|trans }}</h4><span data-variant-label></span></div>
+        <div class="studio-swatches" data-variants role="radiogroup" aria-labelledby="studio-colour-title"></div>
+      </section>
+      <div class="studio-group studio-fit">
+        <label class="studio-group-head" for="studio-fit-scale"><span>{{ 'Preview size'|trans }}</span><output data-fit-output>100%</output></label>
+        <input id="studio-fit-scale" data-fit-scale type="range" min="85" max="115" step="1" value="100">
+      </div>
+      <div class="studio-actions">
+        <form action="{{ path('selection_toggle') }}" method="post" data-save-form>
+          <input type="hidden" name="_token" value="{{ csrf_token('selection') }}"><input type="hidden" name="id" value="" data-save-id><input type="hidden" name="return" value="/selection">
+          <button type="submit" class="button button-dark button-full" aria-pressed="false">{{ ui.icon('heart') }}<span data-save-label>{{ 'Save to my selection'|trans }}</span></button>
+        </form>
+        <a class="button button-outline button-full" data-current-link href="#">{{ 'View this frame'|trans }} {{ ui.icon('arrow') }}</a>
+      </div>
+      <p class="studio-note">{{ '3D frames by Jeeliz GlassesDB. Preview only; physical fit may differ.'|trans }}</p>
+    </aside>
+  </div>
+</dialog>

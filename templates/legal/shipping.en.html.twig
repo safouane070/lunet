@@ -1,0 +1,16 @@
+{% extends 'base.html.twig' %}
+{% import 'partials/macros.html.twig' as ui %}
+{% block title %}Shipping &amp; returns — LUNET{% endblock %}
+{% block description %}How LUNET ships your frame and how to return it.{% endblock %}
+{% block body %}<article class="container prose legal">
+<h1>Shipping &amp; returns.</h1>
+<p class="legal-meta">Last updated: 13 December 2026</p>
+<h2>Shipping</h2>
+<p>We ship to all 27 EU member states. Every frame travels in the fashion house's original packaging, insured and tracked; a signature is needed on delivery. Shipping is always free.</p>
+<h2>On delivery</h2>
+<p>Check the parcel when it arrives. If it is damaged or something is wrong, email us as soon as possible, ideally within 48 hours, at {{ ui.fact(company.email, 'Email address') }}, with photos of the box and the frame. Your statutory rights always apply as well.</p>
+<h2>Returns</h2>
+<p>You have a 14-day cooling-off period. Tell us by email and send the frame back within 14 days, complete and undamaged. Every step and the model form are under <a href="{{ path('legal', {page: 'withdrawal'}) }}">Right of withdrawal</a>.</p>
+<h2>Questions</h2>
+<p>Email {{ ui.fact(company.email, 'Email address') }}{% if company.phone %} or call {{ company.phone }}{% endif %}. We reply within one working day.</p>
+</article>{% endblock %}

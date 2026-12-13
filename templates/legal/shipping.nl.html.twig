@@ -1,0 +1,16 @@
+{% extends 'base.html.twig' %}
+{% import 'partials/macros.html.twig' as ui %}
+{% block title %}Verzending &amp; retour — LUNET{% endblock %}
+{% block description %}Hoe LUNET je montuur verzendt en hoe je retourneert.{% endblock %}
+{% block body %}<article class="container prose legal">
+<h1>Verzending &amp; retour.</h1>
+<p class="legal-meta">Laatst bijgewerkt: 13 december 2026</p>
+<h2>Verzending</h2>
+<p>We verzenden naar alle 27 EU-lidstaten. Elk montuur wordt verzonden in de originele verpakking van het modehuis, verzekerd en met track &amp; trace; bij aflevering is een handtekening nodig. Verzenden is altijd gratis.</p>
+<h2>Bij ontvangst</h2>
+<p>Controleer het pakket bij aflevering. Is het beschadigd of klopt er iets niet, mail ons dan zo snel mogelijk, liefst binnen 48 uur, aan {{ ui.fact(company.email, 'E-mailadres') }}, met foto's van de doos en het montuur. Je wettelijke rechten blijven daarnaast altijd gelden.</p>
+<h2>Retourneren</h2>
+<p>Je hebt 14 dagen bedenktijd. Meld je retour per e-mail en stuur het montuur binnen 14 dagen terug, compleet en onbeschadigd. Alle stappen en het modelformulier staan bij <a href="{{ path('legal', {page: 'withdrawal'}) }}">Herroepingsrecht</a>.</p>
+<h2>Vragen</h2>
+<p>Mail {{ ui.fact(company.email, 'E-mailadres') }}{% if company.phone %} of bel {{ company.phone }}{% endif %}. We antwoorden op werkdagen binnen één dag.</p>
+</article>{% endblock %}

@@ -1,0 +1,28 @@
+{% extends 'base.html.twig' %}
+{% import 'partials/macros.html.twig' as ui %}
+{% block title %}Conditions générales — LUNET{% endblock %}
+{% block description %}Les conditions générales de LUNET pour les commandes de lunettes de créateurs.{% endblock %}
+{% block body %}<article class="container prose legal">
+<h1>Conditions générales.</h1>
+<p class="legal-meta">Dernière mise à jour : 13 décembre 2026</p>
+<h2>1. Qui sommes-nous</h2>
+<p>{{ ui.fact(company.name, 'Nom de la société') }}, {{ ui.fact(company.address, 'Adresse') }}<br>Chambre de commerce (KvK) {{ ui.fact(company.kvk, 'Numéro KvK') }} · TVA {{ ui.fact(company.vat, 'Numéro de TVA') }}<br>{{ ui.fact(company.email, 'Adresse e-mail') }}{% if company.phone %} · {{ company.phone }}{% endif %}</p>
+<h2>2. Champ d’application</h2>
+<p>Ces conditions s’appliquent à toute offre sur ce site et à tout contrat à distance entre LUNET et vous en tant que consommateur. Elles ne limitent jamais les droits que la loi vous accorde en tant que consommateur.</p>
+<h2>3. Offre et prix</h2>
+<p>Tous les prix sont en euros, TVA comprise. La livraison dans l’UE est offerte. Les photos des produits sont les images officielles de la maison de mode ; les couleurs peuvent légèrement varier selon votre écran. Une erreur manifeste de prix ou de description ne nous engage pas.</p>
+<h2>4. Votre commande</h2>
+<p>Le contrat est conclu dès que vous finalisez votre commande et que le paiement aboutit. Vous recevez immédiatement une confirmation par e-mail. Si une monture s’avère indisponible, nous vous prévenons au plus vite et remboursons l’intégralité du montant sous 14 jours.</p>
+<h2>5. Paiement</h2>
+<p>Vous payez en toute sécurité via notre prestataire de paiement Mollie, avec l’un des moyens proposés lors du paiement. Nous ne voyons ni ne conservons jamais vos données bancaires ou de carte. Nous n’expédions qu’après un paiement réussi.</p>
+<h2>6. Livraison</h2>
+<p>Nous livrons à l’adresse que vous indiquez, au plus tard dans les 30 jours sauf accord contraire. Plus d’informations sous <a href="{{ path('legal', {page: 'shipping'}) }}">Livraison &amp; retours</a>. Le risque de perte ou de dommage ne vous est transféré qu’à la réception du colis.</p>
+<h2>7. Délai de rétractation</h2>
+<p>Vous disposez d’un délai de rétractation de 14 jours. Son fonctionnement est expliqué sous <a href="{{ path('legal', {page: 'withdrawal'}) }}">Droit de rétractation</a>.</p>
+<h2>8. Garantie</h2>
+<p>Chaque monture doit répondre à ce que vous pouvez raisonnablement en attendre. Si ce n’est pas le cas, vous avez droit à la réparation, au remplacement ou au remboursement au titre de la garantie légale de conformité. Toute garantie supplémentaire de la maison de mode s’y ajoute.</p>
+<h2>9. Réclamations</h2>
+<p>Envoyez votre réclamation à {{ ui.fact(company.email, 'Adresse e-mail') }}, avec votre numéro de commande et, si utile, des photos. Nous répondons sous 14 jours. Si nous ne trouvons pas de solution ensemble, vous pouvez saisir le tribunal compétent.</p>
+<h2>10. Données personnelles et droit applicable</h2>
+<p>La manière dont nous traitons vos données est expliquée dans notre <a href="{{ path('privacy') }}">politique de confidentialité</a>. Ces conditions sont régies par le droit néerlandais ; les règles impératives qui vous protègent dans votre propre pays continuent de s’appliquer.</p>
+</article>{% endblock %}

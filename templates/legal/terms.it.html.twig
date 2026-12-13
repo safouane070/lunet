@@ -1,0 +1,28 @@
+{% extends 'base.html.twig' %}
+{% import 'partials/macros.html.twig' as ui %}
+{% block title %}Condizioni generali di vendita — LUNET{% endblock %}
+{% block description %}Le condizioni generali di LUNET per gli ordini di occhiali firmati.{% endblock %}
+{% block body %}<article class="container prose legal">
+<h1>Condizioni generali di vendita.</h1>
+<p class="legal-meta">Ultimo aggiornamento: 13 dicembre 2026</p>
+<h2>1. Chi siamo</h2>
+<p>{{ ui.fact(company.name, 'Ragione sociale') }}, {{ ui.fact(company.address, 'Indirizzo') }}<br>Camera di commercio (KvK) {{ ui.fact(company.kvk, 'Numero KvK') }} · P. IVA {{ ui.fact(company.vat, 'Partita IVA') }}<br>{{ ui.fact(company.email, 'Indirizzo e-mail') }}{% if company.phone %} · {{ company.phone }}{% endif %}</p>
+<h2>2. Ambito di applicazione</h2>
+<p>Queste condizioni si applicano a ogni offerta su questo sito e a ogni contratto a distanza tra LUNET e te in qualità di consumatore. Non limitano mai i diritti che la legge ti riconosce come consumatore.</p>
+<h2>3. Offerta e prezzi</h2>
+<p>Tutti i prezzi sono in euro e IVA inclusa. La spedizione nell’UE è gratuita. Le foto dei prodotti sono le immagini ufficiali della maison; i colori sul tuo schermo possono variare leggermente. Un errore evidente nel prezzo o nella descrizione non ci vincola.</p>
+<h2>4. Il tuo ordine</h2>
+<p>Il contratto si conclude quando completi l’ordine e il pagamento va a buon fine. Ricevi subito una conferma via e-mail. Se una montatura risulta non disponibile, te lo comunichiamo il prima possibile e rimborsiamo l’intero importo entro 14 giorni.</p>
+<h2>5. Pagamento</h2>
+<p>Paghi in sicurezza tramite il nostro partner di pagamento Mollie, con uno dei metodi mostrati al pagamento. Non vediamo né conserviamo mai i dati bancari o della carta. Spediamo solo dopo un pagamento andato a buon fine.</p>
+<h2>6. Consegna</h2>
+<p>Consegniamo all’indirizzo che indichi, al più tardi entro 30 giorni salvo diverso accordo. Maggiori informazioni in <a href="{{ path('legal', {page: 'shipping'}) }}">Spedizione e resi</a>. Il rischio di perdita o danneggiamento passa a te solo al ricevimento del pacco.</p>
+<h2>7. Periodo di recesso</h2>
+<p>Hai 14 giorni per recedere. Come funziona è spiegato in <a href="{{ path('legal', {page: 'withdrawal'}) }}">Diritto di recesso</a>.</p>
+<h2>8. Garanzia</h2>
+<p>Ogni montatura deve corrispondere a quanto puoi ragionevolmente aspettarti. In caso contrario hai diritto a riparazione, sostituzione o rimborso in base alla garanzia legale di conformità. Un’eventuale garanzia aggiuntiva della maison si aggiunge a questa.</p>
+<h2>9. Reclami</h2>
+<p>Invia il tuo reclamo a {{ ui.fact(company.email, 'Indirizzo e-mail') }}, con il numero d’ordine e, se utile, delle foto. Rispondiamo entro 14 giorni. Se non riusciamo a risolverlo insieme, puoi rivolgerti al giudice competente.</p>
+<h2>10. Privacy e legge applicabile</h2>
+<p>Come trattiamo i tuoi dati è spiegato nella nostra <a href="{{ path('privacy') }}">informativa sulla privacy</a>. Queste condizioni sono regolate dalla legge olandese; restano applicabili le norme imperative che ti tutelano nel tuo paese.</p>
+</article>{% endblock %}

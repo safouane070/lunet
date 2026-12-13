@@ -1,0 +1,356 @@
+/* LUNET gallery layer: Gentle Monster gallery wall + Ace & Tate packshot grid + Mr Porter magazine type.
+   Loaded last; overrides the earlier lookbook styles. Direction: .impeccable/surfaces/templates-home-html-twig.md */
+@font-face{font-family:'Bodoni Moda';src:url('/fonts/bodoni-moda.woff2') format('woff2');font-weight:400 900;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Bodoni Moda';src:url('/fonts/bodoni-moda-ext.woff2') format('woff2');font-weight:400 900;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+20A0-20AB,U+20AD-20C0,U+2C60-2C7F,U+A720-A7FF}
+:root{--ink:#171715;--oat:#f3efe6;--paper:#fcfbf8;--stone:#e9e3d7;--muted:#6b645a;--line:#e2dccf;--serif:'Bodoni Moda',Georgia,serif;--ease-out:cubic-bezier(.16,1,.3,1);--label:500 11px/1.4 Geist,sans-serif}
+body{background:var(--paper);color:var(--ink)}
+::selection{background:var(--ink);color:var(--oat)}
+h1,h2{font-family:var(--serif);font-weight:400;letter-spacing:-.015em;line-height:1}
+h1 em,h2 em{font-style:normal;color:#8a7d69}
+:focus-visible{outline-color:var(--ink)}
+
+/* Labels: the one small type voice, wide-tracked capitals */
+.label-link,.designer-row a,.card-actions,.breadcrumb,.desktop-nav,.gallery-counter{font:var(--label);letter-spacing:.16em;text-transform:uppercase}
+.label-link{display:inline-flex;align-items:center;min-height:44px;background:linear-gradient(currentColor,currentColor) 0 calc(100% - 10px)/100% 1px no-repeat;transition:background-size .35s var(--ease-out)}
+.label-link:hover{background-size:0 1px;background-position:100% calc(100% - 10px)}
+
+/* Header: centred wordmark, transparent over the home campaign until scrolled */
+.announcement{background:var(--ink);font:var(--label);letter-spacing:.14em;text-transform:uppercase;min-height:32px}
+.header{grid-template-columns:1fr auto 1fr;grid-template-areas:"nav mark actions";background:var(--paper);transition:background-color .2s ease,color .2s ease,box-shadow .2s ease}
+.header .desktop-nav{grid-area:nav;justify-content:flex-start;gap:34px}
+.header .wordmark{grid-area:mark;font-family:var(--serif);font-weight:500;font-size:28px;letter-spacing:.32em;margin-right:-.32em}
+.header .wordmark-dot{display:none}
+.header-actions{grid-area:actions}
+.desktop-nav a{position:relative}
+.desktop-nav a::after{content:"";position:absolute;left:0;right:0;bottom:8px;height:1px;background:currentColor;transform:scaleX(0);transform-origin:right;transition:transform .35s var(--ease-out)}
+.desktop-nav a:hover::after,.desktop-nav a[aria-current]::after{transform:scaleX(1);transform-origin:left}
+.desktop-nav a[aria-current]{text-decoration:none}
+.header .desktop-nav{align-items:center}
+.nav-shop{position:static;display:flex}
+.mega{position:absolute;left:0;right:0;top:100%;display:grid;grid-template-columns:1fr 1fr 1.6fr 1.3fr;gap:40px;padding:36px var(--gutter) 44px;background:var(--paper);color:var(--ink);border-top:1px solid var(--line);box-shadow:0 24px 40px -28px #17171540;opacity:0;visibility:hidden;transform:translateY(-4px);transition:opacity .15s ease,transform .15s ease,visibility 0s .15s;text-transform:none;letter-spacing:0;font:400 14px/1.5 Geist,sans-serif}
+.nav-shop:hover .mega,.nav-shop:focus-within .mega{opacity:1;visibility:visible;transform:none;transition:opacity .2s var(--ease-out) .06s,transform .2s var(--ease-out) .06s}
+.mega h3{font:var(--label);letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:14px}
+.mega a{display:block;padding-block:6px;width:max-content}
+.mega a::after{display:none}
+.mega a:hover{text-decoration:underline;text-underline-offset:4px}
+.mega-designers{columns:2;column-gap:24px}
+.mega-designers h3{column-span:all}
+.mega-campaign{position:relative;align-self:stretch;overflow:hidden;width:auto!important;min-height:220px}
+.mega-campaign{background:var(--oat)}
+.mega-campaign img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;transform:scale(1.1);transition:transform .6s var(--ease-out)}
+.mega-campaign:hover img{transform:scale(1.16)}
+.mega-campaign span{position:absolute;z-index:1;left:16px;bottom:14px;color:var(--ink);font-family:var(--serif);font-size:20px}
+.menu-shapes{display:flex;flex-wrap:wrap;gap:8px;padding:16px 0 22px;border-bottom:1px solid var(--line)}
+.mobile-menu nav .menu-shapes a{font-size:14px;padding:10px 16px;border:1px solid var(--line);border-radius:40px;justify-content:center}
+@media(max-width:1100px){.mega{display:none}}
+
+/* Campaign: full-bleed diptych, one opening sequence */
+
+/* Designer row */
+.designer-row{border-bottom:1px solid var(--line)}
+.designer-row a{display:inline-flex;align-items:center}
+
+
+/* Product wall: packshots on one oat field, museum-label captions */
+.wall-section{padding:clamp(56px,8vw,112px) 0}
+.wall-heading{display:grid;grid-template-columns:1fr auto;align-items:end;gap:10px 40px;margin-bottom:36px}
+.wall-heading h2{font-size:clamp(36px,4.2vw,60px)}
+.wall-heading p{grid-column:1;color:var(--muted);font-size:14px}
+.wall-heading .label-link{grid-column:2;grid-row:1/3;justify-self:start}
+.wall{padding-inline:clamp(12px,1.6vw,24px);grid-template-columns:repeat(4,minmax(0,1fr));gap:44px clamp(8px,1vw,14px)}
+.product-grid .product-image-wrap{border-radius:0;background:var(--oat)}
+.product-grid .product-image-link{aspect-ratio:1}
+.product-image-wrap.is-packshot .product-image:not(.product-image-alt){object-fit:contain;transform:scale(1.06)}
+.product-image{transition:opacity .2s ease,transform .6s var(--ease-out)}
+@media(hover:hover){.product-card:hover .is-packshot .product-image:not(.product-image-alt){transform:scale(1.1)}}
+.view-product{display:none}
+.product-image-wrap>.save-form{top:6px;right:6px}
+.save-button{background:transparent;width:44px;height:44px}
+.save-button .icon{width:17px;height:17px;stroke-width:1.3}
+.product-caption{margin-top:14px;padding-inline:2px}
+.product-brand{font-family:var(--serif);font-size:18px;font-weight:500;letter-spacing:.01em}
+.product-caption p{font-size:12px;color:var(--muted);margin-top:4px}
+.product-caption p.product-price-line{color:var(--ink);font-size:13px;margin-top:6px;font-variant-numeric:tabular-nums}
+.card-actions{margin-top:8px;padding-inline:2px;color:var(--muted)}
+
+
+/* Collection */
+.collection-heading h1{font-size:clamp(40px,4.6vw,68px)}
+.collection-grid{gap:44px clamp(8px,1vw,14px)}
+.audience-tabs a{font:var(--label);letter-spacing:.14em;text-transform:uppercase}
+
+/* Product page */
+.gallery-main{border-radius:0;background:var(--oat)}
+.gallery-main>img{object-fit:cover}
+.gallery-main>img.is-packshot{object-fit:contain}
+/* Thumbnails: a tidy grid, never a scrollbar */
+.gallery-thumbs{display:grid;grid-template-columns:repeat(auto-fill,minmax(64px,1fr));gap:8px;overflow:visible;padding:10px 0 0}
+.gallery-thumbs .gallery-thumb{width:auto;height:auto;aspect-ratio:1;border-radius:0;opacity:.55;transition:opacity .2s ease}
+.gallery-thumbs .gallery-thumb img{object-fit:cover;background:var(--oat)}
+.gallery-thumbs .gallery-thumb.is-active{opacity:1;outline:1px solid var(--ink);outline-offset:2px}
+.gallery-thumbs .gallery-thumb[hidden]{display:none}
+@media(hover:hover) and (pointer:fine){.gallery-thumbs .gallery-thumb:hover{opacity:1}}
+/* Colourway picker: lens colour inside a ring in the frame colour */
+.colourways{border:0;margin:28px 0 0;padding:0}
+.colourways legend{font:var(--label);letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:12px;padding:0}
+.colourways legend span{color:var(--ink);letter-spacing:.06em;text-transform:none;font-size:14px;margin-left:8px}
+.colourway-list{display:flex;flex-wrap:wrap;gap:10px}
+.colourway{width:40px;height:40px;border-radius:50%;padding:4px;border:1px solid var(--line);background:var(--paper);transition:border-color .2s ease,transform .16s ease-out}
+.colourway:active{transform:scale(.95)}
+.colourway.is-active{border-color:var(--ink)}
+.colourway span{display:block;width:100%;height:100%;border-radius:50%;border:4px solid var(--ring,#8a8a8a)}
+.colourway span.is-gradient{background-image:linear-gradient(180deg,#0000 30%,#ffffff8c)!important}
+.frame-black{--ring:#171715}.frame-gold{--ring:#c9a45c}.frame-silver{--ring:#c4c6c8}.frame-gunmetal{--ring:#55585c}.frame-navy{--ring:#1f2d4f}.frame-brown{--ring:#6b3b26}.frame-tortoise{--ring:#7a4a22}.frame-clear{--ring:#e8e4dc}.frame-colour{--ring:#b8465a}
+.lens-grey{background-color:#4a4d50}.lens-blue{background-color:#7fb1dd}.lens-brown{background-color:#8a5a3a}.lens-green{background-color:#3f5a3a}.lens-olive{background-color:#8c8a5a}.lens-pink{background-color:#e6a3a0}.lens-yellow{background-color:#d9b44a}.lens-violet{background-color:#6d6488}
+
+.gallery-thumb,.gallery-thumb img{border-radius:0}
+.gallery-thumb{background:var(--oat)}
+.gallery-thumb img{object-fit:contain}
+.product-info h1{font-size:clamp(36px,3.6vw,54px);line-height:1.02}
+.buy-row{display:flex;flex-wrap:wrap;gap:10px;align-items:stretch}
+.buy-row .bag-form{flex:1;min-width:0}
+.buy-row .bag-form .button{height:100%}
+.buy-save{margin:0}
+.buy-save .button{width:56px;min-height:54px;padding:0;gap:0}
+.buy-save .button .icon{width:20px;height:20px;transition:fill .2s ease,transform .35s var(--ease-out)}
+.buy-save [aria-pressed=true] .icon{fill:var(--ink)}
+.buy-save .button:active .icon{transform:scale(.85)}
+.buy-row .tryon-product-button{flex-basis:100%}
+.selection-help{display:none}
+@media(min-width:761px){.product-layout{align-items:start}.product-info{position:sticky;top:112px}}
+
+/* Footer: Luxe Noir plate, editorial lead + three link columns, one quiet bar */
+.site-footer{background:var(--ink);color:#d8d2c6}
+.site-footer a{transition:color .2s ease}
+.site-footer a:hover{color:#fff}
+.site-footer-inner{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(40px,6vw,120px);padding:clamp(56px,7vw,104px) var(--gutter) clamp(48px,6vw,88px);max-width:1536px;margin-inline:auto}
+.site-footer-lead h2{font-size:clamp(36px,3.8vw,56px);color:var(--oat)}
+.site-footer-lead p{margin-top:16px;color:#a69e90;font-size:15px}
+.site-footer-cta{display:inline-flex;align-items:center;gap:14px;margin-top:32px;min-height:48px;padding:0 22px;border:1px solid #ffffff33;border-radius:50px;color:var(--oat);font:var(--label);letter-spacing:.16em;text-transform:uppercase;transition:background-color .2s ease,color .2s ease,border-color .2s ease}
+.site-footer-cta span{min-width:22px;height:22px;border-radius:50%;display:grid;place-items:center;background:#ffffff1f;font-size:11px;letter-spacing:0;font-variant-numeric:tabular-nums}
+.site-footer-cta:hover{background:var(--oat);color:var(--ink);border-color:var(--oat)}
+.site-footer-cta:hover span{background:#1717151a}
+.site-footer-nav{display:grid;grid-template-columns:1fr 1.6fr 1fr;gap:32px}
+.site-footer-nav h3{font:var(--label);letter-spacing:.16em;text-transform:uppercase;color:#8f8778;margin-bottom:18px}
+.site-footer-nav a{display:block;padding-block:7px;font-size:14px;color:#d8d2c6}
+.site-footer-designers{columns:2;column-gap:24px}
+.site-footer-designers h3{column-span:all}
+.site-footer-bar{display:flex;align-items:center;gap:12px 40px;flex-wrap:wrap;padding:22px var(--gutter);border-top:1px solid #ffffff1a;font-size:12px;color:#8f8778;max-width:1536px;margin-inline:auto}
+.site-footer-bar>a:last-child{margin-left:auto;display:inline-flex;align-items:center;gap:8px;min-height:44px}
+.site-footer-bar .icon{width:15px;height:15px}
+.site-footer-mark{font-family:var(--serif);font-size:20px;letter-spacing:.32em;color:var(--oat)}
+
+@media(max-width:1100px){.wall{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:760px){
+  .header .wordmark{font-size:22px;letter-spacing:.26em;margin-right:0}
+  .wall-heading{grid-template-columns:1fr}
+  .wall-heading .label-link{grid-column:1;grid-row:auto}
+  .wall{grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 8px;padding-inline:8px}
+  .product-brand{font-size:16px}
+  .site-footer-inner{grid-template-columns:1fr}
+  .site-footer-nav{grid-template-columns:1fr 1fr}
+  .site-footer-designers{grid-column:1/-1;order:-1}
+  .site-footer-nav a{padding-block:11px}
+  .site-footer-bar{flex-direction:column;align-items:flex-start;gap:6px}
+  .site-footer-bar>a:last-child{margin-left:0}
+}
+@media(prefers-reduced-motion:reduce){.product-image{transition:none}}
+/* An open shop panel turns the transparent home header solid so the two read as one surface */
+/* Mobile menu in the gallery voice */
+.mobile-menu{background:var(--paper)}
+.mobile-menu .wordmark{font-family:var(--serif);font-weight:500;font-size:22px;letter-spacing:.3em}
+.mobile-menu nav>a{font-family:var(--serif);font-size:30px;letter-spacing:-.01em}
+.mobile-menu nav>a .icon{width:20px;stroke-width:1.2}
+/* Colour filter: pill swatches, the input stays focusable for keyboards */
+.swatches{clear:both;display:flex;flex-wrap:wrap;gap:8px}
+.swatch,.swatch-all{position:relative;display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 14px 0 10px;border:1px solid var(--line);border-radius:40px;font-size:13px;cursor:pointer;transition:border-color .2s ease,background-color .2s ease}
+.swatch-all{padding-left:14px}
+.swatch input,.swatch-all input{position:absolute;inset:0;opacity:0;margin:0;cursor:pointer}
+.swatch small{color:var(--muted);font-size:11px;font-variant-numeric:tabular-nums}
+.swatch i{width:16px;height:16px;border-radius:50%;box-shadow:inset 0 0 0 1px #1717151f}
+.swatch-black{background:#1b1a18}.swatch-tortoise{background:radial-gradient(circle at 30% 30%,#c8893c 0 18%,transparent 19%),radial-gradient(circle at 70% 65%,#d49a4a 0 16%,transparent 17%),#4a2a14}
+.swatch-gold{background:linear-gradient(135deg,#f1d68e,#b88a2c)}.swatch-silver{background:linear-gradient(135deg,#f3f3f1,#9a9a96)}
+.swatch-clear{background:linear-gradient(135deg,#ffffff,#e9e6df)}.swatch-colour{background:conic-gradient(#d4574a,#e3b341,#5d9b6a,#4a72c4,#9a5bb5,#d4574a)}
+.swatch:has(input:checked),.swatch-all:has(input:checked){border-color:var(--ink);background:var(--ink);color:var(--paper)}
+.swatch:has(input:checked) small{color:#ffffffa6}
+.swatch:has(input:disabled){opacity:.38;cursor:default}
+.swatch:has(input:focus-visible),.swatch-all:has(input:focus-visible){outline:2px solid var(--ink);outline-offset:2px}
+@media(hover:hover) and (pointer:fine){.swatch:not(:has(input:disabled)):hover,.swatch-all:hover{border-color:var(--ink)}}
+/* Page changes cross-fade instead of flashing white; filters swap results without a hard cut */
+@view-transition{navigation:auto}
+::view-transition-old(root),::view-transition-new(root){animation-duration:.18s}
+.is-filtering .catalog-results{transition:opacity .15s ease}
+@media(prefers-reduced-motion:reduce){@view-transition{navigation:none}}
+/* The thumbnail strip must not widen the gallery column: both columns may shrink, so nothing overflows at laptop widths */
+@media(min-width:761px){.product-layout{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}}
+.buy-row .bag-form .button{gap:14px;padding-inline:20px}
+
+/* Home hero: studio frames on the same oat field as the packshots, so photo and page are one surface */
+/* Hero: Cartier's photo of a frame we sell beside a quiet cream panel (50/50, as luxury houses do) */
+.home-hero{width:100%;max-width:none;background:#f6f3ef}
+.home-hero-photo{display:block;height:max(340px,min(calc(100svh - 250px),46vw));overflow:hidden}
+.home-hero-photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.home-hero-copy{max-width:760px;margin:0 auto;padding:clamp(28px,3.4vw,48px) var(--gutter) clamp(32px,3.8vw,56px);text-align:center}
+.home-hero .hero-actions{justify-content:center;gap:14px 28px;margin-top:22px}
+.home-hero .hero-pictured{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:0 .5em;margin-top:10px;font-size:12px;letter-spacing:.06em;color:#5c4a38}
+.home-hero h1 .headline-mask{display:inline-block;vertical-align:top}
+.home-hero h1 .headline-mask+.headline-mask{margin-inline-start:.24em}
+.hero-look{display:inline-flex;flex-wrap:wrap;gap:6px;margin-top:clamp(36px,5vw,64px);padding-top:16px;border-top:1px solid #d6d3ca;font-size:13px;color:#5c4a38;text-decoration:none}
+.hero-look span:first-child{font:var(--label);letter-spacing:.16em;text-transform:uppercase;align-self:center;margin-right:6px}
+.hero-look strong{font-weight:500;color:var(--ink)}
+@media(hover:hover) and (pointer:fine){.hero-look:hover strong{text-decoration:underline;text-underline-offset:3px}}
+.hero-kicker{display:block;font:var(--label);letter-spacing:.18em;text-transform:uppercase;color:#5c4a38;margin-bottom:22px}
+.home-hero h1{font-size:clamp(38px,3.4vw,60px);line-height:1}
+.hero-actions{display:flex;flex-wrap:wrap;align-items:center;gap:14px 30px;margin-top:40px}
+.hero-actions .button{margin:0}
+/* Campaign mosaic: official editorial shoots, one wide + one tall */
+.house-section{padding-block:clamp(48px,6vw,88px) 0}
+.summer-section{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.summer-copy{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:16px;padding-bottom:12px}
+.summer-copy h2{font-size:clamp(36px,4vw,60px);line-height:1}
+.summer-copy p{max-width:44ch;color:var(--muted);margin-top:12px}
+@media(max-width:900px){.summer-section{grid-template-columns:1fr 1fr}}
+.wall-section{padding-block:clamp(40px,5vw,72px)}
+/* Shop by shape: five oat tiles, one studio frame each */
+.shape-section{padding-bottom:clamp(48px,6vw,88px)}
+.shape-row{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.shape-tile{display:grid;grid-template-columns:1fr auto;align-items:baseline;background:var(--oat);padding:0 16px 16px;overflow:hidden}
+.shape-tile img{grid-column:1/-1;width:calc(100% + 32px);max-width:none;margin-inline:-16px;aspect-ratio:4/3;object-fit:cover;transform:scale(1.04);transition:transform .6s var(--ease-out)}
+.shape-name{font-family:var(--serif);font-size:22px}
+.shape-tile small{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+@media(hover:hover) and (pointer:fine){.shape-tile:hover img{transform:scale(1.1)}}
+@media(max-width:760px){.home-hero-photo{height:auto}.home-hero-photo img{height:auto}.home-hero-copy{padding:28px var(--gutter) 36px}.home-hero h1{font-size:clamp(46px,13vw,60px)}.hero-actions{margin-top:26px}.shape-row{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:44%;overflow-x:auto;scrollbar-width:none;margin-inline:calc(var(--gutter) * -1);padding-inline:var(--gutter)}}
+@media(max-width:760px){
+  .hero-actions .button{flex-basis:100%}
+  .shape-tile{grid-template-columns:1fr;padding:0 14px 14px}
+  .shape-name{font-size:19px}
+}
+/* Review 2026-12-12: headline and CTAs above the fold, one edge for every grid, calm hero entrance. */
+/* Full-bleed campaign photo that fills the first screen (as Dior opens); never shorter than a soft crop around the eyes and the logo. */
+@media(min-width:761px){.home-hero-photo{height:max(420px,min(56.25vw,calc(100svh - 120px)))}.home-hero-photo img{object-position:50% 42%}}
+/* One shape language: every photo is square-cornered, as the houses show them. */
+.product-image-wrap{border-radius:0}
+.mega-campaign img{object-fit:cover;transform:none}
+.mega-campaign:hover img{transform:scale(1.04)}
+.mega-campaign span{color:#fff;text-shadow:0 1px 12px #0006}
+.home-hero .hero-actions .hero-cta{display:inline-flex;flex-direction:row;align-items:center;margin:0;animation:none}
+.wall{padding-inline:0;gap:44px clamp(12px,1.4vw,20px)}
+@media(max-width:760px){.wall{gap:30px 12px;padding-inline:0}.gallery-thumbs{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:64px;overflow-x:auto;scrollbar-width:none}}
+@media(prefers-reduced-motion:no-preference){.home-hero-photo img{animation:hero-photo-in 1.4s cubic-bezier(.23,1,.32,1) both}}
+@keyframes hero-photo-in{from{transform:scale(1.06);filter:saturate(.6)}to{transform:none;filter:none}}
+.about-photo{position:relative;margin:clamp(24px,4vw,56px) 0 clamp(56px,8vw,112px);overflow:hidden;background:var(--oat)}
+.about-photo img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.about-photo figcaption{position:absolute;left:20px;bottom:16px;color:#fff;font:var(--label);letter-spacing:.16em;text-transform:uppercase;text-shadow:0 1px 10px #0007}
+@media(max-width:760px){.about-photo img{aspect-ratio:4/3;object-position:40% 50%}}
+.selection-product img{border-radius:0}
+/* Official house photos carry their own studio backdrop: fill the tile instead of floating them on a second background. */
+.product-image-wrap.is-official .product-image:not(.product-image-alt){object-fit:cover;transform:none}
+/* Hero triptych: three whole campaign portraits, the height follows the photos so nothing is cut. */
+.home-hero-photo.is-triptych{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;height:auto;overflow:hidden}
+.home-hero-photo.is-triptych img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
+.home-hero-photo.is-triptych a{display:block;overflow:hidden}
+@media(hover:hover) and (pointer:fine){.home-hero-photo.is-triptych img{transition:transform .6s cubic-bezier(.23,1,.32,1)}.home-hero-photo.is-triptych a:hover img{transform:scale(1.02)}}
+@media(max-width:760px){.home-hero-photo.is-triptych{grid-template-columns:1fr;aspect-ratio:auto}.home-hero-photo.is-triptych a+a{display:none}}
+@media(min-width:761px){.home-hero-photo.is-triptych{height:auto}}
+/* RTL: forward arrows point the reading direction. */
+[dir=rtl] .icon-arrow{transform:scaleX(-1)}
+@media(hover:hover) and (pointer:fine){[dir=rtl] .button:hover>.icon-arrow,[dir=rtl] .text-link:hover>.icon-arrow{transform:scaleX(-1) translateX(3px)}}
+/* Save heart: squeeze on press, fill fades; saving (not removing) adds one soft pop and a hairline ring, and the selection count nods. */
+.save-button,.buy-save .button{position:relative}
+@media(hover:hover) and (pointer:fine){.save-button:hover{background:transparent;color:var(--ink)}.save-button:hover .icon{transform:scale(1.08)}}
+.save-button.is-saved .icon,.buy-save [aria-pressed=true] .icon{fill:#a3172b;stroke:#a3172b} /* a saved heart is red, also on the dark hover state */
+.save-button .icon,.buy-save .button .icon{transition:fill 200ms ease,transform 160ms var(--ease-out)}
+.save-button:active .icon,.buy-save .button:active .icon{transform:scale(.85)}
+[data-save-form] .is-popping .icon{animation:heart-pop 400ms var(--ease-out)}
+[data-save-form] .is-popping::after{content:"";position:absolute;top:50%;left:50%;width:30px;height:30px;margin:-15px 0 0 -15px;border:1px solid #a3172b;border-radius:50%;pointer-events:none;animation:heart-ring 500ms var(--ease-out) forwards}
+.selection-count.is-bumped,[data-selection-count].is-bumped{display:inline-grid;animation:count-bump 360ms var(--ease-out)}
+@keyframes heart-pop{0%{transform:scale(.85)}45%{transform:scale(1.18)}100%{transform:none}}
+@keyframes heart-ring{from{transform:scale(.6);opacity:.4}to{transform:scale(1.5);opacity:0}}
+@keyframes count-bump{40%{transform:scale(1.22)}}
+@media(prefers-reduced-motion:reduce){[data-save-form] .is-popping .icon,[data-selection-count].is-bumped{animation:none}[data-save-form] .is-popping::after{content:none}.save-button .icon,.buy-save .button .icon{transition:fill 200ms ease}}
+/* Designer band: an endless, slow loop of the houses, each name in the spirit of its own lettering; it pauses under the pointer or keyboard focus. */
+.designer-row{display:block;overflow:hidden;padding:clamp(14px,2vw,22px) 0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+.designer-track{display:flex;width:max-content;animation:designer-loop 38s linear infinite}
+.designer-set{display:flex;align-items:center;justify-content:space-around;min-width:100vw;gap:clamp(40px,5vw,76px);padding-inline-end:clamp(40px,5vw,76px)}
+.designer-row a{opacity:.78;min-height:48px;transition:opacity .2s ease}
+.designer-row img{display:block;width:auto;height:var(--logo-h,18px);filter:brightness(0);opacity:.78}
+.house-cartier{--logo-h:46px}.house-chanel{--logo-h:18px}.house-dior{--logo-h:32px}.house-saint-laurent{--logo-h:16px}.house-prada{--logo-h:21px}.house-gucci{--logo-h:21px}.house-fendi{--logo-h:25px}.house-celine{--logo-h:23px}
+@media(max-width:760px){.designer-row img{height:calc(var(--logo-h,18px) * .72)}}
+@keyframes designer-loop{to{transform:translateX(-50%)}}
+[dir=rtl] .designer-track{animation-name:designer-loop-rtl}
+@keyframes designer-loop-rtl{to{transform:translateX(50%)}}
+.designer-row:focus-within .designer-track{animation-play-state:paused}
+@media(hover:hover) and (pointer:fine){.designer-row:hover .designer-track{animation-play-state:paused}.designer-row a:hover{opacity:1}}
+@media(prefers-reduced-motion:reduce){.designer-track{animation:none;width:auto}.designer-row{overflow-x:auto;scrollbar-width:none}.designer-set[aria-hidden]{display:none}.designer-set{padding-inline:var(--gutter);min-width:0}}
+/* Legal pages: readable measure, a quiet date line, the model form as a ruled card; [gaps] to fill stay impossible to miss. */
+.legal{max-width:72ch}.legal-meta{color:var(--muted);font-size:13px}.legal h2{margin-top:2em}
+.legal-form{border:1px solid var(--line);padding:20px 24px;margin-top:12px;background:var(--oat)}
+mark.todo{background:#fde8c8;color:#7a3e00;padding:0 .3em;border-radius:3px}
+
+/* Bag, checkout and order pages: the favourites list keeps its rows; the summary is a sticky card with line items, totals and the three promises. */
+.selection-layout.is-single{grid-template-columns:minmax(0,760px)}
+.selection-product:has(.selection-actions),.checkout-page .selection-product{grid-template-columns:120px minmax(0,1fr) auto}
+.selection-actions{display:flex;align-items:center;gap:10px}.selection-actions .bag-form .button{min-height:44px;padding-inline:18px;width:auto}
+.checkout-page .selection-product .text-link{font-size:12px;color:var(--muted)}
+.order-summary{position:sticky;top:110px}.order-summary h2{margin-bottom:18px}
+.summary-items{list-style:none;padding:0;margin:0 0 6px}.summary-items li{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:14px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line);font-size:13px}.summary-items img{border-radius:6px;aspect-ratio:1;object-fit:cover;background:var(--oat)}
+.summary-lines{margin:12px 0 0}.summary-lines>div{display:flex;justify-content:space-between;padding:8px 0;font-size:14px}.summary-lines dd{margin:0}
+.summary-total{border-top:1px solid var(--ink);margin-top:6px;padding-top:14px!important;font-size:17px!important;font-weight:600}
+.order-summary .muted{font-size:12px;margin:2px 0 20px}
+.promise{list-style:none;padding:18px 0 0;margin:20px 0 0;border-top:1px solid var(--line);display:grid;gap:9px;font-size:12px;color:var(--muted)}.promise li::before{content:"✓";margin-inline-end:10px;color:var(--ink)}.promise a{color:inherit}
+.pay-methods{list-style:none;padding:0;margin:0 0 6px;display:flex;flex-wrap:wrap;gap:8px}.pay-methods li{display:grid;place-items:center;width:46px;height:32px;border:1px solid var(--line);border-radius:6px;background:#fff}.pay-methods img{width:30px;height:auto}
+.checkout-form h2{font-size:22px;margin:28px 0 16px}.checkout-form h2:first-of-type{margin-top:0}
+.field select{width:100%;min-height:48px;border:1px solid #c9bdab;border-radius:8px;padding:0 14px;background:var(--soft);font-size:16px}
+.field-row{display:grid;grid-template-columns:1fr 1.6fr;gap:14px}
+.checkout-form .consent{margin:8px 0 22px}.checkout-note{font-size:12px;text-align:center;margin-top:12px}
+.order-status{max-width:640px}.order-status .summary-items{text-align:start;margin:28px 0 12px}.order-status form{margin-top:20px}
+@media(max-width:760px){.order-summary{position:static}.selection-product:has(.selection-actions),.checkout-page .selection-product{grid-template-columns:90px minmax(0,1fr)}.selection-actions,.checkout-page .selection-product>form{grid-column:2}.selection-actions{flex-wrap:wrap}.field-row{grid-template-columns:1fr;row-gap:0}}
+
+/* Campaign band: one full-bleed Cartier picture, copy beneath it like a magazine caption. */
+.campaign-band{margin-bottom:clamp(56px,7vw,112px)}
+.campaign-band a{display:block;color:var(--ink);text-decoration:none}
+/* Fixed 12:5 band from the top of Cartier's 1600x900 frame: rows 0-667, forehead to just under the nose, so the cut never runs through the lips (upper lip starts at row ~700) on any screen. */
+.campaign-band img{display:block;width:100%;height:auto;aspect-ratio:12/5;object-fit:cover;object-position:50% 0}
+.campaign-band-copy{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;padding-bottom:clamp(20px,2.4vw,36px)}
+.campaign-band-copy .hero-kicker{display:block;margin-bottom:12px}
+.campaign-band h2{margin:0;font-family:var(--serif);font-weight:400;font-size:clamp(40px,4.6vw,76px);line-height:1;letter-spacing:-.01em}
+/* Phones: no crop at all; the whole 16:9 picture (both hands, the full frame) is the point. */
+@media(max-width:760px){.campaign-band img{aspect-ratio:16/9}.campaign-band-copy{flex-direction:column;align-items:flex-start}.campaign-band h2{font-size:40px}}
+
+/* Header counts appear only once something is saved; under 375px the language switch shows just its flag so the header fits. */
+.selection-count[hidden]{display:none}
+@media(max-width:374px){.language-menu>summary span,.language-menu>summary .icon{display:none}}
+/* Long Dutch and German words in big headings break instead of pushing the page sideways. */
+h1,h2{overflow-wrap:break-word;hyphens:auto}
+
+/* Mobile menu: brands as chips like the shapes, the bag in reach, sized to fit a 320x640 phone without scrolling the main rows. */
+.mobile-menu nav{margin-top:20px}
+.mobile-menu nav>a{font-size:26px;padding-block:16px}
+.mobile-menu .menu-shapes{padding:12px 0 16px}
+.mobile-menu nav .menu-shapes a{font-size:13px;padding:0 14px;min-height:44px;display:inline-flex;align-items:center}
+.mobile-menu .menu-count{font-family:var(--sans,inherit);font-size:12px;min-width:22px;height:22px;border-radius:50%;display:inline-grid;place-items:center;background:var(--studio);margin-inline-start:8px;margin-inline-end:auto}
+
+/* Phones: legal headings stay whole words; the "In the picture" links wrap without a stray dot; the audience row fades out where it scrolls on. */
+@media(max-width:760px){
+  .prose h1{font-size:clamp(30px,10vw,46px);hyphens:manual}
+  .hero-pictured{display:flex;flex-wrap:wrap;justify-content:center;align-items:baseline;column-gap:10px;row-gap:4px}
+  .hero-pictured .sep{display:none}
+  .audience-tabs{-webkit-mask-image:linear-gradient(90deg,#000 82%,transparent);mask-image:linear-gradient(90deg,#000 82%,transparent)}
+}
+/* Phone toolbar: 1fr tracks would grow to the sort select's longest Dutch option and push the page 1px wide at 320. */
+@media(max-width:760px){.collection-toolbar{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.sort-control{min-width:0;max-width:100%}.sort-control select{min-width:0;max-width:100%}}
+
+.product-story{margin:28px 0 8px;padding-top:24px;border-top:1px solid var(--line);display:grid;gap:12px;color:var(--muted);font-size:15px;line-height:1.6;max-width:58ch}
+.product-story .hero-kicker{display:block;margin-bottom:8px}
+
+/* Announcement: quiet service line (shipping and returns), not a slogan */
+.announcement{background:var(--stone);color:var(--ink);justify-content:center;text-align:center}
+.announcement p{margin:0;max-width:none}
+@media(max-width:760px){.announcement-extra{display:none}}
+/* Bag: icon and count only, like the other header icons; the name stays in aria-label */
+.selection-label{display:none}
+/* Lists in text pages read like the paragraphs around them */
+.legal li{font-size:14px;line-height:1.8;color:#6b645a;margin-bottom:6px}
+@media(max-width:760px){.legal li{font-size:13px}}
+/* Mobile hero links: CTA on its own row, Women and Men together, the pictured frames in a tidy centred column */
+@media(max-width:760px){.home-hero .hero-actions{gap:6px 26px}.home-hero .hero-actions::before{content:"";flex-basis:100%;order:1}.home-hero .hero-actions>a:not(.hero-cta){order:2}.home-hero .hero-pictured{flex-direction:column;gap:0;margin-top:14px}.home-hero .hero-pictured .label-link{min-height:36px}}

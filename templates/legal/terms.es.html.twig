@@ -1,0 +1,28 @@
+{% extends 'base.html.twig' %}
+{% import 'partials/macros.html.twig' as ui %}
+{% block title %}Condiciones generales — LUNET{% endblock %}
+{% block description %}Las condiciones generales de LUNET para pedidos de gafas de diseño.{% endblock %}
+{% block body %}<article class="container prose legal">
+<h1>Condiciones generales.</h1>
+<p class="legal-meta">Última actualización: 13 de diciembre de 2026</p>
+<h2>1. Quiénes somos</h2>
+<p>{{ ui.fact(company.name, 'Nombre de la empresa') }}, {{ ui.fact(company.address, 'Dirección') }}<br>Cámara de Comercio (KvK) {{ ui.fact(company.kvk, 'Número KvK') }} · IVA {{ ui.fact(company.vat, 'Número de IVA') }}<br>{{ ui.fact(company.email, 'Correo electrónico') }}{% if company.phone %} · {{ company.phone }}{% endif %}</p>
+<h2>2. Cuándo se aplican estas condiciones</h2>
+<p>Estas condiciones se aplican a toda oferta de este sitio web y a todo contrato a distancia entre LUNET y tú como consumidor. Nunca limitan los derechos que la ley te otorga como consumidor.</p>
+<h2>3. Oferta y precios</h2>
+<p>Todos los precios están en euros e incluyen el IVA. El envío dentro de la UE es gratuito. Las fotos de los productos son las imágenes oficiales de la casa de moda; los colores pueden variar ligeramente en tu pantalla. Un error evidente en un precio o una descripción no nos vincula.</p>
+<h2>4. Tu pedido</h2>
+<p>El contrato se formaliza en cuanto completas tu pedido y el pago se realiza correctamente. Recibes de inmediato una confirmación por correo electrónico. Si una montura resulta no estar disponible, te avisamos lo antes posible y reembolsamos el importe total en 14 días.</p>
+<h2>5. Pago</h2>
+<p>Pagas de forma segura a través de nuestro proveedor de pagos Mollie, con uno de los métodos que se muestran al pagar. Nunca vemos ni guardamos datos bancarios o de tarjeta. Solo enviamos tras un pago correcto.</p>
+<h2>6. Entrega</h2>
+<p>Entregamos en la dirección que indiques, como máximo en 30 días salvo que acordemos otra cosa. Más información en <a href="{{ path('legal', {page: 'shipping'}) }}">Envíos y devoluciones</a>. El riesgo de pérdida o daño solo pasa a ti cuando recibes el paquete.</p>
+<h2>7. Plazo de desistimiento</h2>
+<p>Tienes un plazo de desistimiento de 14 días. Cómo funciona se explica en <a href="{{ path('legal', {page: 'withdrawal'}) }}">Derecho de desistimiento</a>.</p>
+<h2>8. Garantía</h2>
+<p>Cada montura debe cumplir lo que razonablemente puedes esperar de ella. Si no es así, tienes derecho a reparación, sustitución o reembolso conforme a la garantía legal. Cualquier garantía adicional de la casa de moda se suma a ella.</p>
+<h2>9. Reclamaciones</h2>
+<p>Envía tu reclamación a {{ ui.fact(company.email, 'Correo electrónico') }}, con tu número de pedido y fotos si son útiles. Respondemos en 14 días. Si no podemos resolverla juntos, puedes acudir al tribunal competente.</p>
+<h2>10. Privacidad y ley aplicable</h2>
+<p>Cómo tratamos tus datos se explica en nuestra <a href="{{ path('privacy') }}">política de privacidad</a>. Estas condiciones se rigen por la ley neerlandesa; las normas imperativas que te protegen en tu propio país siguen siendo aplicables.</p>
+</article>{% endblock %}

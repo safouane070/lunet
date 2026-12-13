@@ -1,0 +1,291 @@
+[
+  {
+    "id": "3f01c7b2678e",
+    "sourceId": "sketchfab:3ead5878ad3140d2a5f17ba2c56901b2",
+    "sourceUrl": "https://sketchfab.com/3d-models/cazal-sunglasses-3ead5878ad3140d2a5f17ba2c56901b2",
+    "brand": "Cazal",
+    "name": "Sunglasses",
+    "reference": "LN-3D-01",
+    "shape": "Rectangle",
+    "audience": null,
+    "images": [
+      {
+        "small": "/media/designer-cazal-0.webp",
+        "large": "/media/designer-cazal-0.webp"
+      },
+      {
+        "small": "/media/designer-cazal-1.webp",
+        "large": "/media/designer-cazal-1.webp"
+      },
+      {
+        "small": "/media/designer-cazal-2.webp",
+        "large": "/media/designer-cazal-2.webp"
+      }
+    ],
+    "visualType": "render",
+    "local": true,
+    "coverIndex": 0,
+    "assortment": false,
+    "sourceTitle": "Cazal Sunglasses",
+    "position": 857,
+    "tryOnReady": true,
+    "modelAuthor": "abdullahyeahyea",
+    "modelAuthorUrl": "https://sketchfab.com/abdullahyeahyea",
+    "modelLicense": "https://creativecommons.org/licenses/by/4.0/",
+    "fit": {
+      "shape": "square",
+      "material": "metal",
+      "finish": "gold",
+      "lens": "smoke",
+      "mm": {
+        "lens": 54,
+        "bridge": 19,
+        "temple": 145,
+        "measured": false
+      },
+      "model": "/tryon-models/Bhanu-partap-13__cazal_sunglasses/scene.gltf",
+      "materialMode": "original",
+      "referenceModel": true,
+      "modelCredit": "abdullahyeahyea · CC BY 4.0",
+      "lensMeshes": [
+        "defaultMaterial_1"
+      ],
+      "optics": {
+        "transmittance": [
+          0.26,
+          0.26,
+          0.26
+        ],
+        "roughness": 0.09,
+        "reflection": 0.12
+      },
+      "supportProfile": {
+        "supportLeft": [
+          -8,
+          -4,
+          -7
+        ],
+        "supportRight": [
+          8,
+          -4,
+          -7
+        ],
+        "templeLeft": [
+          -65,
+          4,
+          -65
+        ],
+        "templeRight": [
+          65,
+          4,
+          -65
+        ],
+        "noseLandmark": 6
+      }
+    },
+    "modelModification": "Original source geometry and texture maps retained. Explicit source lens-part roles; simulated thin-lens transmission; geometry-derived nose/temple support and bounded rear-temple fit. Calibration is visual and unmeasured."
+  },
+  {
+    "id": "e42e76e4943c",
+    "sourceId": "sketchfab:a2d931773ff043deb0514034fc460db9",
+    "sourceUrl": "https://sketchfab.com/3d-models/balenciaga-sunglasses-a2d931773ff043deb0514034fc460db9",
+    "brand": "Balenciaga",
+    "name": "Bat Rectangle",
+    "reference": "LN-3D-02",
+    "shape": "Rectangle",
+    "audience": null,
+    "images": [
+      {
+        "small": "/media/designer-balenciaga-0.webp",
+        "large": "/media/designer-balenciaga-0.webp"
+      },
+      {
+        "small": "/media/designer-balenciaga-1.webp",
+        "large": "/media/designer-balenciaga-1.webp"
+      },
+      {
+        "small": "/media/designer-balenciaga-2.webp",
+        "large": "/media/designer-balenciaga-2.webp"
+      }
+    ],
+    "visualType": "render",
+    "local": true,
+    "coverIndex": 0,
+    "assortment": false,
+    "sourceTitle": "balenciaga sunglasses",
+    "position": 858,
+    "tryOnReady": true,
+    "modelAuthor": "Ahmad Riazi",
+    "modelAuthorUrl": "https://sketchfab.com/ahmadriazi",
+    "modelLicense": "https://creativecommons.org/licenses/by/4.0/",
+    "fit": {
+      "shape": "cat-eye",
+      "material": "acetate",
+      "finish": "black",
+      "lens": "smoke",
+      "mm": {
+        "lens": 54,
+        "bridge": 19,
+        "temple": 145,
+        "measured": false
+      },
+      "model": "/tryon-models/Lucas-Mondini__balenciaga_sunglasses/scene.gltf",
+      "materialMode": "original",
+      "referenceModel": true,
+      "modelCredit": "Ahmad Riazi · CC BY 4.0",
+      "materialAdjustments": {
+        "Material.005": {
+          "metalness": 0,
+          "roughness": 0.24,
+          "envMapIntensity": 0.75
+        },
+        "Material": {
+          "metalness": 0,
+          "roughness": 0.12,
+          "envMapIntensity": 0.2,
+          "transparent": true,
+          "opacity": 0.94,
+          "depthWrite": false
+        }
+      },
+      "lensMeshes": [
+        "Object_12"
+      ],
+      "optics": {
+        "transmittance": [
+          0.075,
+          0.075,
+          0.075
+        ],
+        "roughness": 0.1,
+        "reflection": 0.14
+      },
+      "supportProfile": {
+        "supportLeft": [
+          -9,
+          3,
+          -4
+        ],
+        "supportRight": [
+          9,
+          3,
+          -4
+        ],
+        "templeLeft": [
+          -65,
+          5,
+          -60
+        ],
+        "templeRight": [
+          65,
+          5,
+          -60
+        ],
+        "noseLandmark": 168
+      }
+    },
+    "modelModification": "Corrected legacy metallic import to nylon and reduced lens reflection. Original geometry, colours and texture maps retained. Explicit source lens-part roles; simulated thin-lens transmission; geometry-derived nose/temple support and bounded rear-temple fit. Calibration is visual and unmeasured."
+  },
+  {
+    "id": "900c94cd9096",
+    "sourceId": "sketchfab:5594893683184664b166db8a28a55bc0",
+    "sourceUrl": "https://sketchfab.com/3d-models/rayban-sunglasses-5594893683184664b166db8a28a55bc0",
+    "brand": "Ray-Ban",
+    "name": "Sunglasses",
+    "reference": "LN-3D-03",
+    "shape": "Rectangle",
+    "audience": null,
+    "images": [
+      {
+        "small": "/media/designer-rayban-0.webp",
+        "large": "/media/designer-rayban-0.webp"
+      },
+      {
+        "small": "/media/designer-rayban-1.webp",
+        "large": "/media/designer-rayban-1.webp"
+      },
+      {
+        "small": "/media/designer-rayban-2.webp",
+        "large": "/media/designer-rayban-2.webp"
+      }
+    ],
+    "visualType": "render",
+    "local": true,
+    "coverIndex": 0,
+    "assortment": false,
+    "sourceTitle": "Rayban Sunglasses",
+    "position": 859,
+    "tryOnReady": true,
+    "modelAuthor": "Mothrills",
+    "modelAuthorUrl": "https://sketchfab.com/parth.mothrills",
+    "modelLicense": "https://creativecommons.org/licenses/by/4.0/",
+    "fit": {
+      "shape": "rectangle",
+      "material": "acetate",
+      "finish": "black",
+      "lens": "smoke",
+      "mm": {
+        "lens": 54,
+        "bridge": 19,
+        "temple": 145,
+        "measured": false
+      },
+      "model": "/tryon-models/felixzhu97__rayban_sunglasses/mobile-v2.glb",
+      "materialMode": "original",
+      "referenceModel": true,
+      "modelCredit": "Mothrills · CC BY 4.0",
+      "materialAdjustments": {
+        "sunglass": {
+          "metalness": 0,
+          "roughness": 0.22,
+          "envMapIntensity": 0.75
+        },
+        "lambert1": {
+          "metalness": 0,
+          "roughness": 0.23,
+          "envMapIntensity": 0.55
+        },
+        "Material.002": {
+          "metalness": 0,
+          "roughness": 0.4
+        }
+      },
+      "lensMeshes": [
+        "Object_9"
+      ],
+      "optics": {
+        "transmittance": [
+          0.12,
+          0.12,
+          0.12
+        ],
+        "roughness": 0.09,
+        "reflection": 0.1
+      },
+      "supportProfile": {
+        "supportLeft": [
+          -8,
+          4,
+          -4
+        ],
+        "supportRight": [
+          8,
+          4,
+          -4
+        ],
+        "templeLeft": [
+          -65,
+          5,
+          -65
+        ],
+        "templeRight": [
+          65,
+          5,
+          -65
+        ],
+        "noseLandmark": 168
+      }
+    },
+    "modelModification": "Mobile geometry simplification where silhouette was retained. Corrected legacy black-metal import to acetate and reduced lens reflection; original geometry proportions, colours and source material detail retained. Explicit source lens-part roles; simulated thin-lens transmission; geometry-derived nose/temple support and bounded rear-temple fit. Calibration is visual and unmeasured. Unreferenced vertices removed before silhouette-checked mobile simplification; original material colours retained."
+  }
+]

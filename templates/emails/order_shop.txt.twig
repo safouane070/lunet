@@ -1,0 +1,15 @@
+{% autoescape false %}Betaalde bestelling {{ order.number }}
+
+Klant:   {{ order.customer.name }}
+E-mail:  {{ order.email }}
+Telefoon: {{ order.customer.phone ?: '—' }}
+Adres:   {{ order.customer.street }}, {{ order.customer.postcode }} {{ order.customer.city }}, {{ order.customer.country }}
+Taal:    {{ order.locale }}
+
+{% for line in order.lines %}- {{ line.brand }} {{ line.name }}{% if line.model %} ({{ line.model }}){% endif %} — € {{ (line.price_cents / 100)|number_format(2, ',', '.') }}
+{% endfor %}
+Totaal:  € {{ (order.total_cents / 100)|number_format(2, ',', '.') }} (incl. btw, gratis verzonden)
+Mollie:  {{ order.payment_id }}
+
+Beantwoord deze e-mail om de klant direct te mailen.
+{% endautoescape %}

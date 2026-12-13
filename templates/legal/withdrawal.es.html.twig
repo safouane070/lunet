@@ -1,0 +1,22 @@
+{% extends 'base.html.twig' %}
+{% import 'partials/macros.html.twig' as ui %}
+{% block title %}Derecho de desistimiento — LUNET{% endblock %}
+{% block description %}Un plazo de desistimiento de 14 días en LUNET: cómo desistir de tu compra, con el formulario modelo.{% endblock %}
+{% block body %}<article class="container prose legal">
+<h1>Derecho de desistimiento.</h1>
+<p class="legal-meta">Última actualización: 13 de diciembre de 2026</p>
+<h2>Plazo de desistimiento de 14 días</h2>
+<p>Puedes desistir de tu compra en un plazo de 14 días sin necesidad de justificación. El plazo empieza el día siguiente a aquel en que tú, o la persona que designes, recibisteis la montura.</p>
+<h2>Cómo comunicárnoslo</h2>
+<p>Comunícanos dentro de esos 14 días que desistes, por correo electrónico a {{ ui.fact(company.email, 'Correo electrónico') }} o con el formulario modelo que aparece abajo. Después devuelve la montura en un plazo de 14 días a {{ ui.fact(company.address, 'Dirección de devolución') }}.</p>
+<h2>La montura durante el plazo de desistimiento</h2>
+<p>Puedes probarte la montura como lo harías en una tienda. Devuélvela sin daños, con el estuche original, la caja, la gamuza y todos los documentos de la casa de moda. Si la montura se ha usado más de lo necesario para valorarla, podemos descontar la depreciación.</p>
+<h2>Reembolso</h2>
+<p>Reembolsamos el importe total, incluidos los gastos de envío estándar, en un plazo de 14 días desde tu comunicación, con el mismo medio de pago. Podemos retener el reembolso hasta recibir la montura o hasta que demuestres que la has devuelto. Los gastos de devolución corren de tu cuenta; envíala asegurada, ya que la montura viaja bajo tu responsabilidad hasta que llega a nosotros.</p>
+<h2>Excepción</h2>
+<p>Si una montura se adapta a petición tuya, por ejemplo con lentes graduadas, el derecho de desistimiento no se aplica a ese trabajo personalizado. Siempre te lo indicamos antes del pedido.</p>
+<h2>Formulario modelo de desistimiento</h2>
+<div class="legal-form"><p>A la atención de: {{ ui.fact(company.name, 'Nombre de la empresa') }}, {{ ui.fact(company.address, 'Dirección') }}, {{ ui.fact(company.email, 'Correo electrónico') }}</p>
+<p>Por la presente le comunico que desisto de mi contrato de venta del siguiente bien:</p>
+<p>Bien y número de pedido: …………………………<br>Pedido el / recibido el: …………………………<br>Nombre: …………………………<br>Dirección: …………………………<br>IBAN: …………………………<br>Fecha: ………………… Firma (solo en papel): …………………</p></div>
+</article>{% endblock %}

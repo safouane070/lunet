@@ -1,0 +1,8 @@
+# Celine, celine.com/en-nl men's sunglasses, read 2026-12-12. Same format as celine.txt; shape folder "unknown" = not read per frame
+EM004CMLB.GTU7~unknown~Metal Frame 29 Sunglasses~390~dbc6eeaf-7e2e-473a-941c-c58d845fed57:1 bc0b068b-78a1-49e9-8cf3-48503b2f9f0e:2 84be64e3-74d9-4c15-999b-8272afd213cf:3
+4S355CPLB.38NO~unknown~Black Frame 64 Sunglasses~360~0e8015be-cc39-4e65-a94c-cd230e0df543:1 f1331cf1-8c50-446a-9099-53ee4163b424:2 627d1d96-a741-40a3-8943-22432b82d7b7:3
+4S344CPMB.38NS~unknown~Black Frame 63 Sunglasses~420~568783aa-0092-4c0a-b26b-680846c5b36f:1 45aa1e2a-7544-4daa-84c9-4e9dc2332655:2 19323d20-5109-440d-b18c-418b8de9127b:3
+4S232CPLB.38NO~unknown~Black Frame 41 Sunglasses~360~a147fae9-a0d3-4704-b40e-c1384a8552cd:1 3bd86544-1629-47c3-a0db-5507193d9c9a:2 4a6d6b29-826c-4646-a923-cc3a1d2a358a:3
+4S335CPLB.38BL~unknown~Triomphe Men 01 Sunglasses~430~f74725da-dfd8-49fb-baa5-c4dc364296a1:1 27978d3a-5f21-4f2b-8b3b-bc80ad452206:2 802dbb20-84d3-43cb-a695-dfd69bd3e67c:3
+4S356CPLB.38NO~unknown~Black Frame 65 Sunglasses~360~b48a76c1-ec14-43c4-9026-2a733f8d95fa:1 5b338d77-5663-45b0-956d-a3891762397c:2 8dc6a389-3ff4-4ec8-9bf2-e03b97920e1d:3
+4S248CPLB.38NO~unknown~Black Frame 45 Sunglasses~380~f05d565d-e702-4e2f-8e68-d2552ae7eadc:1 70c81635-6235-4995-9696-6c17fa5c1f7d:2 4674ec2f-fbec-46b4-aa31-33f6529191b3:3

@@ -1,0 +1,8 @@
+# Miu Miu, miumiu.com/nl/en eyewear, read 2026-12-12; one colourway per model. code~name~EUR (same image CDN layout as Prada)
+SMUC07_E24S_FE81E_C_U062~Miu Miu Runway sunglasses~370
+SMUC53_S27T_FE10W_C_059~Miu Miu Runway sunglasses~370
+SMUC08_E24S_FE81E_C_U066~Miu Miu Runway sunglasses~370
+SMUC06_E24N_FE30Y_C_U069~Miu Miu Eyewear Collection sunglasses~350
+SMUD50_E21U_FE41G_C_050~Miu Miu Eyewear Collection sunglasses~370
+SMUD51_E21U_FE41G_C_028~Miu Miu Eyewear Collection sunglasses~370
+SMUD06_E14L_FE71F_C_U055~Miu Ombre sunglasses~360

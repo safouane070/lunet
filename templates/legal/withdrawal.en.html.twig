@@ -1,0 +1,22 @@
+{% extends 'base.html.twig' %}
+{% import 'partials/macros.html.twig' as ui %}
+{% block title %}Right of withdrawal — LUNET{% endblock %}
+{% block description %}A 14-day cooling-off period at LUNET: how to withdraw from your purchase, with the model form.{% endblock %}
+{% block body %}<article class="container prose legal">
+<h1>Right of withdrawal.</h1>
+<p class="legal-meta">Last updated: 13 December 2026</p>
+<h2>14-day cooling-off period</h2>
+<p>You may withdraw from your purchase within 14 days without giving a reason. The period starts on the day after you, or someone you name, received the frame.</p>
+<h2>How to tell us</h2>
+<p>Let us know within those 14 days that you are withdrawing, by email to {{ ui.fact(company.email, 'Email address') }} or with the model form below. Then send the frame back within 14 days to {{ ui.fact(company.address, 'Return address') }}.</p>
+<h2>The frame during the cooling-off period</h2>
+<p>You may try the frame on as you would in a shop. Return it undamaged, with the original case, box, cloth and all papers from the fashion house. If the frame was used more than needed to judge it, we may deduct the loss in value.</p>
+<h2>Refund</h2>
+<p>We refund the full amount, including the standard shipping costs, within 14 days of your notice, using the same payment method. We may wait to refund until we have received the frame or you show that you have sent it back. Return shipping is at your cost; please send it insured, as the frame remains at your risk until it reaches us.</p>
+<h2>Exception</h2>
+<p>If a frame is adapted at your request, for example with prescription lenses, the right of withdrawal does not apply to that custom work. We always tell you this before you order.</p>
+<h2>Model withdrawal form</h2>
+<div class="legal-form"><p>To: {{ ui.fact(company.name, 'Company name') }}, {{ ui.fact(company.address, 'Address') }}, {{ ui.fact(company.email, 'Email address') }}</p>
+<p>I hereby give notice that I withdraw from my contract for the sale of the following product:</p>
+<p>Product and order number: …………………………<br>Ordered on / received on: …………………………<br>Name: …………………………<br>Address: …………………………<br>IBAN: …………………………<br>Date: ………………… Signature (paper only): …………………</p></div>
+</article>{% endblock %}

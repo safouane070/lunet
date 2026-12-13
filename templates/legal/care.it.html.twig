@@ -1,0 +1,18 @@
+{% extends 'base.html.twig' %}
+{% import 'partials/macros.html.twig' as ui %}
+{% block title %}Cura, garanzia &amp; autenticità — LUNET{% endblock %}
+{% block description %}Da dove arrivano le montature LUNET, la tua garanzia e come prenderti cura dei tuoi occhiali da sole.{% endblock %}
+{% block body %}<article class="container prose legal">
+<h1>Cura, garanzia &amp; autenticità.</h1>
+<p class="legal-meta">Ultimo aggiornamento: 13 dicembre 2026</p>
+<h2>Autenticità</h2>
+<p>Ogni montatura arriva direttamente dalla maison o da uno dei suoi distributori ufficiali. La ricevi nuova e mai indossata, nella scatola e nell’astuccio originali della maison, con il panno e i documenti o il certificato che la maison include.</p>
+<h2>Garanzia</h2>
+<p>Hai la garanzia legale: una montatura deve fare ciò che puoi ragionevolmente aspettarti. Se compare un difetto di fabbricazione, scrivi a {{ ui.fact(company.email, 'Indirizzo e-mail') }} con il numero d’ordine e qualche foto. Ci occupiamo noi di riparazione, sostituzione o rimborso. La normale usura, i graffi dovuti all’uso e i danni da caduta non sono coperti.</p>
+<h2>Cura</h2>
+<ul><li>Pulisci le lenti con il panno dell’astuccio, oppure sciacquale sotto acqua tiepida con una goccia di sapone delicato e asciugale con il panno.</li><li>Non usare mai fazzoletti di carta, detergenti per vetri o alcol: graffiano le lenti e rovinano il trattamento.</li><li>Indossa e togli la montatura con due mani, così le aste mantengono la forma.</li><li>Riponila nell’astuccio quando non la indossi e non appoggiarla mai sulle lenti.</li><li>Non lasciarla in un’auto calda o sul cruscotto al sole: il calore può deformare l’acetato.</li></ul>
+<h2>Vestibilità</h2>
+<p>Una montatura è troppo larga o stringe dietro le orecchie? Qualsiasi ottico la regola in pochi minuti. Hai dubbi? Scrivici prima.</p>
+<h2>Domande</h2>
+<p>Scrivi a {{ ui.fact(company.email, 'Indirizzo e-mail') }}. Rispondiamo entro un giorno lavorativo.</p>
+</article>{% endblock %}

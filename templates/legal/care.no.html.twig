@@ -1,0 +1,18 @@
+{% extends 'base.html.twig' %}
+{% import 'partials/macros.html.twig' as ui %}
+{% block title %}Pleie, garanti &amp; ekthet — LUNET{% endblock %}
+{% block description %}Hvor LUNETs innfatninger kommer fra, garantien din og hvordan du tar vare på solbrillene.{% endblock %}
+{% block body %}<article class="container prose legal">
+<h1>Pleie, garanti &amp; ekthet.</h1>
+<p class="legal-meta">Sist oppdatert: 13. desember 2026</p>
+<h2>Ekthet</h2>
+<p>Hver innfatning kommer direkte fra motehuset eller fra en av dets offisielle distributører. Du får den ny og ubrukt, i motehusets originale eske og etui, med pusseklut og papirene eller sertifikatet huset legger ved.</p>
+<h2>Garanti</h2>
+<p>Du har den lovfestede reklamasjonsretten: en innfatning skal holde det du med rimelighet kan forvente. Oppdager du en produksjonsfeil, skriv til {{ ui.fact(company.email, 'E-postadresse') }} med ordrenummeret og noen bilder. Vi ordner da reparasjon, ombytte eller refusjon. Vanlig slitasje, riper fra bruk og skader etter fall dekkes ikke.</p>
+<h2>Pleie</h2>
+<ul><li>Rengjør glassene med kluten fra etuiet, eller skyll dem under lunkent vann med en dråpe mild såpe og tørk dem med kluten.</li><li>Bruk aldri papirservietter, glassrens eller sprit: det riper glassene og skader belegget.</li><li>Ta innfatningen på og av med begge hender, så stengene holder formen.</li><li>Oppbevar den i etuiet når du ikke bruker den, og legg den aldri ned på glassene.</li><li>Ikke la den ligge i en varm bil eller på dashbordet i solen: varme kan deformere acetat.</li></ul>
+<h2>Passform</h2>
+<p>Sitter en innfatning for løst, eller trykker den bak ørene? Alle optikere kan justere den på noen minutter. Usikker? Skriv til oss først.</p>
+<h2>Spørsmål</h2>
+<p>Skriv til {{ ui.fact(company.email, 'E-postadresse') }}. Vi svarer innen én virkedag.</p>
+</article>{% endblock %}

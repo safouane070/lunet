@@ -1,0 +1,62 @@
+# Dior, dior.com/nl_nl women's sunglasses listing, read 2026-12-12 in the user's Chrome. sku~title (nl) price EUR~image suffixes (assets.christiandior.com/is/image/diorprod/<SKU no _>_SBG_<suffix>)
+DBOWS1IXR_10A1~Dior Bow S1I Zwarte vierkante zonnebril 450,00~E03-1,E01,E08
+PTCDS1UXR_B0F1~Petit CD S1U Vierkante zonnebril met bruin kleurverloop 450,00~E03-4,E01-4
+PTCDS1UXR_E0D2~Petit CD S1U Vierkante zonnebril met bordeauxrood-naar-blauw kleurverloop 450,00~E03-2,E01-2,E08
+BOWPS1ISR_16A0~Dior Bow Precious S1I Vierkante zonnebril met zwarte tortoiselook 850,00~E03,E01
+DMEDR1IXR_10A1~Dior Médaillon R1I Zwarte ronde zonnebril 450,00~
+DMEDR1IXR_24A0~Dior Médaillon R1I Ronde zonnebril met bruine tortoiselook 450,00~E03-3
+DMEDR1IXR_95F0~Dior Médaillon R1I Ivoorkleurige ronde zonnebril 450,00~E03-1
+DMEDS1IXR_10A1~Dior Médaillon S1I Zwarte vierkante zonnebril 450,00~E03-1
+DCLVR2UXR_B0A0~Dior Clover R2U Ronde grijze zonnebril 520,00~E03
+DCLVR2UXR_B0A1~Dior Clover R2U Ronde zonnebril met grijs kleurverloop 520,00~E03
+DCLVR2UXR_B0AE~Dior Clover R2U Ronde zonnebril met grijs naar roze kleurverloop 520,00~E03-1
+DCLVR2UXR_B0G1~Dior Clover R2U Ronde zonnebril met paars kleurverloop 520,00~E03-2
+GLOWA1IXR_78A0~DiorGlow A1I Beige pilotenzonnebril met glittereffect 390,00~E03-1
+GLOWB3IXR_30A0~DiorGlow B3I Grijze vlinderzonnebril met glittereffect 390,00~E03-1
+NEWDB2IXR_10A1~New Dior B2I Zwarte ovale zonnebril 470,00~
+NEWDR2IXR_10A1~New Dior R2I Zwarte ronde zonnebril 470,00~E03-1
+NEWDB2IXR_26F1~New Dior B2I Ovale zonnebril in bruine tortoiselook 470,00~E03-1
+NEWDR2IXR_26F1~New Dior R2I Ronde zonnebril met bruine tortoiselook 470,00~E03-1
+NEWDR2IXR_40B2~New Dior R2I Transparant rozekleurige ronde zonnebril 470,00~E03-1
+NEWDB2IXR_35A0~New Dior B2I Transparant rode ovale zonnebril 470,00~E03-4
+DBLQS1IXR_10A1~Dior Oblique S1I Zwartglanzende vierkante zonnebril 450,00~E03
+DBLQS1IXR_20F0~Dior Oblique S1I Vierkante zonnebril met bruine tortoiselook 450,00~E03-1
+VERYM1UXR_40B1~VeryDior M1U Transparant roze maskerzonnebril 550,00~E03-2
+VERYM1UXR_10A0~VeryDior M1U Zwarte maskerzonnebril 550,00~E03
+VERYM1UXR_43B0~Dior Qixi VeryDior M1U Songe-roze maskerzonnebril 550,00~E03-1
+VERYM1UXR_95A0~VeryDior M1U Ivoorkleurige maskerzonnebril 550,00~E03-3
+DBOWA2UXR_B0O2~Dior Bow A2U Pilotenzonnebril met groen naar roze kleurverloop 650,00~
+DSYMA1UXR_B0A1~Dior Symbol A1U Pilotenzonnebril met grijs kleurverloop 500,00~E03-42
+DSYMA2UXR_J2A1~Dior Symbol Water Lily A2U Pilotenzonnebril met lichtgrijs kleurverloop 1.300,00~E03-1
+DBOWB1UXR_B0A2~Dior Bow B1U Ovale zonnebril met grijs naar roze kleurverloop 650,00~E03
+DBOWR2IXR_10A0~Dior Bow R2I Zwarte ovale zonnebril 450,00~E03-1
+DRIBS2IXR_10A0~DioRibbon S2I Zwarte rechthoekige zonnebril 350,00~
+DRIBS1IXR_10A1~DioRibbon S1I Zwarte vierkante zonnebril 350,00~E03-1
+GLOWB3IXR_10A0~DiorGlow B3I Zwartglanzende vlinderzonnebril 390,00~E03-1
+TWINS1IXR_16A1~Dior Twincolors S1I Vierkante zonnebril in glanzend zwart en transparant grijs 420,00~
+TWINA1IXR_99A1~Dior Twincolors A1I Glanzend witte en transparant kristalkleurige pilotenzonnebril 420,00~E03-4
+TWINA1IXR_16A1~Dior Twincolors A1I Pilotenzonnebril in glanzend zwart en transparant grijs 420,00~E03-1
+DINIS2IXR_10A1~Dior Initials S2I Zwarte vierkante zonnebril 470,00~
+DINIS2IXR_45A1~Dior Initials S2I Vierkante parelgrijze zonnebril 470,00~E03-1
+DINIS2IXR_24F1~Dior Initials S2I Vierkante zonnebril met bruine tortoiselook 470,00~E03-1
+DINIS1IXR_20F0~Dior Initials S1I Rechthoekige zonnebril in honingkleurige tortoiselook 470,00~E03-1
+DINIS1IXR_10A0~Dior Initials S1I Zwarte rechthoekige zonnebril 470,00~E03
+DBLQB1IXR_10A0~Dior Oblique B1I Zwartglanzende vlinderzonnebril 430,00~
+DBLQB2IXR_10A1~Dior Oblique B2I Zwarte vlinderzonnebril 430,00~E03
+PTCDA1UXR_B0F1~Petit CD A1U Pilotenzonnebril met bruin kleurverloop 450,00~
+PTCDB1UXR_D0A0~Petit CD B1U Ovale zonnebril met grijs kleurverloop 450,00~E03
+PTCDA1UXR_D0D2~Petit CD A1U Pilotenzonnebril met bordeauxrood naar blauw kleurverloop 450,00~E03
+PTCDB1UXR_E0M0~Petit CD B1U Lichtroze ovale zonnebril 450,00~E03
+DBOWR2IXR_20F0~Dior Bow R2I Ovale zonnebril in bruine tortoiselook 450,00~E03-1
+DCANR1UXR_B0A1~DiorCannage R1U Ovale zonnebril met grijs kleurverloop 430,00~E03
+DPFCB2IQR_17A1~DiorPacific B2I Zwarte vlinderzonnebril 390,00~E03-1
+DSGTB7IXR_10A1~DiorSignature B7I Zwarte vlinderzonnebril 490,00~E03
+NSGTB1UXR_10A0~DiorSignature B1U Zwarte vlinderzonnebril 490,00~E03-2
+30MTS8UXR_10A1~30Montaigne S8U Zwarte vierkante zonnebril 450,00~E03
+30MTB5UXR_10A0~30Montaigne B5U Zwarte vlinderzonnebril 450,00~E03-4
+DPFCB2IQR_10A1~DiorPacific B2I Zwarte vlinderzonnebril 390,00~E03
+DPFCB4IQR_10A1~DiorPacific B4I Zwarte ovale zonnebril 390,00~E03-1
+DPFCS2UQR_10A0~DiorPacific S2U Zwarte rechthoekige zonnebril 390,00~E03
+DSGTB8UXR_14A0~DiorSignature B8U Zwarte ovale zonnebril 490,00~E03
+DPFCR1IXR_10A0~DiorPacific R1I Zwarte ovale zonnebril 370,00~E03
+PTCDB1UXR_B0B0~Petit CD B1U Lichtblauwe ovale zonnebril 450,00~E03

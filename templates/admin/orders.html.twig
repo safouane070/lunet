@@ -1,0 +1,17 @@
+{% extends 'admin/base.html.twig' %}
+{% set section = 'orders' %}
+{% block title %}Bestellingen{% endblock %}
+{% block body %}
+<header class="admin-head"><div><p class="admin-eyebrow">Klanten</p><h1>Bestellingen</h1></div><p class="admin-count">{{ orders|filter(o => o.status == 'paid')|length }} betaald · {{ orders|length }} totaal</p></header>
+{% for o in orders %}{% set c = o.customer %}
+<article class="admin-card admin-enquiry">
+  <header class="admin-card-head"><div><h2>{{ c.name }} <span class="mono">{{ o.number }}</span></h2><p><a href="mailto:{{ o.email }}">{{ o.email }}</a>{% if c.phone %} · {{ c.phone }}{% endif %}</p></div><div><strong>{{ o.status == 'paid' ? 'Betaald' : 'Niet betaald (' ~ o.status ~ ')' }}</strong> · € {{ (o.total_cents / 100)|number_format(2, ',', '.') }}<br><time datetime="{{ o.created_at }}">{{ o.created_at|date('d-m-Y H:i') }}</time></div></header>
+  <p class="admin-enquiry-message">{{ c.street }}, {{ c.postcode }} {{ c.city }}, {{ c.country }}{% if o.payment_id %} · Mollie <span class="mono">{{ o.payment_id }}</span>{% endif %}</p>
+  <ul class="admin-enquiry-products">{% for line in o.lines %}
+    <li><a href="{{ path('admin_product', {id: line.id}) }}"><span class="admin-thumb is-small">{% if line.image %}<img src="{{ line.image }}" alt="" width="40" height="40">{% endif %}</span><span><strong>{{ line.brand }}</strong> {{ line.name }}{% if line.model %} ({{ line.model }}){% endif %} · € {{ (line.price_cents / 100)|number_format(0, ',', '.') }}</span></a></li>
+  {% endfor %}</ul>
+</article>
+{% else %}
+<div class="admin-card"><p class="admin-empty">Nog geen bestellingen. Ze verschijnen hier zodra iemand afrekent.</p></div>
+{% endfor %}
+{% endblock %}

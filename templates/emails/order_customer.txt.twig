@@ -1,0 +1,20 @@
+{% autoescape false %}{% set l = order.locale %}{{ 'Hello %name%,'|trans({'%name%': order.customer.name}, 'messages', l) }}
+
+{{ 'Thank you for your order. Your payment has been received and we are preparing your frame for insured delivery.'|trans({}, 'messages', l) }}
+
+{{ 'Order number'|trans({}, 'messages', l) }}: {{ order.number }}
+
+{% for line in order.lines %}- {{ line.brand }} {{ line.name|trans({}, 'messages', l) }} — € {{ (line.price_cents / 100)|number_format(2, ',', '.') }}
+{% endfor %}
+{{ 'Total'|trans({}, 'messages', l) }}: € {{ (order.total_cents / 100)|number_format(2, ',', '.') }}
+
+{{ 'Delivery address'|trans({}, 'messages', l) }}:
+{{ order.customer.name }}
+{{ order.customer.street }}
+{{ order.customer.postcode }} {{ order.customer.city }}, {{ order.customer.country }}
+
+{{ 'You have 14 days to change your mind:'|trans({}, 'messages', l) }} {{ url('legal', {page: 'withdrawal', lang: l}) }}
+{{ 'Your order:'|trans({}, 'messages', l) }} {{ url('order', {token: order.token, lang: l}) }}
+
+LUNET
+{% endautoescape %}

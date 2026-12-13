@@ -1,0 +1,14 @@
+.github
+.git
+.claude
+.env.local
+.env.*.local
+node_modules
+vendor
+var
+assets/products
+tryon-export
+tests
+docs
+scripts
+**/__pycache__

@@ -1,0 +1,7 @@
+# Celine, celine.com/en-nl women's sunglasses, read 2026-12-12. sku~shape folder~name~EUR~image uuid:index (https://image.celine.com/asset/<uuid>/<SKU with - for .>_<index>_*.jpg)
+EP000CPLB.19TR~mask~Katz Sunglasses~380~6ad3b0ba-4190-48fb-b84d-cee50ccf7e0a:1 5ca34ecd-ff19-4879-8f2b-3604a71e676e:2 699ffee6-8bba-4194-862c-a6c5e48f2fc6:3
+4S350CMLB.38NO~mask~Morning Shade Sunglasses~490~20dae0da-4126-4113-8935-4ce60c3a5715:1 317c1435-80bc-45fc-aab6-1243826c4d4a:2 4b3fdd66-1e46-4986-b187-b00fc8c2dea4:3
+4S345CPLB.31OV~round~Disc Sunglasses~420~2abd4253-99d7-424f-abb0-c1bc657ea07f:1 d5faba43-a257-42c7-9929-297121bc9bc4:2 e4f19b6f-d5a5-4cb8-9b44-e68a08d56f95:3
+EM000CPLB.38NO~rectangular~Zip Sunglasses~360~d63f5171-e8ec-4b27-9710-9a9e6520c6f8:1 b17ca92f-8c92-4665-b5c4-033aefa41530:2 3b7cebfa-9593-4776-8a62-3bd1e0f05c51:3
+EP004CPLB.38NO~graphic~Boom Sunglasses~460~9030ca65-abf8-4f2d-81f7-e76ab0f1819f:1 e7104fe3-bfe3-4cc2-b389-363db4b4c660:2 94cc8380-85f1-4ac2-812c-2971fe1dd0d7:3
+EM002CMLB.GUE6~round~Jop Sunglasses~420~38f1f5d4-04cc-4a2d-a7eb-340d3ef0cd89:1 4d422206-0e48-478c-8092-0bb19c598952:2 d3d9cdb2-2fed-448f-9cb0-0bb6f1a8a116:3

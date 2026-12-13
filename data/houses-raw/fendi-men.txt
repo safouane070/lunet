@@ -1,0 +1,19 @@
+# Fendi, fendi.com/nl-en men's sunglasses (31 listed, one colourway per model), read 2026-12-12. Same format as fendi.txt
+FOL613V1TF1NYC~line-gold-coloured-metal-sunglasses~350
+FOL617V1TF1WW7~line-gold-coloured-metal-sunglasses~350
+FOL616V1TF1NYV~line-gold-coloured-metal-sunglasses~350
+FOL615V1PF1YRJ~screen-black-acetate-sunglasses~320
+FOL614V1PF1N5W~five-sisters-black-acetate-sunglasses~390
+FOL609V1PF1YBF~screen-black-acetate-sunglasses~320
+FOL611V1PF1YBF~five-sisters-black-acetate-sunglasses~390
+FOL610V1PF1YBF~five-sisters-black-acetate-sunglasses~390
+FOL612V1TF1Y8F~eclipse-palladium-coloured-metal-sunglasses~420
+FOL586V1TF1XKN~sky-ruthenium-coloured-metal-sunglasses~390
+FOL594V1TF13AP~sky-gold-coloured-metal-sunglasses~390
+FOL603V1WF1WSO~sky-transparent-acetate-and-gold-coloured-metal-sunglasses~390
+FOL601V1TF1NYN~sky-gold-coloured-metal-sunglasses~390
+FOL577V1TF1S9I~sky-gold-coloured-metal-sunglasses~390
+FOL524AGFNF1GT4~sky-fashion-show-sunglasses~420
+FOL553V1TF1NYC~sky-gold-coloured-metal-sunglasses~390
+FOL531V1TF0M7X~sky-black-sunglasses~390
+FOL512AHFEF1F6M~travel-palladium-coloured-sunglasses~400

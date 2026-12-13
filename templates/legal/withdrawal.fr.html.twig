@@ -1,0 +1,22 @@
+{% extends 'base.html.twig' %}
+{% import 'partials/macros.html.twig' as ui %}
+{% block title %}Droit de rétractation — LUNET{% endblock %}
+{% block description %}Un délai de rétractation de 14 jours chez LUNET : comment vous rétracter, avec le formulaire type.{% endblock %}
+{% block body %}<article class="container prose legal">
+<h1>Droit de rétractation.</h1>
+<p class="legal-meta">Dernière mise à jour : 13 décembre 2026</p>
+<h2>Délai de rétractation de 14 jours</h2>
+<p>Vous pouvez vous rétracter de votre achat dans un délai de 14 jours sans avoir à motiver votre décision. Ce délai court à compter du lendemain du jour où vous, ou un tiers désigné par vous, avez reçu la monture.</p>
+<h2>Comment nous prévenir</h2>
+<p>Informez-nous dans ces 14 jours que vous vous rétractez, par e-mail à {{ ui.fact(company.email, 'Adresse e-mail') }} ou au moyen du formulaire type ci-dessous. Renvoyez ensuite la monture dans les 14 jours à {{ ui.fact(company.address, 'Adresse de retour') }}.</p>
+<h2>La monture pendant le délai de rétractation</h2>
+<p>Vous pouvez essayer la monture comme vous le feriez en boutique. Renvoyez-la en bon état, avec l’étui d’origine, la boîte, la chiffonnette et tous les documents de la maison de mode. Si la monture a été utilisée au-delà de ce qui est nécessaire pour l’évaluer, nous pouvons déduire la dépréciation.</p>
+<h2>Remboursement</h2>
+<p>Nous remboursons l’intégralité du montant, frais de livraison standard compris, dans les 14 jours suivant votre notification, par le même moyen de paiement. Nous pouvons différer le remboursement jusqu’à réception de la monture ou jusqu’à ce que vous ayez fourni une preuve d’expédition. Les frais de retour sont à votre charge ; envoyez-la assurée, car la monture voyage à vos risques jusqu’à sa réception.</p>
+<h2>Exception</h2>
+<p>Si une monture est adaptée à votre demande, par exemple avec des verres correcteurs, le droit de rétractation ne s’applique pas à ce travail sur mesure. Nous vous le signalons toujours avant la commande.</p>
+<h2>Formulaire type de rétractation</h2>
+<div class="legal-form"><p>À l’attention de : {{ ui.fact(company.name, 'Nom de la société') }}, {{ ui.fact(company.address, 'Adresse') }}, {{ ui.fact(company.email, 'Adresse e-mail') }}</p>
+<p>Je vous notifie par la présente ma rétractation du contrat portant sur la vente du bien ci-dessous :</p>
+<p>Bien et numéro de commande : …………………………<br>Commandé le / reçu le : …………………………<br>Nom : …………………………<br>Adresse : …………………………<br>IBAN : …………………………<br>Date : ………………… Signature (sur papier uniquement) : …………………</p></div>
+</article>{% endblock %}

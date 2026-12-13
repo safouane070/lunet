@@ -1,0 +1,34 @@
+{% extends 'base.html.twig' %}
+{% import 'partials/macros.html.twig' as ui %}
+{% macro field(name, label, values, errors, attrs = '', optional = false) %}<div class="field"><label for="{{ name }}">{{ label|trans }}{% if optional %} <span>{{ '(optional)'|trans }}</span>{% endif %}</label><input id="{{ name }}" name="{{ name }}" value="{{ values[name] }}" {{ attrs|raw }}{% if errors[name] is defined %} aria-invalid="true" aria-describedby="{{ name }}-error"{% endif %}>{% if errors[name] is defined %}<span class="field-error" id="{{ name }}-error">{{ errors[name]|trans }}</span>{% endif %}</div>{% endmacro %}
+{% import _self as f %}
+{% block title %}{{ 'Checkout — LUNET'|trans }}{% endblock %}
+{% block body %}
+{# No online method for this amount (Mollie limits differ per method): say so before the customer fills anything in. #}
+{% set blocked = ready and not methodsFailed and not methods %}
+<div class="container selection-page checkout-page"><div class="breadcrumb"><a href="{{ path('bag') }}">{{ 'Shopping bag'|trans }}</a><span>/</span><span>{{ 'Checkout'|trans }}</span></div>
+<div class="collection-heading"><div><h1>{{ 'Checkout'|trans }}</h1></div></div>
+<div class="selection-layout"><div>
+{% if blocked %}<div class="notice" role="status">{{ 'This amount cannot be paid online. Email us and we will arrange payment personally.'|trans }}{% if company.email %} <a href="mailto:{{ company.email }}">{{ company.email }}</a>{% endif %}</div>
+{% else %}<form method="post" action="{{ path('checkout') }}" class="inquiry-form checkout-form" novalidate><input type="hidden" name="_token" value="{{ csrf_token('bag') }}">
+{% if errors %}<div class="form-summary" role="alert" tabindex="-1" data-error-summary><strong>{{ 'Please check your details.'|trans }}</strong><ul>{% for error in errors %}<li>{{ error|trans }}</li>{% endfor %}</ul></div>{% endif %}
+<h2>{{ 'Your details'|trans }}</h2>
+{{ f.field('email', 'Email address', values, errors, 'type="email" autocomplete="email" required maxlength="254"') }}
+{{ f.field('name', 'Full name', values, errors, 'autocomplete="name" required maxlength="100"') }}
+{{ f.field('phone', 'Phone', values, errors, 'type="tel" autocomplete="tel" maxlength="30"', true) }}
+<h2>{{ 'Delivery address'|trans }}</h2>
+{{ f.field('street', 'Street and house number', values, errors, 'autocomplete="street-address" required maxlength="120"') }}
+<div class="field-row">{{ f.field('postcode', 'Postcode', values, errors, 'autocomplete="postal-code" required maxlength="8"') }}{{ f.field('city', 'Town or city', values, errors, 'autocomplete="address-level2" required maxlength="80"') }}</div>
+<div class="field"><label for="country">{{ 'Country'|trans }}</label><select id="country" name="country" autocomplete="country">{% for code, name in countries %}<option value="{{ code }}" {{ values.country == code ? 'selected' }}>{{ name }}</option>{% endfor %}</select></div>
+<label class="consent"><input type="checkbox" name="terms" value="1" required {{ values.terms ? 'checked' }} {{ errors.terms is defined ? 'aria-invalid="true"' }}><span>{{ 'I accept the'|trans }} <a href="{{ path('legal', {page: 'terms'}) }}" target="_blank">{{ 'terms and conditions'|trans }}</a> {{ 'and have read the'|trans }} <a href="{{ path('privacy') }}" target="_blank">{{ 'privacy statement'|trans }}</a>.</span></label>
+<button class="button button-dark button-full" type="submit">{{ 'Continue to payment'|trans }} · <span translate="no">{{ ui.euros(total) }}</span> {{ ui.icon('arrow') }}</button>
+<p class="muted checkout-note">{{ 'You choose how to pay on the secure Mollie page.'|trans }}</p>
+</form>{% endif %}
+</div>
+<aside class="inquiry-panel order-summary"><h2>{{ 'Your order'|trans }}</h2>
+<ul class="summary-items">{% for line in lines %}<li>{% if line.image %}<img src="{{ line.image }}" alt="" width="64" height="64">{% endif %}<span><strong translate="no">{{ line.brand }}</strong> {{ line.name|trans }}</span><span translate="no">{{ ui.euros(line.price_cents) }}</span></li>{% endfor %}</ul>
+<dl class="summary-lines"><div><dt>{{ 'Insured shipping'|trans }}</dt><dd>{{ 'Free'|trans }}</dd></div><div class="summary-total"><dt>{{ 'Total'|trans }}</dt><dd translate="no">{{ ui.euros(total) }}</dd></div></dl>
+<p class="muted">{{ 'Including VAT.'|trans }}</p>
+{% if methods %}<ul class="pay-methods" aria-label="{{ 'Payment methods'|trans }}">{% for m in methods %}<li title="{{ m.description }}">{% if m.image %}<img src="{{ m.image }}" alt="{{ m.description }}" width="32" height="24" loading="lazy">{% else %}{{ m.description }}{% endif %}</li>{% endfor %}</ul>{% endif %}
+{% include 'checkout/_promise.html.twig' %}</aside></div>
+</div>{% endblock %}

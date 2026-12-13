@@ -1,0 +1,16 @@
+{% extends 'base.html.twig' %}
+{% import 'partials/macros.html.twig' as ui %}
+{% block title %}Versand &amp; Rückgabe — LUNET{% endblock %}
+{% block description %}Wie LUNET Ihre Brille versendet und wie Sie sie zurückgeben.{% endblock %}
+{% block body %}<article class="container prose legal">
+<h1>Versand &amp; Rückgabe.</h1>
+<p class="legal-meta">Zuletzt aktualisiert: 13. Dezember 2026</p>
+<h2>Versand</h2>
+<p>Wir liefern in alle 27 EU-Mitgliedstaaten. Jede Brille wird in der Originalverpackung des Modehauses versendet, versichert und mit Sendungsverfolgung; bei der Zustellung ist eine Unterschrift erforderlich. Der Versand ist immer kostenlos.</p>
+<h2>Bei der Zustellung</h2>
+<p>Prüfen Sie das Paket bei Erhalt. Ist es beschädigt oder stimmt etwas nicht, schreiben Sie uns bitte so schnell wie möglich, am besten innerhalb von 48 Stunden, an {{ ui.fact(company.email, 'E-Mail-Adresse') }}, mit Fotos des Kartons und der Brille. Ihre gesetzlichen Rechte bleiben davon unberührt.</p>
+<h2>Rückgabe</h2>
+<p>Sie haben ein Widerrufsrecht von 14 Tagen. Teilen Sie uns Ihren Widerruf per E-Mail mit und senden Sie die Brille innerhalb von 14 Tagen vollständig und unbeschädigt zurück. Alle Schritte und das Muster-Widerrufsformular finden Sie unter <a href="{{ path('legal', {page: 'withdrawal'}) }}">Widerrufsrecht</a>.</p>
+<h2>Fragen</h2>
+<p>Schreiben Sie an {{ ui.fact(company.email, 'E-Mail-Adresse') }}{% if company.phone %} oder rufen Sie {{ company.phone }} an{% endif %}. Wir antworten werktags innerhalb eines Tages.</p>
+</article>{% endblock %}

@@ -1,0 +1,22 @@
+{% extends 'base.html.twig' %}
+{% import 'partials/macros.html.twig' as ui %}
+{% block title %}Diritto di recesso — LUNET{% endblock %}
+{% block description %}Un periodo di recesso di 14 giorni da LUNET: come recedere dall’acquisto, con il modulo tipo.{% endblock %}
+{% block body %}<article class="container prose legal">
+<h1>Diritto di recesso.</h1>
+<p class="legal-meta">Ultimo aggiornamento: 13 dicembre 2026</p>
+<h2>Recesso entro 14 giorni</h2>
+<p>Puoi recedere dal tuo acquisto entro 14 giorni senza indicarne il motivo. Il periodo decorre dal giorno successivo a quello in cui tu, o una persona da te indicata, avete ricevuto la montatura.</p>
+<h2>Come comunicarcelo</h2>
+<p>Comunicaci entro questi 14 giorni che intendi recedere, via e-mail a {{ ui.fact(company.email, 'Indirizzo e-mail') }} oppure con il modulo tipo qui sotto. Poi rispedisci la montatura entro 14 giorni a {{ ui.fact(company.address, 'Indirizzo per il reso') }}.</p>
+<h2>La montatura durante il periodo di recesso</h2>
+<p>Puoi provare la montatura come faresti in negozio. Restituiscila integra, con astuccio originale, scatola, panno e tutti i documenti della maison. Se la montatura è stata usata più di quanto necessario per valutarla, possiamo addebitare la diminuzione di valore.</p>
+<h2>Rimborso</h2>
+<p>Rimborsiamo l’intero importo, comprese le spese di spedizione standard, entro 14 giorni dalla tua comunicazione, con lo stesso mezzo di pagamento. Possiamo sospendere il rimborso fino al ricevimento della montatura o finché non dimostri di averla rispedita. Le spese di restituzione sono a tuo carico; spediscila assicurata, perché la montatura viaggia a tuo rischio fino a quando non arriva da noi.</p>
+<h2>Eccezione</h2>
+<p>Se una montatura viene adattata su tua richiesta, ad esempio con lenti graduate, il diritto di recesso non si applica a questa lavorazione su misura. Te lo segnaliamo sempre prima dell’ordine.</p>
+<h2>Modulo tipo di recesso</h2>
+<div class="legal-form"><p>Destinatario: {{ ui.fact(company.name, 'Ragione sociale') }}, {{ ui.fact(company.address, 'Indirizzo') }}, {{ ui.fact(company.email, 'Indirizzo e-mail') }}</p>
+<p>Con la presente notifico il recesso dal mio contratto di vendita del seguente bene:</p>
+<p>Bene e numero d’ordine: …………………………<br>Ordinato il / ricevuto il: …………………………<br>Nome: …………………………<br>Indirizzo: …………………………<br>IBAN: …………………………<br>Data: ………………… Firma (solo su carta): …………………</p></div>
+</article>{% endblock %}
