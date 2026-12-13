@@ -47,13 +47,15 @@ final class ShopController extends AbstractController
         $list = static fn (string $key): array => array_values(array_filter((array) ($request->query->all()[$key] ?? []), 'is_string'));
         $brand = $list('merk');
         $audiences = array_values(array_unique(array_intersect($list('gender'), ['men', 'women', 'unisex'])));
-        $shape = mb_substr($request->query->getString('vorm'), 0, 30);
-        $search = mb_substr(trim($request->query->getString('q')), 0, 100);
-        $sort = $request->query->getString('sort', 'selection');
-        $previewOnly = $request->query->getBoolean('preview');
-        $material = in_array($m = $request->query->getString('materiaal'), Catalog::MATERIALS, true) ? $m : '';
-        $colour = in_array($c = $request->query->getString('kleur'), Catalog::COLOURS, true) ? $c : '';
-        $price = array_key_exists($pr = $request->query->getString('prijs'), Catalog::PRICE_RANGES) ? $pr : '';
+        // A garbled or hand-edited value (?pagina=abc, ?vorm[]=Round) is ignored instead of answered with a 400 page.
+        $one = static fn (string $key, string $default = ''): string => is_string($v = $request->query->all()[$key] ?? $default) ? $v : $default;
+        $shape = mb_substr($one('vorm'), 0, 30);
+        $search = mb_substr(trim($one('q')), 0, 100);
+        $sort = $one('sort', 'selection');
+        $previewOnly = filter_var($one('preview'), FILTER_VALIDATE_BOOL);
+        $material = in_array($m = $one('materiaal'), Catalog::MATERIALS, true) ? $m : '';
+        $colour = in_array($c = $one('kleur'), Catalog::COLOURS, true) ? $c : '';
+        $price = array_key_exists($pr = $one('prijs'), Catalog::PRICE_RANGES) ? $pr : '';
         $products = $this->catalog->filter($brand, $shape, $search, $sort, $audiences, $material, $colour, $price);
         $facetProducts = $this->catalog->filter(shape: $shape, search: $search, audiences: $audiences, material: $material, colour: $colour, price: $price);
         // Each facet counts what its options would show with every other active filter applied.
@@ -69,7 +71,7 @@ final class ShopController extends AbstractController
         }
         $brandCounts = array_count_values(array_column($facetProducts, 'brand'));
         $pages = max(1, (int) ceil(count($products) / 24));
-        $page = min($pages, max(1, $request->query->getInt('pagina', 1)));
+        $page = min($pages, max(1, (int) filter_var($one('pagina', '1'), FILTER_VALIDATE_INT, ['options' => ['default' => 1]])));
         return $this->render('collection.html.twig', [
             'products' => array_slice($products, ($page - 1) * 24, 24),
             'total' => count($products), 'brands' => array_replace(array_fill_keys(array_keys($this->catalog->brands()), 0), $brandCounts),

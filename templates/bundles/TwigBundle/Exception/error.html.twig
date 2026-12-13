@@ -1,0 +1,4 @@
+{# Every error other than 404 (an expired form, a server fault): the shop's own page with a way back, never the framework's. #}
+{% extends 'base.html.twig' %}
+{% block title %}LUNET{% endblock %}
+{% block body %}<section class="container confirmation"><h1>{{ 'Try again'|trans }}</h1><p>{{ 'Refresh the page and try again.'|trans }}</p><a class="button button-dark" href="{{ path('collection') }}">{{ 'Back to the collection'|trans }}</a></section>{% endblock %}
