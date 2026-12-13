@@ -47,7 +47,7 @@ final class CheckoutController extends AbstractController
     {
         $this->guard($request);
         $product = $this->catalog->find($id);
-        if (!$product || ($product['price'] ?? null) === null) { throw $this->createNotFoundException(); }
+        if (!self::forSale($product)) { throw $this->createNotFoundException(); }
         $bag = $request->getSession()->get('bag', []);
         if (!in_array($id, $bag, true)) {
             if (count($bag) >= self::MAX_ITEMS) { $this->addFlash('notice', 'Your bag holds up to 12 frames.'); }
@@ -152,10 +152,16 @@ final class CheckoutController extends AbstractController
         $lines = [];
         foreach ($request->getSession()->get('bag', []) as $id) {
             $p = $this->catalog->find($id);
-            if (!$p || ($p['price'] ?? null) === null) { continue; }
+            if (!self::forSale($p)) { continue; }  // a frame hidden after it was added leaves the bag
             $lines[] = ['id' => $p['id'], 'brand' => $p['brand'], 'name' => $p['name'], 'model' => $p['model'] ?? null, 'price_cents' => (int) $p['price'] * 100, 'image' => $p['images'][0]['small'] ?? null];
         }
         return [$lines, array_sum(array_column($lines, 'price_cents'))];
+    }
+
+    /** Only what the shop shows can be bought: a hidden frame (sold, or never for sale) is refused like an unknown one. */
+    public static function forSale(?array $product): bool
+    {
+        return $product !== null && !($product['hidden'] ?? false) && ($product['price'] ?? null) !== null;
     }
 
     private function startPayment(array $order, Request $request): ?string

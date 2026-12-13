@@ -118,4 +118,7 @@ foreach (['NL' => '1017 AB', 'BE' => '1000', 'DE' => '10115', 'FR' => '75001', '
     check((bool) preg_match($eu[$code], $postcode), "Postcode $postcode accepted for $code");
 }
 check(!preg_match($eu['NL'], '10115') && !preg_match($eu['DE'], '1017 AB'), 'A postcode from another country is refused');
+// Hidden frames (sold, or the 3D references) cannot be bought: the bag refuses them like unknown ones.
+$hiddenFrames = array_filter($catalog->all(), static fn (array $p): bool => $p['hidden'] ?? false);
+check($hiddenFrames && !array_filter($hiddenFrames, \App\Controller\CheckoutController::forSale(...)) && array_all($catalog->filter(), \App\Controller\CheckoutController::forSale(...)) && !\App\Controller\CheckoutController::forSale(null), 'Only frames for sale can go in the bag');
 echo "ALL CATALOG CHECKS PASSED\n";
