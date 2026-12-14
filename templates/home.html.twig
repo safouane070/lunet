@@ -16,8 +16,8 @@
       <a class="label-link" href="{{ path('collection', {gender:['women']}) }}">{{ 'Women'|trans }}</a>
       <a class="label-link" href="{{ path('collection', {gender:['men']}) }}">{{ 'Men'|trans }}</a>
     </div>
-    {# Frames worn in the hero (data/home.json "hero"): Clash octagon ESW00834 in summer-1/3, precious Panthère ESP00026 in summer-2. #}
-    {% if hero %}<p class="hero-pictured">{{ 'In the picture'|trans }}:{% for frame in hero %} <a class="label-link" href="{{ path('product', {id: frame.id}) }}" translate="no">{{ frame.name }}</a>{% if not loop.last %}<span class="sep" aria-hidden="true"> ·</span>{% endif %}{% endfor %}</p>{% endif %}
+    {# Frames worn in the hero (data/home.json "hero"): Clash octagon ESW00834 in summer-1/3, precious Panthère ESP00026 in summer-2. Mobile shows summer-1 only, so it credits only the first frame. #}
+    {% if hero %}<p class="hero-pictured">{{ 'In the picture'|trans }}:{% for frame in hero %}{% if loop.first %} <a class="label-link" href="{{ path('product', {id: frame.id}) }}" translate="no">{{ frame.name }}</a>{% else %}<span class="is-wide-only"><span class="sep" aria-hidden="true">· </span><a class="label-link" href="{{ path('product', {id: frame.id}) }}" translate="no">{{ frame.name }}</a></span>{% endif %}{% endfor %}</p>{% endif %}
   </div>
 </section>
 

@@ -315,7 +315,7 @@ mark.todo{background:#fde8c8;color:#7a3e00;padding:0 .3em;border-radius:3px}
 .campaign-band-copy .hero-kicker{display:block;margin-bottom:12px}
 .campaign-band h2{margin:0;font-family:var(--serif);font-weight:400;font-size:clamp(40px,4.6vw,76px);line-height:1;letter-spacing:-.01em}
 /* Phones: no crop at all; the whole 16:9 picture (both hands, the full frame) is the point. */
-@media(max-width:760px){.campaign-band img{aspect-ratio:16/9}.campaign-band-copy{flex-direction:column;align-items:flex-start}.campaign-band h2{font-size:40px}}
+@media(max-width:760px){.campaign-band img{aspect-ratio:4/3;object-position:50% 30%}.campaign-band-copy{flex-direction:column;align-items:flex-start}.campaign-band h2{font-size:40px}}
 
 /* Header counts appear only once something is saved; under 375px the language switch shows just its flag so the header fits. */
 .selection-count[hidden]{display:none}
@@ -353,4 +353,4 @@ h1,h2{overflow-wrap:break-word;hyphens:auto}
 .legal li{font-size:14px;line-height:1.8;color:#6b645a;margin-bottom:6px}
 @media(max-width:760px){.legal li{font-size:13px}}
 /* Mobile hero links: CTA on its own row, Women and Men together, the pictured frames in a tidy centred column */
-@media(max-width:760px){.home-hero .hero-actions{gap:6px 26px}.home-hero .hero-actions::before{content:"";flex-basis:100%;order:1}.home-hero .hero-actions>a:not(.hero-cta){order:2}.home-hero .hero-pictured{flex-direction:column;gap:0;margin-top:14px}.home-hero .hero-pictured .label-link{min-height:36px}}
+@media(max-width:760px){.home-hero .hero-actions{gap:6px 26px}.home-hero .hero-actions::before{content:"";flex-basis:100%;order:1}.home-hero .hero-actions>a:not(.hero-cta){order:2}.home-hero .hero-pictured{gap:0 .5em;margin-top:14px}.home-hero .hero-pictured .is-wide-only{display:none}.home-hero .hero-pictured .label-link{min-height:36px}}
