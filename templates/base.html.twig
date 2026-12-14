@@ -25,7 +25,7 @@
   <link rel="preload" href="/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/bodoni-moda.woff2" as="font" type="font/woff2" crossorigin>
   {# Bump a file's number after editing it. In prod the Dockerfile joins these five, in this order, into site.css: one request instead of five. #}
-  {% set stylesheets = {styles: 3, atelier: 4, finish: 8, studio: 5, gallery: 94} %}
+  {% set stylesheets = {styles: 3, atelier: 4, finish: 8, studio: 5, gallery: 95} %}
   {% if app.environment == 'prod' %}<link rel="stylesheet" href="/site.css?v={{ stylesheets|join('.') }}">
   {% else %}{% for file, v in stylesheets %}<link rel="stylesheet" href="/{{ file }}.css?v={{ v }}">
   {% endfor %}{% endif %}
