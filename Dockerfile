@@ -19,8 +19,10 @@ COPY . .
 RUN composer dump-autoload --no-dev --classmap-authoritative \
  && php bin/console cache:clear \
  && php bin/console assets:install public \
- && cat public/styles.css public/atelier.css public/finish.css public/studio.css public/gallery.css > public/site.css \
+ && php -r 'require "vendor/autoload.php"; new App\Service\Catalog("/app");' \
+ && cat public/styles.css public/atelier.css public/finish.css public/gallery.css > public/site.css \
  && chown -R www-data:www-data var data
 
+COPY docker/php.ini /usr/local/etc/php/conf.d/lunet.ini
 COPY docker/apache.conf /etc/apache2/sites-available/000-default.conf
 RUN echo 'Listen ${PORT}' > /etc/apache2/ports.conf

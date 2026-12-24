@@ -89,6 +89,7 @@ document.querySelectorAll('[data-gallery]').forEach((gallery) => {
   const thumbs = [...gallery.querySelectorAll('[data-image]')];
   const show = (button) => {
     const visible = thumbs.filter((thumb) => !thumb.hidden);
+    main.srcset = button.dataset.srcset ?? ''; // first, or the browser also fetches the large file
     main.src = button.dataset.image;
     main.classList.toggle('is-packshot', button.dataset.image.includes('/packshots/'));
     main.alt = `${gallery.dataset.photoLabel} ${visible.indexOf(button) + 1}`;

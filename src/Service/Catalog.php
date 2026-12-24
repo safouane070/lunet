@@ -12,19 +12,22 @@ final class Catalog
 
     public function __construct(#[Autowire('%kernel.project_dir%')] string $projectDir)
     {
-        // Building the catalogue takes ~250 ms; keep the result serialized (8 ms to load) until any input changes.
+        // Building the catalogue takes ~250 ms; keep the result as a PHP file until any input changes. OPcache holds that array
+        // in shared memory, so loading it costs next to nothing (unserializing it took ~3 ms on every page).
         $inputs = array_filter(array_map(static fn (string $f): string => $projectDir.'/'.$f, ['catalog.json', 'var/media.json', 'data/frame-looks.json',
             'data/packshots.json', 'data/packshot-rejects.json', 'data/gallery.json', 'data/cartier-official.json', 'data/houses-official.json', 'data/overrides.json', 'data/designer-frames.json', 'data/glassesdb.json', 'data/tryon-families.json', 'data/list-prices.json']), 'is_file');
-        $cache = $projectDir.'/var/catalog/'.md5(implode('|', array_map(static fn (string $f): string => $f.filemtime($f), [...$inputs, __FILE__]))).'.ser';
-        if (is_file($cache)) {
-            $this->products = unserialize(file_get_contents($cache), ['allowed_classes' => false]);
+        $cache = $projectDir.'/var/catalog/'.md5(implode('|', array_map(static fn (string $f): string => $f.filemtime($f), [...$inputs, __FILE__]))).'.php';
+        // Another request may drop this file between the check and the include: then simply build again.
+        $cached = is_file($cache) ? @include $cache : null;
+        if (is_array($cached)) {
+            $this->products = $cached;
             return;
         }
         $this->products = self::build($projectDir);
         @mkdir(dirname($cache), 0775, true);
-        array_map('unlink', glob(dirname($cache).'/*.ser') ?: []);  // drop caches of older data
+        array_map('unlink', glob(dirname($cache).'/*.{ser,php}', GLOB_BRACE) ?: []);  // drop caches of older data
         $temp = $cache.'.'.bin2hex(random_bytes(4));
-        file_put_contents($temp, serialize($this->products));
+        file_put_contents($temp, '<?php return '.var_export($this->products, true).";\n");
         rename($temp, $cache);
     }
 
@@ -145,8 +148,18 @@ final class Catalog
         foreach ($products as $id => $product) {
             $products[$id]['tryOn'] = self::tryOnMatch($product['fit'] ?? [], $product['brand'], (string) $id, $frames, $families);
             $products[$id]['tryOnReady'] = $products[$id]['tryOn'] !== null;
+            $products[$id]['images'] = array_map(static fn (array $image): array => self::withMedium($image, $projectDir), $product['images']);
+            // Folding accents is the slow part of searching: do it once here, not per product per search.
+            $products[$id]['haystack'] = self::fold($product['brand'].' '.(self::BRAND_ALIASES[$product['brand']] ?? '').' '.$product['name'].' '.($product['model'] ?? '').' '.($product['material'] ?? '').' '.($product['colour'] ?? '').' '.$product['reference'].' '.$product['sourceTitle']);
         }
         return $products;
+    }
+
+    /** Heavy photos also have a 1080 px version for phones (scripts/medium-photos.py); light ones do not need it. */
+    private static function withMedium(array $image, string $projectDir): array
+    {
+        $medium = str_replace('-1600.webp', '-1080.webp', $image['large']);
+        return $medium !== $image['large'] && is_file($projectDir.'/public'.$medium) ? $image + ['medium' => $medium] : $image;
     }
 
     private const MODEL_HOUSES = ['GG' => 'Gucci', 'CT' => 'Cartier', 'CH' => 'Chanel', 'BV' => 'Bottega Veneta', 'FE' => 'Fendi', 'SMU' => 'Miu Miu', 'MM' => 'Miu Miu', 'TF' => 'Tom Ford', 'VE' => 'Versace'];
@@ -357,18 +370,25 @@ final class Catalog
     /** Price filter on /collection (?prijs=…): EUR bounds, both inclusive. */
     public const PRICE_RANGES = ['under-500' => [0, 499], '500-1000' => [500, 1000], '1000-2000' => [1001, 2000], 'over-2000' => [2001, PHP_INT_MAX]];
 
-    public function filter(array $brands = [], string $shape = '', string $search = '', string $sort = 'selection', array $audiences = [], string $material = '', string $colour = '', string $price = ''): array
+    /** Products that match, in source order. Use this for counts; filter() also sorts. */
+    public function matching(array $brands = [], string $shape = '', string $search = '', array $audiences = [], string $material = '', string $colour = '', string $price = ''): array
     {
+        $search = self::fold($search);
         [$min, $max] = self::PRICE_RANGES[$price] ?? [null, null];
-        $products = array_values(array_filter($this->products, static function (array $p) use ($brands, $shape, $search, $audiences, $material, $colour, $min, $max): bool {
+        return array_values(array_filter($this->products, static function (array $p) use ($brands, $shape, $search, $audiences, $material, $colour, $min, $max): bool {
             return !($p['hidden'] ?? false) && (!$brands || in_array($p['brand'], $brands, true))
                 && ($min === null || (is_int($p['price'] ?? null) && $p['price'] >= $min && $p['price'] <= $max))
                 && (!$shape || $p['shape'] === $shape)
                 && (!$material || ($p['material'] ?? null) === $material)
                 && (!$colour || ($p['colour'] ?? null) === $colour)
                 && (!$audiences || in_array($p['audience'], $audiences, true) || ($p['audience'] === 'unisex' && (in_array('men', $audiences, true) || in_array('women', $audiences, true))))
-                && (!$search || str_contains(self::fold($p['brand'].' '.(self::BRAND_ALIASES[$p['brand']] ?? '').' '.$p['name'].' '.($p['model'] ?? '').' '.($p['material'] ?? '').' '.($p['colour'] ?? '').' '.$p['reference'].' '.$p['sourceTitle']), self::fold($search)));
+                && (!$search || str_contains($p['haystack'], $search));
         }));
+    }
+
+    public function filter(array $brands = [], string $shape = '', string $search = '', string $sort = 'selection', array $audiences = [], string $material = '', string $colour = '', string $price = ''): array
+    {
+        $products = $this->matching($brands, $shape, $search, $audiences, $material, $colour, $price);
         // Our edit: studio packshots first, designers in turn (Gucci is half the catalogue), then the rest in source order.
         $turn = [];
         foreach ($products as $p) {

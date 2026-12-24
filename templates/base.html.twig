@@ -24,13 +24,18 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/bodoni-moda.woff2" as="font" type="font/woff2" crossorigin>
-  {# Bump a file's number after editing it. In prod the Dockerfile joins these five, in this order, into site.css: one request instead of five. #}
-  {% set stylesheets = {styles: 3, atelier: 4, finish: 8, studio: 5, gallery: 95} %}
+  {# Bump a file's number after editing it. In prod the Dockerfile joins these four, in this order, into site.css: one request instead of four. #}
+  {% set stylesheets = {styles: 3, atelier: 4, finish: 8, gallery: 95} %}
   {% if app.environment == 'prod' %}<link rel="stylesheet" href="/site.css?v={{ stylesheets|join('.') }}">
   {% else %}{% for file, v in stylesheets %}<link rel="stylesheet" href="/{{ file }}.css?v={{ v }}">
   {% endfor %}{% endif %}
+  {# Only .studio rules: no need to send them while the fitting room is off. #}
+  {% if tryon %}<link rel="stylesheet" href="/studio.css?v=5">{% endif %}
   <link rel="expect" href="#main" blocking="render">
-  <script src="/app.js?v=19" type="module"></script>
+  <script src="/app.js?v=20" type="module"></script>
+  {# The modules app.js imports, fetched together with it instead of after it. Keep these numbers equal to the imports in app.js. #}
+  {% for module in ['language.js', 'motion.js?v=4', 'tryon.js?v=3', 'filters.js?v=3'] %}<link rel="modulepreload" href="/{{ module }}">{% endfor %}
+
   {% block head %}{% endblock %}
   {# Product and collection pages load while the pointer rests on a link, so the click feels instant. #}
   <script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/selection*"}},{"not":{"href_matches":"/bag*"}},{"not":{"href_matches":"/checkout*"}},{"not":{"href_matches":"/order*"}},{"not":{"selector_matches":"form *"}}]},"eagerness":"moderate"}]}</script>
@@ -66,6 +71,8 @@
   <nav aria-label="{{ 'Mobile navigation'|trans }}"><a href="{{ path('collection') }}">{{ 'Sunglasses'|trans }} {{ ui.icon('arrow') }}</a><div class="menu-shapes">{% for value in ['Rectangle','Round','Oval','Cat-eye','Aviator','Geometric'] %}<a href="{{ path('collection', {'vorm':value}) }}">{{ value|trans }}</a>{% endfor %}</div><a href="{{ path('collection') }}">{{ 'Designers'|trans }} {{ ui.icon('arrow') }}</a><div class="menu-shapes" translate="no">{% for brand in ['Cartier','Chanel','Dior','Saint Laurent','Prada','Gucci','Fendi','Celine','Miu Miu'] %}<a href="{{ path('collection', {'merk':[brand]}) }}">{{ brand }}</a>{% endfor %}</div><a href="{{ path('bag') }}">{{ 'Bag'|trans }}{% if inBag %} <span class="menu-count">{{ inBag }}</span>{% endif %} {{ ui.icon('arrow') }}</a><a href="{{ path('selection') }}">{{ 'My selection'|trans }} {{ ui.icon('arrow') }}</a><a href="{{ path('about') }}">{{ 'About LUNET'|trans }} {{ ui.icon('arrow') }}</a></nav>
 </dialog>
 {% for notice in app.flashes('notice') %}<div class="notice container" role="status">{{ notice|trans }}</div>{% endfor %}
+{# One token per page: asking for it per card costs a new random string each time, which also does not compress. #}
+{% set saveToken = csrf_token('selection') %}
 <main id="main">{% block body %}{% endblock %}</main>
 <footer class="site-footer" id="footer">
   <div class="site-footer-inner">
