@@ -121,4 +121,13 @@ check(!preg_match($eu['NL'], '10115') && !preg_match($eu['DE'], '1017 AB'), 'A p
 // Hidden frames (sold, or the 3D references) cannot be bought: the bag refuses them like unknown ones.
 $hiddenFrames = array_filter($catalog->all(), static fn (array $p): bool => $p['hidden'] ?? false);
 check($hiddenFrames && !array_filter($hiddenFrames, \App\Controller\CheckoutController::forSale(...)) && array_all($catalog->filter(), \App\Controller\CheckoutController::forSale(...)) && !\App\Controller\CheckoutController::forSale(null), 'Only frames for sale can go in the bag');
+// Speed: the second load comes from the cache file and must be the same catalogue; counting without sorting must not lose products.
+check((new Catalog($root))->all() === $catalog->all(), 'The cached catalogue equals the freshly built one');
+$ids = static function (array $products): array { $ids = array_column($products, 'id'); sort($ids); return $ids; };
+check(array_all([['search' => 'panthere'], ['search' => 'YSL'], ['shape' => 'Oval'], ['brands' => ['Prada'], 'audiences' => ['women']], []], static fn (array $f): bool => $catalog->matching(...$f) && $ids($catalog->matching(...$f)) === $ids($catalog->filter(...$f))), 'matching() and filter() find the same frames');
+$medium = array_filter(array_merge(...array_column($catalog->filter(), 'images')), static fn (array $i): bool => isset($i['medium']));
+check($medium && array_all($medium, static fn (array $i): bool => is_file($root.'/public'.$i['medium']) && filesize($root.'/public'.$i['medium']) < filesize($root.'/public'.$i['large'])), 'Heavy photos have a smaller version for phones');
+// app.js and the page must name the same module versions, or the browser downloads them twice.
+preg_match_all("~^import .*?'\\./([^']+)'~m", file_get_contents($root.'/public/app.js'), $imports);
+check($imports[1] && array_all($imports[1], static fn (string $m): bool => str_contains(file_get_contents($root.'/templates/base.html.twig'), "'$m'")), 'Preloaded modules match the imports in app.js');
 echo "ALL CATALOG CHECKS PASSED\n";
