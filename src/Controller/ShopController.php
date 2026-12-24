@@ -24,7 +24,7 @@ final class ShopController extends AbstractController
         $cartier = array_values(array_filter(array_map($visible, $home['cartier'] ?? [])));
         $shapes = [];
         foreach ($home['shapes'] as $shape => $id) {
-            if (($p = $visible($id)) && ($p['packshot'] ?? false)) { $shapes[$shape] = ['product' => $p, 'count' => count($this->catalog->filter(shape: $shape))]; }
+            if (($p = $visible($id)) && ($p['packshot'] ?? false)) { $shapes[$shape] = ['product' => $p, 'count' => count($this->catalog->matching(shape: $shape))]; }
         }
         // The edit: hand-picked in data/home.json; otherwise one studio frame per house, luxury first, none repeated from the Cartier block or shapes.
         $edit = array_values(array_filter(array_map($visible, $home['edit'] ?? []), static fn (?array $p): bool => $p !== null && ($p['packshot'] ?? false)));
@@ -57,13 +57,13 @@ final class ShopController extends AbstractController
         $colour = in_array($c = $one('kleur'), Catalog::COLOURS, true) ? $c : '';
         $price = array_key_exists($pr = $one('prijs'), Catalog::PRICE_RANGES) ? $pr : '';
         $products = $this->catalog->filter($brand, $shape, $search, $sort, $audiences, $material, $colour, $price);
-        $facetProducts = $this->catalog->filter(shape: $shape, search: $search, audiences: $audiences, material: $material, colour: $colour, price: $price);
+        $facetProducts = $this->catalog->matching(shape: $shape, search: $search, audiences: $audiences, material: $material, colour: $colour, price: $price);
         // Each facet counts what its options would show with every other active filter applied.
         $count = fn (string $key, array $values, array $products): array => array_replace(array_fill_keys($values, 0), array_intersect_key(array_count_values(array_filter(array_column($products, $key), 'is_string')), array_flip($values)));
-        $shapeCounts = $count('shape', Catalog::SHAPES, $this->catalog->filter($brand, '', $search, audiences: $audiences, material: $material, colour: $colour, price: $price));
-        $materialCounts = $count('material', Catalog::MATERIALS, $this->catalog->filter($brand, $shape, $search, audiences: $audiences, colour: $colour, price: $price));
-        $colourCounts = $count('colour', Catalog::COLOURS, $this->catalog->filter($brand, $shape, $search, audiences: $audiences, material: $material, price: $price));
-        $priced = $this->catalog->filter($brand, $shape, $search, audiences: $audiences, material: $material, colour: $colour);
+        $shapeCounts = $count('shape', Catalog::SHAPES, $this->catalog->matching($brand, '', $search, audiences: $audiences, material: $material, colour: $colour, price: $price));
+        $materialCounts = $count('material', Catalog::MATERIALS, $this->catalog->matching($brand, $shape, $search, audiences: $audiences, colour: $colour, price: $price));
+        $colourCounts = $count('colour', Catalog::COLOURS, $this->catalog->matching($brand, $shape, $search, audiences: $audiences, material: $material, price: $price));
+        $priced = $this->catalog->matching($brand, $shape, $search, audiences: $audiences, material: $material, colour: $colour);
         $priceCounts = array_map(static fn (array $r): int => count(array_filter($priced, static fn (array $p): bool => is_int($p['price'] ?? null) && $p['price'] >= $r[0] && $p['price'] <= $r[1])), Catalog::PRICE_RANGES);
         if ($previewOnly) {
             $products = array_values(array_filter($products, static fn(array $p): bool => $p['tryOnReady']));
