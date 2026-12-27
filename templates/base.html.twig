@@ -21,20 +21,20 @@
   <meta property="og:image" content="{{ absolute_url(block('og_image') is defined ? block('og_image')|trim : '/media/campaign/summer-1-1080.webp') }}">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#F3EFE6">
-  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml">
   <link rel="preload" href="/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/bodoni-moda.woff2" as="font" type="font/woff2" crossorigin>
   {# Bump a file's number after editing it. In prod the Dockerfile joins these four, in this order, into site.css: one request instead of four. #}
-  {% set stylesheets = {styles: 3, atelier: 4, finish: 8, gallery: 95} %}
+  {% set stylesheets = {styles: 3, atelier: 5, finish: 8, gallery: 96} %}
   {% if app.environment == 'prod' %}<link rel="stylesheet" href="/site.css?v={{ stylesheets|join('.') }}">
   {% else %}{% for file, v in stylesheets %}<link rel="stylesheet" href="/{{ file }}.css?v={{ v }}">
   {% endfor %}{% endif %}
   {# Only .studio rules: no need to send them while the fitting room is off. #}
   {% if tryon %}<link rel="stylesheet" href="/studio.css?v=5">{% endif %}
   <link rel="expect" href="#main" blocking="render">
-  <script src="/app.js?v=20" type="module"></script>
+  <script src="/app.js?v=21" type="module"></script>
   {# The modules app.js imports, fetched together with it instead of after it. Keep these numbers equal to the imports in app.js. #}
-  {% for module in ['language.js', 'motion.js?v=4', 'tryon.js?v=3', 'filters.js?v=3'] %}<link rel="modulepreload" href="/{{ module }}">{% endfor %}
+  {% for module in ['language.js', 'motion.js?v=5', 'tryon.js?v=3', 'filters.js?v=3'] %}<link rel="modulepreload" href="/{{ module }}">{% endfor %}
 
   {% block head %}{% endblock %}
   {# Product and collection pages load while the pointer rests on a link, so the click feels instant. #}

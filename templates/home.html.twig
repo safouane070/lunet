@@ -1,7 +1,9 @@
 {% extends 'base.html.twig' %}
 {% import 'partials/macros.html.twig' as ui %}
 {# Official campaign photography (scripts/campaign-scrape.py, picks in data/campaign-picks.json) leads; the shop below uses reviewed studio packshots. #}
-{% block head %}<link rel="preload" as="image" href="/media/campaign/summer-1-1080.webp" imagesrcset="/media/campaign/summer-1-640.webp 640w, /media/campaign/summer-1-828.webp 828w, /media/campaign/summer-1-1080.webp 1080w" imagesizes="(max-width: 760px) 100vw, 34vw" fetchpriority="high">{% endblock %}
+{% block head %}<link rel="preload" as="image" href="/media/campaign/summer-1-1080.webp" imagesrcset="/media/campaign/summer-1-640.webp 640w, /media/campaign/summer-1-828.webp 828w, /media/campaign/summer-1-1080.webp 1080w" imagesizes="(max-width: 760px) 100vw, 34vw" fetchpriority="high">
+{# Portraits 2 and 3 are only on screen from 761px: the media query keeps phones from downloading them. #}
+{% for file in ['summer-3', 'summer-2'] %}<link rel="preload" as="image" media="(min-width: 761px)" href="/media/campaign/{{ file }}-1080.webp" imagesrcset="/media/campaign/{{ file }}-640.webp 640w, /media/campaign/{{ file }}-828.webp 828w, /media/campaign/{{ file }}-1080.webp 1080w" imagesizes="34vw">{% endfor %}{% endblock %}
 {% block bodyClass %}is-home{% endblock %}
 {% block body %}
 <section class="home-hero" aria-labelledby="hero-title">

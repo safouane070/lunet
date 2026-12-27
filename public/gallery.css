@@ -192,7 +192,7 @@ h1 em,h2 em{font-style:normal;color:#8a7d69}
 .home-hero-photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
 .home-hero-copy{max-width:760px;margin:0 auto;padding:clamp(28px,3.4vw,48px) var(--gutter) clamp(32px,3.8vw,56px);text-align:center}
 .home-hero .hero-actions{justify-content:center;gap:14px 28px;margin-top:22px}
-.home-hero .hero-pictured{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:0 .5em;margin-top:10px;font-size:12px;letter-spacing:.06em;color:#5c4a38}
+.home-hero .hero-pictured{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:0 .5em;margin:10px auto 0;font-size:12px;letter-spacing:.06em;color:#5c4a38}
 .home-hero h1 .headline-mask{display:inline-block;vertical-align:top}
 .home-hero h1 .headline-mask+.headline-mask{margin-inline-start:.24em}
 .hero-look{display:inline-flex;flex-wrap:wrap;gap:6px;margin-top:clamp(36px,5vw,64px);padding-top:16px;border-top:1px solid #d6d3ca;font-size:13px;color:#5c4a38;text-decoration:none}
@@ -236,7 +236,7 @@ h1 em,h2 em{font-style:normal;color:#8a7d69}
 .home-hero .hero-actions .hero-cta{display:inline-flex;flex-direction:row;align-items:center;margin:0;animation:none}
 .wall{padding-inline:0;gap:44px clamp(12px,1.4vw,20px)}
 @media(max-width:760px){.wall{gap:30px 12px;padding-inline:0}.gallery-thumbs{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:64px;overflow-x:auto;scrollbar-width:none}}
-@media(prefers-reduced-motion:no-preference){.home-hero-photo img{animation:hero-photo-in 1.4s cubic-bezier(.23,1,.32,1) both}}
+@media(prefers-reduced-motion:no-preference){.home-hero-photo img{animation:hero-photo-in .6s cubic-bezier(.23,1,.32,1) both}}
 @keyframes hero-photo-in{from{transform:scale(1.06);filter:saturate(.6)}to{transform:none;filter:none}}
 .about-photo{position:relative;margin:clamp(24px,4vw,56px) 0 clamp(56px,8vw,112px);overflow:hidden;background:var(--oat)}
 .about-photo img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}

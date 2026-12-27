@@ -8,7 +8,7 @@ if(!reduced.matches){
     for(const entry of entries){
       if(!entry.isIntersecting)continue;
       if(entry.target.matches('[data-stagger]')){
-        entry.target.querySelectorAll('.product-card').forEach((card,index)=>card.animate([{opacity:.35,transform:'translateY(20px)'},{opacity:1,transform:'translateY(0)'}],{duration:550,delay:Math.min(index,3)*70,easing:'cubic-bezier(.23,1,.32,1)'}));
+        entry.target.querySelectorAll('.product-card').forEach((card,index)=>card.animate([{opacity:.35,transform:'translateY(8px)'},{opacity:1,transform:'translateY(0)'}],{duration:250,delay:Math.min(index,3)*40,easing:'cubic-bezier(.23,1,.32,1)'}));
       }else entry.target.animate([{clipPath:'inset(8% 6%)',filter:'saturate(.5)'},{clipPath:'inset(0)',filter:'saturate(1)'}],{duration:1000,easing:'cubic-bezier(.23,1,.32,1)'});
       observer.unobserve(entry.target);
     }

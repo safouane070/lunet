@@ -1,5 +1,5 @@
 import {t} from './language.js';
-import './motion.js?v=4';
+import './motion.js?v=5';
 import './tryon.js?v=3';
 import './filters.js?v=3';
 document.documentElement.classList.add('js');
