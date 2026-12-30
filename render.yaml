@@ -16,3 +16,17 @@ services:
       # Login for /admin (user "admin"). Make it with: php -r "echo password_hash('your-password', PASSWORD_DEFAULT), PHP_EOL;"
       - key: ADMIN_PASSWORD_HASH
         sync: false
+      # Online ordering stays closed until MOLLIE_API_KEY and LUNET_EMAIL are filled in; MAILER_DSN sends the order mails.
+      - key: MOLLIE_API_KEY
+        sync: false
+      - key: LUNET_EMAIL
+        sync: false
+      - key: MAILER_DSN
+        sync: false
+      # Company details for the legal pages.
+      - key: LUNET_ADDRESS
+        sync: false
+      - key: LUNET_KVK
+        sync: false
+      - key: LUNET_VAT
+        sync: false

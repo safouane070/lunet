@@ -9,7 +9,7 @@
 <form class="admin-filters" method="get" role="search">
   <label class="admin-search"><span class="sr-only">Zoeken</span><svg aria-hidden="true" viewBox="0 0 20 20"><circle cx="9" cy="9" r="5.5"/><path d="m13 13 4 4"/></svg><input type="search" name="q" value="{{ filters.q }}" placeholder="Zoek op merk, model, referentie of id"></label>
   <label><span class="sr-only">Merk</span><select name="brand" data-autosubmit><option value="">Alle merken</option>{% for b in brands|sort %}<option {{ b == filters.brand ? 'selected' }}>{{ b }}</option>{% endfor %}</select></label>
-  <label><span class="sr-only">Status</span><select name="status" data-autosubmit>{% for v, l in {'': 'Elke status', visible: 'Zichtbaar', hidden: 'Verborgen', edited: 'Aangepast', official: 'Officieel (Cartier)'} %}<option value="{{ v }}" {{ v == filters.status ? 'selected' }}>{{ l }}</option>{% endfor %}</select></label>
+  <label><span class="sr-only">Status</span><select name="status" data-autosubmit>{% for v, l in {'': 'Elke status', visible: 'Zichtbaar', hidden: 'Verborgen', edited: 'Aangepast'} %}<option value="{{ v }}" {{ v == filters.status ? 'selected' }}>{{ l }}</option>{% endfor %}</select></label>
   <label><span class="sr-only">Prijs</span><select name="price" data-autosubmit>{% for v, l in {'': 'Elke prijs', set: 'Met prijs', missing: 'Zonder prijs'} %}<option value="{{ v }}" {{ v == filters.price ? 'selected' }}>{{ l }}</option>{% endfor %}</select></label>
   <button class="admin-button is-quiet" type="submit">Filter</button>
   {% if filters|filter(v => v)|length %}<a class="admin-link" href="{{ path('admin_products') }}">Wis filters</a>{% endif %}
@@ -38,7 +38,7 @@
         <td class="mono">{{ p.reference }}</td>
         <td>{{ p.shape ?: '–' }}{% if p.material|default(null) %} · {{ p.material }}{% endif %}</td>
         <td class="num"><input class="admin-price-input" form="price-{{ p.id }}" name="price" inputmode="numeric" value="{{ p.price|default(null) is not null ? p.price : '' }}" placeholder="op aanvraag" aria-label="Prijs van {{ p.brand }} {{ p.name }} in euro"></td>
-        <td class="badges">{% if p.hidden|default(false) %}<span class="admin-badge is-muted">Verborgen</span>{% else %}<span class="admin-badge is-good">Zichtbaar</span>{% endif %}{% if p.official|default(false) %}<span class="admin-badge">Officieel</span>{% endif %}{% if p.edited|default(false) %}<span class="admin-badge is-accent">Aangepast</span>{% endif %}</td>
+        <td class="badges">{% if p.hidden|default(false) %}<span class="admin-badge is-muted">Verborgen</span>{% else %}<span class="admin-badge is-good">Zichtbaar</span>{% endif %}{% if p.edited|default(false) %}<span class="admin-badge is-accent">Aangepast</span>{% endif %}</td>
         <td class="end"><a class="admin-icon-link" href="{{ path('admin_product', {id: p.id, back: here}) }}" aria-label="Bewerk {{ p.brand }} {{ p.name }}"><svg aria-hidden="true" viewBox="0 0 20 20"><path d="m4 13.5 9-9 2.5 2.5-9 9H4z"/></svg></a></td>
       </tr>
     {% else %}

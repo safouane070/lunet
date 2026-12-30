@@ -5,7 +5,6 @@ declare(strict_types=1);
 namespace App\Controller;
 
 use App\Service\Catalog;
-use Symfony\Contracts\Translation\TranslatorInterface;
 use Symfony\Bundle\FrameworkBundle\Controller\AbstractController;
 use Symfony\Component\HttpFoundation\Request;
 use Symfony\Component\HttpFoundation\Response;
@@ -35,7 +34,7 @@ final class ShopController extends AbstractController
             }
             if (count($edit) === 8) { break; }
         }
-        return $this->render('home.html.twig', ['hero' => array_values(array_filter(array_map($visible, (array) ($home['hero'] ?? [])))), 'cartier' => $cartier, 'edit' => $edit, 'shapes' => $shapes, 'studioFrame' => $this->catalog->studioFrame()]);
+        return $this->render('home.html.twig', ['hero' => array_map($visible, (array) ($home['hero'] ?? [])), 'campaign' => $visible($home['campaign'] ?? ''), 'cartier' => $cartier, 'edit' => $edit, 'shapes' => $shapes]);
     }
 
     private const EDIT_HOUSES = ['Cartier', 'Chanel', 'Dior', 'Louis Vuitton', 'Saint Laurent', 'Prada', 'Bottega Veneta', 'Fendi', 'Gucci', 'Celine', 'Miu Miu', 'Gentle Monster', 'Balenciaga'];
@@ -52,7 +51,6 @@ final class ShopController extends AbstractController
         $shape = mb_substr($one('vorm'), 0, 30);
         $search = mb_substr(trim($one('q')), 0, 100);
         $sort = $one('sort', 'selection');
-        $previewOnly = filter_var($one('preview'), FILTER_VALIDATE_BOOL);
         $material = in_array($m = $one('materiaal'), Catalog::MATERIALS, true) ? $m : '';
         $colour = in_array($c = $one('kleur'), Catalog::COLOURS, true) ? $c : '';
         $price = array_key_exists($pr = $one('prijs'), Catalog::PRICE_RANGES) ? $pr : '';
@@ -65,10 +63,6 @@ final class ShopController extends AbstractController
         $colourCounts = $count('colour', Catalog::COLOURS, $this->catalog->matching($brand, $shape, $search, audiences: $audiences, material: $material, price: $price));
         $priced = $this->catalog->matching($brand, $shape, $search, audiences: $audiences, material: $material, colour: $colour);
         $priceCounts = array_map(static fn (array $r): int => count(array_filter($priced, static fn (array $p): bool => is_int($p['price'] ?? null) && $p['price'] >= $r[0] && $p['price'] <= $r[1])), Catalog::PRICE_RANGES);
-        if ($previewOnly) {
-            $products = array_values(array_filter($products, static fn(array $p): bool => $p['tryOnReady']));
-            $facetProducts = array_values(array_filter($facetProducts, static fn(array $p): bool => $p['tryOnReady']));
-        }
         $brandCounts = array_count_values(array_column($facetProducts, 'brand'));
         $pages = max(1, (int) ceil(count($products) / 24));
         $page = min($pages, max(1, (int) filter_var($one('pagina', '1'), FILTER_VALIDATE_INT, ['options' => ['default' => 1]])));
@@ -80,7 +74,6 @@ final class ShopController extends AbstractController
             'shapeCounts' => $shapeCounts, 'materialCounts' => $materialCounts, 'colourCounts' => $colourCounts,
             'sort' => $sort, 'page' => $page, 'pages' => $pages,
             'selectedAudiences' => $audiences,
-            'previewOnly' => $previewOnly,
         ]);
     }
 
@@ -114,7 +107,7 @@ final class ShopController extends AbstractController
     #[Route('/selection', name: 'selection', methods: ['GET'])]
     public function selection(Request $request): Response
     {
-        $products = array_values(array_filter(array_map($this->catalog->find(...), $request->getSession()->get('selection', []))));
+        $products = array_values(array_filter(array_map($this->catalog->find(...), $request->getSession()->get('selection', [])), static fn (?array $p): bool => $p !== null && !($p['hidden'] ?? false)));
         return $this->render('selection.html.twig', compact('products'));
     }
 
@@ -132,28 +125,4 @@ final class ShopController extends AbstractController
 
     #[Route('/privacy', name: 'privacy', methods: ['GET'])]
     public function privacy(): Response { return $this->render('privacy.html.twig'); }
-
-
-    /** The fitting room data: the chosen frame plus frames to swap to without leaving the camera. */
-    #[Route('/try-on/products/{id}', name: 'tryon_product', requirements: ['id' => '[a-f0-9]{12}'], methods: ['GET'])]
-    public function tryOnProduct(string $id, TranslatorInterface $translator): Response
-    {
-        $product = $this->catalog->find($id) ?? throw $this->createNotFoundException();
-        $card = fn (array $p): array => [
-            'id' => $p['id'], 'brand' => $p['brand'], 'name' => $translator->trans($p['name']), 'reference' => $p['reference'],
-            'image' => $p['images'][$p['coverIndex']]['small'] ?? null, 'url' => $this->generateUrl('product', ['id' => $p['id']]), 'fit' => $p['fit'] + ['available' => $p['tryOnReady']],
-            'tryOn' => $p['tryOn'],
-        ];
-        $seen = [$id => true];
-        $more = [];
-        foreach ([...$this->catalog->filter([$product['brand']]), ...$this->catalog->filter()] as $p) {
-            if (count($more) >= 15) { break; }
-            $key = $p['brand'].'|'.$p['name'];
-            if (isset($seen[$p['id']]) || isset($seen[$key]) || !$p['tryOnReady']) { continue; }
-            $seen[$p['id']] = $seen[$key] = true;
-            $more[] = $card($p);
-        }
-        return $this->json([...$card($product), 'more' => $more]);
-    }
-
 }

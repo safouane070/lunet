@@ -33,8 +33,6 @@ if (form) {
       });
       document.getElementById('zoeken').value = next.getElementById('zoeken').value;
       document.getElementById('sort').value = next.getElementById('sort').value;
-      const preview = document.querySelector('[name="preview"]');  // only rendered while the try-on is enabled
-      if (preview) preview.checked = Boolean(next.querySelector('[name="preview"]')?.checked);
       document.querySelectorAll('[data-audience]').forEach(link => {
         const fresh = [...next.querySelectorAll('[data-audience]')].find(item => item.dataset.audience === link.dataset.audience);
         link.setAttribute('aria-current', fresh.getAttribute('aria-current'));
@@ -46,7 +44,7 @@ if (form) {
       if (push && url.href !== location.href) history.pushState({}, '', url);
       document.title = next.title;
       // Language links must retain the currently applied filters as well.
-      document.querySelectorAll('.language-options a').forEach(link => {
+      document.querySelectorAll('a[data-lang]').forEach(link => {
         const target = new URL(url);
         target.searchParams.set('lang', new URL(link.href).searchParams.get('lang'));
         link.href = target;

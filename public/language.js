@@ -1,10 +1,12 @@
 const messages=JSON.parse(document.body.dataset.messages||'{}');
 export const t=(message)=>messages[message]??message;
-const menu=document.querySelector('[data-language-menu]');
-document.addEventListener('click',event=>{if(menu&&!menu.contains(event.target))menu.open=false;});
+const openMenu=()=>document.querySelector('[data-language-menu][open]');
+document.addEventListener('click',event=>{const menu=openMenu();if(menu&&!menu.contains(event.target))menu.open=false;});
 document.addEventListener('keydown',event=>{
-  if(event.key==='Escape'&&menu?.open){menu.open=false;menu.querySelector('summary').focus();}
-  if(menu?.open&&['ArrowDown','ArrowUp'].includes(event.key)){
+  const menu=openMenu();
+  if(!menu)return;
+  if(event.key==='Escape'){event.preventDefault();menu.open=false;menu.querySelector('summary').focus();}
+  if(['ArrowDown','ArrowUp'].includes(event.key)){
     const options=[...menu.querySelectorAll('[data-lang]')];
     const index=options.indexOf(document.activeElement);
     event.preventDefault();

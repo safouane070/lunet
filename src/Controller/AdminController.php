@@ -138,7 +138,7 @@ final class AdminController extends AbstractController
         return [
             'q' => mb_substr($get('q'), 0, 80),
             'brand' => $get('brand'),
-            'status' => in_array($s = $get('status'), ['visible', 'hidden', 'edited', 'official'], true) ? $s : '',
+            'status' => in_array($s = $get('status'), ['visible', 'hidden', 'edited'], true) ? $s : '',
             'price' => in_array($p = $get('price'), ['set', 'missing'], true) ? $p : '',
         ];
     }
@@ -150,7 +150,7 @@ final class AdminController extends AbstractController
             $haystack = $p['brand'].' '.$p['name'].' '.($p['model'] ?? '').' '.$p['reference'].' '.$p['id'];
             return (!$f['q'] || mb_stripos($haystack, $f['q']) !== false)
                 && (!$f['brand'] || $p['brand'] === $f['brand'])
-                && match ($f['status']) { 'visible' => !($p['hidden'] ?? false), 'hidden' => (bool) ($p['hidden'] ?? false), 'edited' => isset($edited[$p['id']]), 'official' => (bool) ($p['official'] ?? false), default => true }
+                && match ($f['status']) { 'visible' => !($p['hidden'] ?? false), 'hidden' => (bool) ($p['hidden'] ?? false), 'edited' => isset($edited[$p['id']]), default => true }
                 && match ($f['price']) { 'set' => ($p['price'] ?? null) !== null, 'missing' => ($p['price'] ?? null) === null, default => true };
         }));
         usort($products, static fn (array $a, array $b): int => ($a['position'] ?? 0) <=> ($b['position'] ?? 0));

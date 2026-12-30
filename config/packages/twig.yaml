@@ -1,7 +1,6 @@
 twig:
     file_name_pattern: '*.twig'
     globals:
-        tryon: '%env(bool:LUNET_TRYON)%'
         languages: !php/const App\EventSubscriber\LocaleSubscriber::LANGUAGES
         company:
             name: '%env(LUNET_COMPANY)%'

@@ -18,9 +18,10 @@ final class Payments
 {
     private const LOCALES = ['en' => 'en_US', 'nl' => 'nl_NL', 'de' => 'de_DE', 'fr' => 'fr_FR', 'it' => 'it_IT', 'es' => 'es_ES', 'da' => 'da_DK', 'no' => 'nb_NO', 'ar' => 'en_US'];
 
-    public function __construct(#[Autowire('%env(MOLLIE_API_KEY)%')] private string $apiKey, private CacheInterface $cache) {}
+    public function __construct(#[Autowire('%env(MOLLIE_API_KEY)%')] private string $apiKey, #[Autowire('%lunet.email%')] private string $shopEmail, private CacheInterface $cache) {}
 
-    public function ready(): bool { return $this->apiKey !== ''; }
+    /** Orders open only with a payment key and an address that hears about them. */
+    public function ready(): bool { return $this->apiKey !== '' && $this->shopEmail !== ''; }
 
     public static function money(int $cents): Money { return Money::euro(sprintf('%d.%02d', intdiv($cents, 100), $cents % 100)); }
 
@@ -54,11 +55,11 @@ final class Payments
         return ['id' => $payment->id, 'checkoutUrl' => $payment->getCheckoutUrl()];
     }
 
-    /** @return array{status: string, order: ?string} */
+    /** @return array{status: string, order: ?string, checkoutUrl: ?string} */
     public function status(string $paymentId): array
     {
         $payment = $this->client()->send(new GetPaymentRequest(id: $paymentId));
-        return ['status' => (string) $payment->status, 'order' => $payment->metadata->order ?? null];
+        return ['status' => (string) $payment->status, 'order' => $payment->metadata->order ?? null, 'checkoutUrl' => $payment->getCheckoutUrl()];
     }
 
     private function client(): MollieApiClient

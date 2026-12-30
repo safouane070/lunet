@@ -15,7 +15,6 @@ Webshop voor zonnebrillen van de grote modehuizen (Cartier, Dior, Chanel, Prada,
 - **9 talen**: Nederlands, Engels, Duits, Frans, Italiaans, Spaans, Deens, Noors en Arabisch. Arabisch heeft een rechts-naar-links layout. Alle vertalingen zijn met de hand geschreven, zonder vertaalwidget.
 - **Snel**: één stylesheet in productie, lange browsercache, en responsive WebP-foto's in meerdere maten. Mobiel staat de grootste afbeelding binnen ongeveer 2 seconden op het scherm, gemeten op vertraagd 4G.
 - **Beveiliging**: Content-Security-Policy en andere beveiligingsheaders, CSRF-tokens op alle formulieren die iets opslaan, en een afgeschermd beheerpaneel.
-- **Virtuele paskamer** met Jeeliz en MediaPipe (staat nu uit: `LUNET_TRYON=0`).
 
 ## Techniek
 

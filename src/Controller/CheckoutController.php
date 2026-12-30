@@ -7,21 +7,18 @@ namespace App\Controller;
 use App\Service\Catalog;
 use App\Service\OrderStore;
 use App\Service\Payments;
+use App\Service\Settlement;
 use Mollie\Api\Exceptions\MollieException;
+use Mollie\Api\Exceptions\NotFoundException;
 use Psr\Log\LoggerInterface;
 use Symfony\Bundle\FrameworkBundle\Controller\AbstractController;
 use Symfony\Component\DependencyInjection\Attribute\Autowire;
 use Symfony\Component\HttpFoundation\Request;
 use Symfony\Component\HttpFoundation\Response;
-use Symfony\Component\Mailer\Exception\TransportExceptionInterface;
-use Symfony\Component\Mailer\MailerInterface;
-use Symfony\Component\Mime\Address;
-use Symfony\Component\Mime\Email as EmailMessage;
 use Symfony\Component\RateLimiter\RateLimiterFactory;
 use Symfony\Component\Routing\Attribute\Route;
 use Symfony\Component\Validator\Constraints\Email;
 use Symfony\Component\Validator\Validator\ValidatorInterface;
-use Symfony\Contracts\Translation\TranslatorInterface;
 
 /** Bag → checkout → Mollie → order page. Each frame is unique, so the bag holds each one once. Shipping is free. */
 final class CheckoutController extends AbstractController
@@ -40,14 +37,14 @@ final class CheckoutController extends AbstractController
     /** Preselect the shopper's own country from the site language; NL otherwise. */
     private const LOCALE_COUNTRY = ['nl' => 'NL', 'de' => 'DE', 'fr' => 'FR', 'it' => 'IT', 'es' => 'ES', 'da' => 'DK'];
 
-    public function __construct(private Catalog $catalog, private OrderStore $orders, private Payments $payments, private LoggerInterface $logger) {}
+    public function __construct(private Catalog $catalog, private OrderStore $orders, private Payments $payments, private Settlement $settlement, private LoggerInterface $logger) {}
 
     #[Route('/bag/add/{id}', name: 'bag_add', requirements: ['id' => '[a-f0-9]{12}'], methods: ['POST'])]
     public function add(string $id, Request $request): Response
     {
         $this->guard($request);
         $product = $this->catalog->find($id);
-        if (!self::forSale($product)) { throw $this->createNotFoundException(); }
+        if (!Catalog::forSale($product)) { throw $this->createNotFoundException(); }
         $bag = $request->getSession()->get('bag', []);
         if (!in_array($id, $bag, true)) {
             if (count($bag) >= self::MAX_ITEMS) { $this->addFlash('notice', 'Your bag holds up to 12 frames.'); }
@@ -80,15 +77,18 @@ final class CheckoutController extends AbstractController
         $methodsFailed = false;
         try { $methods = $this->payments->methods($total, $request->getLocale()); }
         catch (MollieException $e) { $methodsFailed = true; $this->logger->error('Mollie methods: {error}', ['error' => $e->getMessage()]); }
+        // Closed while payment is not set up, or when no method takes this amount: never store an order nobody can pay or see.
+        $ready = $this->payments->ready();
+        $blocked = !$ready || (!$methodsFailed && !$methods);
         $values = ['name' => '', 'email' => '', 'street' => '', 'postcode' => '', 'city' => '', 'country' => self::LOCALE_COUNTRY[$request->getLocale()] ?? 'NL', 'phone' => '', 'terms' => false];
         $errors = [];
         $status = 200;
-        if ($request->isMethod('POST')) {
+        if ($request->isMethod('POST') && !$blocked) {
             $this->guard($request);
             foreach ($values as $field => $default) { $values[$field] = is_bool($default) ? $request->request->getBoolean($field) : trim($request->request->getString($field)); }
             $values['country'] = isset(self::COUNTRIES[$values['country']]) ? $values['country'] : 'NL';
             if (mb_strlen($values['name']) < 2 || mb_strlen($values['name']) > 100) { $errors['name'] = 'Enter your name (2–100 characters).'; }
-            if (mb_strlen($values['email']) > 254 || !$values['email'] || count($validator->validate($values['email'], new Email())) > 0) { $errors['email'] = 'Enter a valid email address.'; }
+            if (mb_strlen($values['email']) > 254 || !$values['email'] || count($validator->validate($values['email'], new Email(mode: Email::VALIDATION_MODE_STRICT))) > 0) { $errors['email'] = 'Enter a valid email address.'; }
             if (mb_strlen($values['street']) < 3 || mb_strlen($values['street']) > 120) { $errors['street'] = 'Enter your street and house number.'; }
             if (!preg_match(self::COUNTRIES[$values['country']], $values['postcode'])) { $errors['postcode'] = 'Enter a valid postcode.'; }
             if (mb_strlen($values['city']) < 2 || mb_strlen($values['city']) > 80) { $errors['city'] = 'Enter your town or city.'; }
@@ -105,7 +105,7 @@ final class CheckoutController extends AbstractController
             }
             $status = $status === 200 ? 422 : $status;
         }
-        return $this->render('checkout/checkout.html.twig', compact('lines', 'total', 'methods', 'methodsFailed', 'values', 'errors') + ['countries' => self::countryNames($request->getLocale()), 'ready' => $this->payments->ready()], new Response(status: $status));
+        return $this->render('checkout/checkout.html.twig', compact('lines', 'total', 'methods', 'blocked', 'ready', 'values', 'errors') + ['countries' => self::countryNames($request->getLocale())], new Response(status: $status));
     }
 
     /** The page Mollie sends the customer back to: its status comes from Mollie itself, never from the URL. */
@@ -125,7 +125,10 @@ final class CheckoutController extends AbstractController
     {
         $this->guard($request);
         $order = $this->sync($this->orders->byToken($token) ?? throw $this->createNotFoundException());
-        if ($order['status'] !== 'paid' && $checkout = $this->startPayment($order, $request)) { return $this->redirect($checkout, 303); }
+        if ($order['status'] !== 'paid') {
+            if ($this->settlement->soldLines($order)) { $this->addFlash('notice', 'A frame in this order has been sold, so this order can no longer be paid.'); }
+            elseif ($checkout = $this->startPayment($order, $request)) { return $this->redirect($checkout, 303); }
+        }
         return $this->redirectToRoute('order', ['token' => $token], 303);
     }
 
@@ -137,8 +140,10 @@ final class CheckoutController extends AbstractController
         if (!preg_match('/^tr_[A-Za-z0-9]+$/', $id)) { return new Response('', 200); }
         try {
             $payment = $this->payments->status($id);
-            $order = $payment['order'] ? $this->orders->byNumber($payment['order']) : null;
-            if ($order && $order['payment_id'] === $id) { $this->apply($order, $payment['status']); }
+            if ($order = $payment['order'] ? $this->orders->byNumber($payment['order']) : null) { $this->settlement->apply($order, $id, $payment['status']); }
+            elseif ($payment['order'] && $payment['status'] === 'paid') { $this->settlement->alert("Betaling $id is binnen, maar bestelling {$payment['order']} staat niet in de database. Zoek de betaling op in Mollie."); }
+        } catch (NotFoundException) {
+            return new Response('', 200);
         } catch (MollieException $e) {
             $this->logger->error('Mollie webhook {id}: {error}', ['id' => $id, 'error' => $e->getMessage()]);
             return new Response('', 500);
@@ -152,24 +157,19 @@ final class CheckoutController extends AbstractController
         $lines = [];
         foreach ($request->getSession()->get('bag', []) as $id) {
             $p = $this->catalog->find($id);
-            if (!self::forSale($p)) { continue; }  // a frame hidden after it was added leaves the bag
+            if (!Catalog::forSale($p)) { continue; }  // a frame hidden after it was added leaves the bag
             $lines[] = ['id' => $p['id'], 'brand' => $p['brand'], 'name' => $p['name'], 'model' => $p['model'] ?? null, 'price_cents' => (int) $p['price'] * 100, 'image' => $p['images'][0]['small'] ?? null];
         }
         return [$lines, array_sum(array_column($lines, 'price_cents'))];
     }
 
-    /** Only what the shop shows can be bought: a hidden frame (sold, or never for sale) is refused like an unknown one. */
-    public static function forSale(?array $product): bool
-    {
-        return $product !== null && !($product['hidden'] ?? false) && ($product['price'] ?? null) !== null;
-    }
-
     private function startPayment(array $order, Request $request): ?string
     {
-        if (!$this->payments->ready()) { $this->addFlash('notice', 'Online payment is being set up. Your order is saved; we will contact you by email.'); $this->logger->error('Order {n} saved but MOLLIE_API_KEY is empty.', ['n' => $order['number']]); return null; }
         $host = $request->getHost();
         $public = !in_array($host, ['localhost', '127.0.0.1', '::1'], true) && !str_ends_with($host, '.localhost') && !str_ends_with($host, '.test');
         try {
+            // An unfinished payment is continued, not replaced: two live payment links for one order could both be paid.
+            if ($order['status'] === 'open' && $order['payment_id'] && $url = $this->payments->status($order['payment_id'])['checkoutUrl']) { return $url; }
             $payment = $this->payments->create($order, $this->generateUrl('order', ['token' => $order['token']], 0), $public ? $this->generateUrl('mollie_webhook', [], 0) : null);
             $this->orders->attachPayment($order['number'], $payment['id']);
             return $payment['checkoutUrl'];
@@ -183,35 +183,9 @@ final class CheckoutController extends AbstractController
     private function sync(array $order): array
     {
         if ($order['status'] === 'paid' || !$order['payment_id']) { return $order; }
-        try { $this->apply($order, $this->payments->status($order['payment_id'])['status']); }
+        try { $this->settlement->apply($order, $order['payment_id'], $this->payments->status($order['payment_id'])['status']); }
         catch (MollieException $e) { $this->logger->error('Mollie status {n}: {error}', ['n' => $order['number'], 'error' => $e->getMessage()]); }
         return $this->orders->byNumber($order['number']);
-    }
-
-    private function apply(array $order, string $status): void
-    {
-        if ($this->orders->setStatus($order['number'], $order['payment_id'], $status)) { $this->mailPaid($this->orders->byNumber($order['number'])); }
-    }
-
-    /** Sent once, when the order turns paid. A failed mail is logged; the paid order is safe in the database. */
-    private function mailPaid(array $order): void
-    {
-        $shop = $this->getParameter('lunet.email');
-        if (!$shop) { $this->logger->warning('Order {n} paid; no mail sent: LUNET_EMAIL is empty.', ['n' => $order['number']]); return; }
-        $mailer = $this->container->get('mailer');
-        $translator = $this->container->get('translator');
-        $customer = new Address($order['email'], $order['customer']['name']);
-        $messages = [
-            (new EmailMessage())->from(new Address($shop, 'LUNET'))->to($shop)->replyTo($customer)
-                ->subject(sprintf('Betaalde bestelling %s — € %s', $order['number'], number_format($order['total_cents'] / 100, 2, ',', '.')))
-                ->text($this->renderView('emails/order_shop.txt.twig', ['order' => $order])),
-            (new EmailMessage())->from(new Address($shop, 'LUNET'))->to($customer)
-                ->subject($translator->trans('Thank you for your order %number%', ['%number%' => $order['number']], locale: $order['locale']))
-                ->text($this->renderView('emails/order_customer.txt.twig', ['order' => $order])),
-        ];
-        foreach ($messages as $message) {
-            try { $mailer->send($message); } catch (TransportExceptionInterface $e) { $this->logger->error('Order {n}: email failed: {error}', ['n' => $order['number'], 'error' => $e->getMessage()]); }
-        }
     }
 
     /** @return array<string, string> code => country name in the shopper's language, A–Z; codes only without ext-intl. */
@@ -226,10 +200,5 @@ final class CheckoutController extends AbstractController
     private function guard(Request $request): void
     {
         if (!$this->isCsrfTokenValid('bag', $request->request->getString('_token'))) { throw $this->createAccessDeniedException('Refresh the page and try again.'); }
-    }
-
-    public static function getSubscribedServices(): array
-    {
-        return parent::getSubscribedServices() + ['mailer' => MailerInterface::class, 'translator' => TranslatorInterface::class];
     }
 }

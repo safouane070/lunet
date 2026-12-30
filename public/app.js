@@ -1,8 +1,6 @@
-import {t} from './language.js';
-import './motion.js?v=5';
-import './tryon.js?v=3';
-import './filters.js?v=3';
-document.documentElement.classList.add('js');
+import {t} from './language.js?v=2';
+import './motion.js?v=6';
+import './filters.js?v=5';
 
 const toast = document.querySelector('[data-toast]');
 let toastTimer;

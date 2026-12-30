@@ -112,7 +112,7 @@ components:
 
 LUNET presents eyewear as a considered wardrobe choice. Large photography, a quiet wordmark and a warm neutral canvas carry the identity. The user-selected THOBY3 quality reference means a clean, carefully finished retail experience with self-hosted Geist and calm product presentation.
 
-The build combines spacious campaign panels with denser collection controls. Native language navigation and Arabic RTL belong to the same visual system. Photography supplies the product evidence; the studio uses clearly identified demonstration frames.
+The build combines spacious campaign panels with denser collection controls. Native language navigation and Arabic RTL belong to the same visual system. Photography supplies the product evidence.
 
 **Key Characteristics:**
 - Warm tonal surfaces and Luxe Noir actions.
@@ -125,7 +125,7 @@ The build combines spacious campaign panels with denser collection controls. Nat
 The palette moves between warm oat fields and near-black text, with brown secondary tones.
 
 ### Primary
-- **Luxe Noir:** wordmark, headings, selected audience choices, primary actions and the dark studio feature.
+- **Luxe Noir:** wordmark, headings, selected audience choices and primary actions.
 
 ### Neutral
 - **Soft Oat:** page and header canvas; reversed text on selected audience choices.
@@ -173,7 +173,6 @@ Most content stays flat. Oat tonal fields, rounded clipping and fine rules disti
 
 ### Shadow Vocabulary
 - **Floating surface:** `0 18px 55px #2923181c` for the language menu, mobile navigation and toast.
-- **Studio dialog:** `0 24px 100px #17171544`; its backdrop uses dark translucency and (5px) blur.
 - **Mobile toolbar:** `0 5px 12px -9px #17171540`.
 
 ### Named Rules
@@ -181,7 +180,7 @@ Most content stays flat. Oat tonal fields, rounded clipping and fine rules disti
 
 ## Shapes
 
-Pill actions contrast with softly rounded rectangular photographs. Product photo wrappers use the photo radius, including on mobile because the later atelier rule overrides the earlier mobile radius. Campaign panels reduce from (22px) to (16px) on mobile. Enquiry panels use (18px); fields and gallery thumbnails use (8px). Desktop studio dialogs use (20px), then become square fullscreen surfaces on mobile. Circular save controls retain at least (44px) width and height.
+Pill actions contrast with softly rounded rectangular photographs. Product photo wrappers use the photo radius, including on mobile because the later atelier rule overrides the earlier mobile radius. Campaign panels reduce from (22px) to (16px) on mobile. Enquiry panels use (18px); fields and gallery thumbnails use (8px). Circular save controls retain at least (44px) width and height.
 
 ## Components
 
@@ -200,9 +199,7 @@ Soft-filled fields have (1px) warm borders, the field radius and frontmatter pad
 ### Navigation
 The wordmark anchors a three-part desktop header with centered navigation and trailing utilities. Current navigation links underline; desktop hover uses Warm Focus. On mobile the main navigation becomes a full-height drawer with separated link rows. Native locale links use flag imagery, text and a selected check; Arabic sets document direction to RTL while keeping the footer wordmark LTR. Footer groups use plain headings, hairline separation and mobile links with (44px) minimum height.
 
-### Studio and Motion
-The studio feature is an inverse Noir panel. Its dialog pairs a camera stage with outlined demo-model choices; selected choices use a darker border and oat fill. Mobile stacks the stage and choices in a fullscreen dialog. Do not imply that the three demonstration models represent exact imported products.
-
+### Motion
 The opening headline rises through masks over (950ms) and the portrait settles over (1200ms). Routine interactions use short fades, slight shifts and the source `--ease-out`; filters slide with `--ease-drawer`. Reduced-motion rules disable animation and transitions and reveal the complete headline and portrait immediately.
 
 ## Do's and Don'ts
@@ -212,12 +209,12 @@ The opening headline rises through masks over (950ms) and the portrait settles o
 - **Do** preserve visible Women, Men and Unisex choices and immediate filter feedback.
 - **Do** keep keyboard focus visible, mobile field text readable and controls comfortable to touch.
 - **Do** preserve native locale navigation, Arabic RTL and reduced-motion behavior.
-- **Do** use real product imagery and clearly distinguish studio demonstrations.
+- **Do** use real product imagery.
 
 ### Don't:
 - **Don't** introduce olive as a brand accent; the user's pinned palette is Luxe Noir and Soft Oat.
 - **Don't** replace Geist with a system display face or promote individual brand lettering into house typography.
-- **Don't** add invented reviews, service promises, verified prices or exact-product studio claims.
+- **Don't** add invented reviews, service promises or verified prices.
 - **Don't** turn inherited small print or decorative eyebrow labels into reusable design rules.
 
 Not canonized: isolated sub-12px announcement/studio labels are legibility debt, not a reusable type standard. This documentation pass does not repair application code.

@@ -36,11 +36,14 @@ final class OrderStore
         $this->db()->prepare("UPDATE orders SET payment_id = ?, status = 'open' WHERE number = ? AND status != 'paid'")->execute([$paymentId, $number]);
     }
 
-    /** True only for the one call that moves the order to paid, so confirmation mails go out exactly once. A paid order never moves back. */
+    /**
+     * True only for the one call that moves the order to paid, so confirmation mails go out exactly once. A paid order never moves back.
+     * Any payment of the order may pay it, also an older link; other statuses only count for the current payment.
+     */
     public function setStatus(string $number, string $paymentId, string $status): bool
     {
-        $query = $this->db()->prepare('UPDATE orders SET status = ?, paid_at = CASE WHEN ? = \'paid\' THEN ? ELSE paid_at END WHERE number = ? AND payment_id = ? AND status != \'paid\' AND status != ?');
-        $query->execute([$status, $status, gmdate('c'), $number, $paymentId, $status]);
+        $query = $this->db()->prepare('UPDATE orders SET status = :status, payment_id = :payment, paid_at = CASE WHEN :status = \'paid\' THEN :now ELSE paid_at END WHERE number = :number AND (payment_id = :payment OR :status = \'paid\') AND status != \'paid\' AND status != :status');
+        $query->execute(['status' => $status, 'payment' => $paymentId, 'now' => gmdate('c'), 'number' => $number]);
         return $status === 'paid' && $query->rowCount() === 1;
     }
 

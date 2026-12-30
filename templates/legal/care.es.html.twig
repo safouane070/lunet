@@ -1,12 +1,10 @@
 {% extends 'base.html.twig' %}
 {% import 'partials/macros.html.twig' as ui %}
-{% block title %}Cuidado, garantía &amp; autenticidad — LUNET{% endblock %}
-{% block description %}De dónde vienen las monturas de LUNET, tu garantía y cómo cuidar tus gafas de sol.{% endblock %}
+{% block title %}Cuidado y garantía — LUNET{% endblock %}
+{% block description %}Tu garantía y cómo cuidar tus gafas de sol.{% endblock %}
 {% block body %}<article class="container prose legal">
-<h1>Cuidado, garantía &amp; autenticidad.</h1>
+<h1>Cuidado y garantía.</h1>
 <p class="legal-meta">Última actualización: 13 de diciembre de 2026</p>
-<h2>Autenticidad</h2>
-<p>Cada montura procede directamente de la casa de moda o de uno de sus distribuidores oficiales. La recibes nueva y sin estrenar, en la caja y el estuche originales de la casa, con la gamuza y los documentos o el certificado que incluye la casa.</p>
 <h2>Garantía</h2>
 <p>Tienes la garantía legal: una montura debe cumplir lo que razonablemente puedes esperar de ella. Si aparece un defecto de fabricación, escribe a {{ ui.fact(company.email, 'Correo electrónico') }} con tu número de pedido y algunas fotos. Nosotros nos encargamos de la reparación, la sustitución o el reembolso. El desgaste normal, los arañazos por el uso y los daños por una caída no están cubiertos.</p>
 <h2>Cuidado</h2>

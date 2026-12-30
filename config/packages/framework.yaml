@@ -21,10 +21,6 @@ framework:
             policy: fixed_window
             limit: 10
             interval: '10 minutes'
-        tryon:
-            policy: fixed_window
-            limit: 15
-            interval: '10 minutes'
 
     #esi: true
     #fragments: true
