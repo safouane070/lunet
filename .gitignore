@@ -14,7 +14,6 @@
 /assets/products/
 /tryon-export/
 **/__pycache__/
-/.claude/settings.local.json
 /public/site.css
 /.impeccable/
 /BRIEF.md
